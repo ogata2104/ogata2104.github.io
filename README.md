@@ -457,6 +457,12 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Christmas Love - Justin Bieber">
+    <img src="https://i.scdn.co/image/ab67616d0000b27373e63ed1715cf90a7b1d530e" alt="Christmas Love">
+    <div class="t-name">Christmas Love</div>
+    <div class="t-artist">Justin Bieber</div>
+    <a class="t-open" href="https://open.spotify.com/track/5dhFRwbssGi0GOgx5A1kLx" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="おジャ魔女カーニバル!! - MAHO堂">
     <img src="https://i.scdn.co/image/ab67616d0000b273bcc732761535e35901be9bcc" alt="おジャ魔女カーニバル!!">
     <div class="t-name">おジャ魔女カーニバル!!</div>
@@ -552,12 +558,6 @@ From TOKYO JAPAN
     <div class="t-name">Underdog</div>
     <div class="t-artist">Alicia Keys</div>
     <a class="t-open" href="https://open.spotify.com/track/68iyjZjS32nQU0k1ITyoXJ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Her Favorite Song - Mayer Hawthorne">
-    <img src="https://i.scdn.co/image/ab67616d0000b2733f8bb8f846f3eff23924768d" alt="Her Favorite Song">
-    <div class="t-name">Her Favorite Song</div>
-    <div class="t-artist">Mayer Hawthorne</div>
-    <a class="t-open" href="https://open.spotify.com/track/5p50Y4YcBSjQYd481iVrzv" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
