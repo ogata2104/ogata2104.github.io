@@ -457,6 +457,48 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="B-A-Y-M-A-X - Tokyo Disneyland">
+    <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="B-A-Y-M-A-X">
+    <div class="t-name">B-A-Y-M-A-X</div>
+    <div class="t-artist">Tokyo Disneyland</div>
+    <a class="t-open" href="https://open.spotify.com/track/2UQDkNbv8wSQvvzyhAUSyC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Dynamite - BTS">
+    <img src="https://i.scdn.co/image/ab67616d0000b273668914e625d75e5fe3f1da51" alt="Dynamite">
+    <div class="t-name">Dynamite</div>
+    <div class="t-artist">BTS</div>
+    <a class="t-open" href="https://open.spotify.com/track/72IwoG8tqvIWV10IHjpNNA" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Everybody (Backstreet&#x27;s Back) - Radio Edit - Backstreet Boys">
+    <img src="https://i.scdn.co/image/ab67616d0000b273530cec85d4543693bd726167" alt="Everybody (Backstreet&#x27;s Back) - Radio Edit">
+    <div class="t-name">Everybody (Backstreet&#x27;s Back) - Radio Edit</div>
+    <div class="t-artist">Backstreet Boys</div>
+    <a class="t-open" href="https://open.spotify.com/track/1di1BEgJYzPvXUuinsYJGP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Because Of You - Ne-Yo">
+    <img src="https://i.scdn.co/image/ab67616d0000b273ec4f8c81eb9ddee00e01798d" alt="Because Of You">
+    <div class="t-name">Because Of You</div>
+    <div class="t-artist">Ne-Yo</div>
+    <a class="t-open" href="https://open.spotify.com/track/6CFPFnS9EcLs2I0nWqtWci" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="come again - m-flo">
+    <img src="https://i.scdn.co/image/ab67616d0000b27340b9da3f4fc33ebdcae34c84" alt="come again">
+    <div class="t-name">come again</div>
+    <div class="t-artist">m-flo</div>
+    <a class="t-open" href="https://open.spotify.com/track/477CB93mH986mrIheQD0RR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Break Free - Ariana Grande">
+    <img src="https://i.scdn.co/image/ab67616d0000b27346d1ba2fae86b9c5702533e7" alt="Break Free">
+    <div class="t-name">Break Free</div>
+    <div class="t-artist">Ariana Grande</div>
+    <a class="t-open" href="https://open.spotify.com/track/67NbegQzVSnoa9wYgknJ51" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="APT. - ROSÉ">
+    <img src="https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a" alt="APT.">
+    <div class="t-name">APT.</div>
+    <div class="t-artist">ROSÉ</div>
+    <a class="t-open" href="https://open.spotify.com/track/5vNRhkKd0yEAg8suGBpjeY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Christmas Love - Justin Bieber">
     <img src="https://i.scdn.co/image/ab67616d0000b27373e63ed1715cf90a7b1d530e" alt="Christmas Love">
     <div class="t-name">Christmas Love</div>
@@ -516,48 +558,6 @@ From TOKYO JAPAN
     <div class="t-name">HOT LIMIT</div>
     <div class="t-artist">T.M.Revolution</div>
     <a class="t-open" href="https://open.spotify.com/track/6CyfYaQZe5ytEDdshdtEeC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="come again - m-flo">
-    <img src="https://i.scdn.co/image/ab67616d0000b27340b9da3f4fc33ebdcae34c84" alt="come again">
-    <div class="t-name">come again</div>
-    <div class="t-artist">m-flo</div>
-    <a class="t-open" href="https://open.spotify.com/track/477CB93mH986mrIheQD0RR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="White Love - SPEED">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ba8ba4afd86f69b8e5f3719a" alt="White Love">
-    <div class="t-name">White Love</div>
-    <div class="t-artist">SPEED</div>
-    <a class="t-open" href="https://open.spotify.com/track/5CFnoR8l9QaKoOplzqUL8Q" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Everybody (Backstreet&#x27;s Back) - Radio Edit - Backstreet Boys">
-    <img src="https://i.scdn.co/image/ab67616d0000b273530cec85d4543693bd726167" alt="Everybody (Backstreet&#x27;s Back) - Radio Edit">
-    <div class="t-name">Everybody (Backstreet&#x27;s Back) - Radio Edit</div>
-    <div class="t-artist">Backstreet Boys</div>
-    <a class="t-open" href="https://open.spotify.com/track/1di1BEgJYzPvXUuinsYJGP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Dancing Queen - ABBA">
-    <img src="https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0" alt="Dancing Queen">
-    <div class="t-name">Dancing Queen</div>
-    <div class="t-artist">ABBA</div>
-    <a class="t-open" href="https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Feather - Nujabes">
-    <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="Feather">
-    <div class="t-name">Feather</div>
-    <div class="t-artist">Nujabes</div>
-    <a class="t-open" href="https://open.spotify.com/track/0s1nGaLTeCvTl3if7sllIG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="All Time Low - Jon Bellion">
-    <img src="https://i.scdn.co/image/ab67616d0000b273a01c1fddc334c0bd15e4452d" alt="All Time Low">
-    <div class="t-name">All Time Low</div>
-    <div class="t-artist">Jon Bellion</div>
-    <a class="t-open" href="https://open.spotify.com/track/1CnPYaKxTVb4LWOtiGOm0m" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Underdog - Alicia Keys">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ae04a4470c76dcc39ee1a932" alt="Underdog">
-    <div class="t-name">Underdog</div>
-    <div class="t-artist">Alicia Keys</div>
-    <a class="t-open" href="https://open.spotify.com/track/68iyjZjS32nQU0k1ITyoXJ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
