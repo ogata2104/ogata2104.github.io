@@ -457,6 +457,18 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Young, Wild &amp; Free (feat. Bruno Mars) - Snoop Dogg">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f8fa110661ccdfb74cbcb447" alt="Young, Wild &amp; Free (feat. Bruno Mars)">
+    <div class="t-name">Young, Wild &amp; Free (feat. Bruno Mars)</div>
+    <div class="t-artist">Snoop Dogg</div>
+    <a class="t-open" href="https://open.spotify.com/track/6YbhspuOar1D9WSSnfe7ds" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="ダンスに間に合う - OYAT">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e649e23838e57a9cd990768a" alt="ダンスに間に合う">
+    <div class="t-name">ダンスに間に合う</div>
+    <div class="t-artist">OYAT</div>
+    <a class="t-open" href="https://open.spotify.com/track/2nCjPDbXo5yB4dq63ENPuF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="B-A-Y-M-A-X - Tokyo Disneyland">
     <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="B-A-Y-M-A-X">
     <div class="t-name">B-A-Y-M-A-X</div>
@@ -546,18 +558,6 @@ From TOKYO JAPAN
     <div class="t-name">Jingle Bells</div>
     <div class="t-artist">Frank Sinatra</div>
     <a class="t-open" href="https://open.spotify.com/track/4KV9bM7a1KDc7b7OakFZic" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="イケナイ太陽 - ORANGE RANGE">
-    <img src="https://i.scdn.co/image/ab67616d0000b273dce91774924868ea69bd4b87" alt="イケナイ太陽">
-    <div class="t-name">イケナイ太陽</div>
-    <div class="t-artist">ORANGE RANGE</div>
-    <a class="t-open" href="https://open.spotify.com/track/7emibp3qHeqNNYqZ2Y09xb" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="HOT LIMIT - T.M.Revolution">
-    <img src="https://i.scdn.co/image/ab67616d0000b2734b3508f48e05ee385aabbb41" alt="HOT LIMIT">
-    <div class="t-name">HOT LIMIT</div>
-    <div class="t-artist">T.M.Revolution</div>
-    <a class="t-open" href="https://open.spotify.com/track/6CyfYaQZe5ytEDdshdtEeC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
