@@ -460,6 +460,42 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="September - Earth, Wind &amp; Fire">
+    <img src="https://i.scdn.co/image/ab67616d0000b2730faf2fc17446651865ce2282" alt="September">
+    <div class="t-name">September</div>
+    <div class="t-artist">Earth, Wind &amp; Fire</div>
+    <a class="t-open" href="https://open.spotify.com/track/3kXoKlD84c6OmIcOLfrfEs" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="N.O. - Denki Groove">
+    <img src="https://i.scdn.co/image/ab67616d0000b273cd6dfed922f09a160a9cebbb" alt="N.O.">
+    <div class="t-name">N.O.</div>
+    <div class="t-artist">Denki Groove</div>
+    <a class="t-open" href="https://open.spotify.com/track/78mnqVs0eo5h3gR0E7pKwe" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Self Control (方舟に曳かれて) - TM NETWORK">
+    <img src="https://i.scdn.co/image/ab67616d0000b27378dda3216b558e7017b6a822" alt="Self Control (方舟に曳かれて)">
+    <div class="t-name">Self Control (方舟に曳かれて)</div>
+    <div class="t-artist">TM NETWORK</div>
+    <a class="t-open" href="https://open.spotify.com/track/0XCbkMFU8U6dyhTAQvSm0s" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Twinkle Snow Powdery Snow - Perfume">
+    <img src="https://i.scdn.co/image/ab67616d0000b27306ca33f0236a9b67e18e2a85" alt="Twinkle Snow Powdery Snow">
+    <div class="t-name">Twinkle Snow Powdery Snow</div>
+    <div class="t-artist">Perfume</div>
+    <a class="t-open" href="https://open.spotify.com/track/0fqpebgPghAzMlJU09D6ZH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="P.Y.T. (Pretty Young Thing) - Michael Jackson">
+    <img src="https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5" alt="P.Y.T. (Pretty Young Thing)">
+    <div class="t-name">P.Y.T. (Pretty Young Thing)</div>
+    <div class="t-artist">Michael Jackson</div>
+    <a class="t-open" href="https://open.spotify.com/track/1CgmY8fVN7kstVDZmsdM5k" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Wake Me Up - Avicii">
+    <img src="https://i.scdn.co/image/ab67616d0000b273162c5d6dbf1dc3965d1a391a" alt="Wake Me Up">
+    <div class="t-name">Wake Me Up</div>
+    <div class="t-artist">Avicii</div>
+    <a class="t-open" href="https://open.spotify.com/track/3B0irDyS69y5eAz15xV2Ee" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Emotional Intelligence - Chaos In The CBD">
     <img src="https://i.scdn.co/image/ab67616d0000b2730d8286776d39d70c27bea553" alt="Emotional Intelligence">
     <div class="t-name">Emotional Intelligence</div>
@@ -543,42 +579,6 @@ From TOKYO JAPAN
     <div class="t-name">Because Of You</div>
     <div class="t-artist">Ne-Yo</div>
     <a class="t-open" href="https://open.spotify.com/track/6CFPFnS9EcLs2I0nWqtWci" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="come again - m-flo">
-    <img src="https://i.scdn.co/image/ab67616d0000b27340b9da3f4fc33ebdcae34c84" alt="come again">
-    <div class="t-name">come again</div>
-    <div class="t-artist">m-flo</div>
-    <a class="t-open" href="https://open.spotify.com/track/477CB93mH986mrIheQD0RR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Break Free - Ariana Grande">
-    <img src="https://i.scdn.co/image/ab67616d0000b27346d1ba2fae86b9c5702533e7" alt="Break Free">
-    <div class="t-name">Break Free</div>
-    <div class="t-artist">Ariana Grande</div>
-    <a class="t-open" href="https://open.spotify.com/track/67NbegQzVSnoa9wYgknJ51" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="APT. - ROSÉ">
-    <img src="https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a" alt="APT.">
-    <div class="t-name">APT.</div>
-    <div class="t-artist">ROSÉ</div>
-    <a class="t-open" href="https://open.spotify.com/track/5vNRhkKd0yEAg8suGBpjeY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Christmas Love - Justin Bieber">
-    <img src="https://i.scdn.co/image/ab67616d0000b27373e63ed1715cf90a7b1d530e" alt="Christmas Love">
-    <div class="t-name">Christmas Love</div>
-    <div class="t-artist">Justin Bieber</div>
-    <a class="t-open" href="https://open.spotify.com/track/5dhFRwbssGi0GOgx5A1kLx" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="おジャ魔女カーニバル!! - MAHO堂">
-    <img src="https://i.scdn.co/image/ab67616d0000b273bcc732761535e35901be9bcc" alt="おジャ魔女カーニバル!!">
-    <div class="t-name">おジャ魔女カーニバル!!</div>
-    <div class="t-artist">MAHO堂</div>
-    <a class="t-open" href="https://open.spotify.com/track/63CbmTcrmJlFYSehryyG48" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Dream Weaver - Gary Wright">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730c51c850e900c074c093fce6" alt="Dream Weaver">
-    <div class="t-name">Dream Weaver</div>
-    <div class="t-artist">Gary Wright</div>
-    <a class="t-open" href="https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
