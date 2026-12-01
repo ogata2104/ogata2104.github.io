@@ -550,6 +550,12 @@ From TOKYO JAPAN
     <div class="t-artist">Avicii</div>
     <a class="t-open" href="https://open.spotify.com/track/3B0irDyS69y5eAz15xV2Ee" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
+  <div class="spotify-card" title="traveling - Hikaru Utada">
+    <img src="https://i.scdn.co/image/ab67616d0000b27358aff8f2aee2be5726d0bf71" alt="traveling">
+    <div class="t-name">traveling</div>
+    <div class="t-artist">Hikaru Utada</div>
+    <a class="t-open" href="https://open.spotify.com/track/6OxxzC0HsX7zK3ZO3q79H6" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Emotional Intelligence - Chaos In The CBD">
     <img src="https://i.scdn.co/image/ab67616d0000b2730d8286776d39d70c27bea553" alt="Emotional Intelligence">
     <div class="t-name">Emotional Intelligence</div>
@@ -573,12 +579,6 @@ From TOKYO JAPAN
     <div class="t-name">Man I Need</div>
     <div class="t-artist">Olivia Dean</div>
     <a class="t-open" href="https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="flowers - Nujabes">
-    <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="flowers">
-    <div class="t-name">flowers</div>
-    <div class="t-artist">Nujabes</div>
-    <a class="t-open" href="https://open.spotify.com/track/00P7qBMdsxcgS4EnnAhf43" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
