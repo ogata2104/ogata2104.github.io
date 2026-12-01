@@ -460,6 +460,18 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Green Greens lofi (From &quot;Kirby&#x27;s Dream Land&quot;) - Cindery">
+    <img src="https://i.scdn.co/image/ab67616d0000b2736b3d9d57f13f44e2395100e3" alt="Green Greens lofi (From &quot;Kirby&#x27;s Dream Land&quot;)">
+    <div class="t-name">Green Greens lofi (From &quot;Kirby&#x27;s Dream Land&quot;)</div>
+    <div class="t-artist">Cindery</div>
+    <a class="t-open" href="https://open.spotify.com/track/10xAs63PLXkJt0yKPChkwC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Bad Reputation - Avril Lavigne">
+    <img src="https://i.scdn.co/image/ab67616d0000b27372c9f7a7c75eba39726106a6" alt="Bad Reputation">
+    <div class="t-name">Bad Reputation</div>
+    <div class="t-artist">Avril Lavigne</div>
+    <a class="t-open" href="https://open.spotify.com/track/58ZYHG6xGz1Lx25FsvVH1A" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Enchanted Tale of Beauty and the Beast - Ride-Through Mix - Tokyo Disneyland">
     <img src="https://i.scdn.co/image/ab67616d0000b273c1e3ac15d8441860be5306dc" alt="Enchanted Tale of Beauty and the Beast - Ride-Through Mix">
     <div class="t-name">Enchanted Tale of Beauty and the Beast - Ride-Through Mix</div>
@@ -567,18 +579,6 @@ From TOKYO JAPAN
     <div class="t-name">Can&#x27;t Do Without (My Baby)</div>
     <div class="t-artist">Cosmo&#x27;s Midnight</div>
     <a class="t-open" href="https://open.spotify.com/track/4hG6H7xPvEleJD9QUEqaAS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Light the Way - Leon Bridges">
-    <img src="https://i.scdn.co/image/ab67616d0000b273bb0c51f02a25bef0a34f3dd1" alt="Light the Way">
-    <div class="t-name">Light the Way</div>
-    <div class="t-artist">Leon Bridges</div>
-    <a class="t-open" href="https://open.spotify.com/track/3G1hTUddM2diIyYA0yy9kS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Man I Need - Olivia Dean">
-    <img src="https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417" alt="Man I Need">
-    <div class="t-name">Man I Need</div>
-    <div class="t-artist">Olivia Dean</div>
-    <a class="t-open" href="https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
