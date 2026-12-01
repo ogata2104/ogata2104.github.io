@@ -458,6 +458,12 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="All Time Low - Jon Bellion">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a01c1fddc334c0bd15e4452d" alt="All Time Low">
+    <div class="t-name">All Time Low</div>
+    <div class="t-artist">Jon Bellion</div>
+    <a class="t-open" href="https://open.spotify.com/track/1CnPYaKxTVb4LWOtiGOm0m" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Luv (sic.) pt3 - Nujabes">
     <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="Luv (sic.) pt3">
     <div class="t-name">Luv (sic.) pt3</div>
@@ -559,12 +565,6 @@ From TOKYO JAPAN
     <div class="t-name">Believe</div>
     <div class="t-artist">ARASHI</div>
     <a class="t-open" href="https://open.spotify.com/track/2vXuVpGXqIXF6KB2jeWhXI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Golden - HUNTR/X">
-    <img src="https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4" alt="Golden">
-    <div class="t-name">Golden</div>
-    <div class="t-artist">HUNTR/X</div>
-    <a class="t-open" href="https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
