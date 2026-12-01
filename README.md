@@ -459,6 +459,30 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Beauty And A Beat - Justin Bieber">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f1d02a6cec967f8b6b78f76e" alt="Beauty And A Beat">
+    <div class="t-name">Beauty And A Beat</div>
+    <div class="t-artist">Justin Bieber</div>
+    <a class="t-open" href="https://open.spotify.com/track/6QFCMUUq1T2Vf5sFUXcuQ7" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Clarity - Zedd">
+    <img src="https://i.scdn.co/image/ab67616d0000b273941dd3b3343d9cb9329d37bf" alt="Clarity">
+    <div class="t-name">Clarity</div>
+    <div class="t-artist">Zedd</div>
+    <a class="t-open" href="https://open.spotify.com/track/60wwxj6Dd9NJlirf84wr2c" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="We Found Love - Rihanna">
+    <img src="https://i.scdn.co/image/ab67616d0000b273bef074de9ca825bddaeb9f46" alt="We Found Love">
+    <div class="t-name">We Found Love</div>
+    <div class="t-artist">Rihanna</div>
+    <a class="t-open" href="https://open.spotify.com/track/6qn9YLKt13AGvpq9jfO8py" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Don&#x27;t Stop The Music - Rihanna">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f9f27162ab1ed45b8d7a7e98" alt="Don&#x27;t Stop The Music">
+    <div class="t-name">Don&#x27;t Stop The Music</div>
+    <div class="t-artist">Rihanna</div>
+    <a class="t-open" href="https://open.spotify.com/track/0ByMNEPAPpOR5H69DVrTNy" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Just Dance - Lady Gaga">
     <img src="https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2" alt="Just Dance">
     <div class="t-name">Just Dance</div>
@@ -548,30 +572,6 @@ From TOKYO JAPAN
     <div class="t-name">Feather</div>
     <div class="t-artist">Nujabes</div>
     <a class="t-open" href="https://open.spotify.com/track/0s1nGaLTeCvTl3if7sllIG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Crazy Dream - Tom Misch">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d9caf4e20a518b17fc00957f" alt="Crazy Dream">
-    <div class="t-name">Crazy Dream</div>
-    <div class="t-artist">Tom Misch</div>
-    <a class="t-open" href="https://open.spotify.com/track/4x2PnUoTIoP8DeJwFlW1wv" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Water Baby - Tom Misch">
-    <img src="https://i.scdn.co/image/ab67616d0000b273abe203531eac29d17260966f" alt="Water Baby">
-    <div class="t-name">Water Baby</div>
-    <div class="t-artist">Tom Misch</div>
-    <a class="t-open" href="https://open.spotify.com/track/2xOdFPQn17smnZrFCtFNSv" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Green Greens - Coffee Date">
-    <img src="https://i.scdn.co/image/ab67616d0000b273629fdf416d8aaf66f125a268" alt="Green Greens">
-    <div class="t-name">Green Greens</div>
-    <div class="t-artist">Coffee Date</div>
-    <a class="t-open" href="https://open.spotify.com/track/089UG2BkmrVEeBMAYK5D2f" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="TUI - FKJ">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730324f3751e44962fff83e72a" alt="TUI">
-    <div class="t-name">TUI</div>
-    <div class="t-artist">FKJ</div>
-    <a class="t-open" href="https://open.spotify.com/track/0syxBXqvW4MhO3yYGcxkuw" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
