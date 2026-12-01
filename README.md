@@ -368,24 +368,25 @@ From TOKYO JAPAN
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 18; }
-.spotify-card:nth-child(2) { z-index: 17; }
-.spotify-card:nth-child(3) { z-index: 16; }
-.spotify-card:nth-child(4) { z-index: 15; }
-.spotify-card:nth-child(5) { z-index: 14; }
-.spotify-card:nth-child(6) { z-index: 13; }
-.spotify-card:nth-child(7) { z-index: 12; }
-.spotify-card:nth-child(8) { z-index: 11; }
-.spotify-card:nth-child(9) { z-index: 10; }
-.spotify-card:nth-child(10) { z-index: 9; }
-.spotify-card:nth-child(11) { z-index: 8; }
-.spotify-card:nth-child(12) { z-index: 7; }
-.spotify-card:nth-child(13) { z-index: 6; }
-.spotify-card:nth-child(14) { z-index: 5; }
-.spotify-card:nth-child(15) { z-index: 4; }
-.spotify-card:nth-child(16) { z-index: 3; }
-.spotify-card:nth-child(17) { z-index: 2; }
-.spotify-card:nth-child(18) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 19; }
+.spotify-card:nth-child(2) { z-index: 18; }
+.spotify-card:nth-child(3) { z-index: 17; }
+.spotify-card:nth-child(4) { z-index: 16; }
+.spotify-card:nth-child(5) { z-index: 15; }
+.spotify-card:nth-child(6) { z-index: 14; }
+.spotify-card:nth-child(7) { z-index: 13; }
+.spotify-card:nth-child(8) { z-index: 12; }
+.spotify-card:nth-child(9) { z-index: 11; }
+.spotify-card:nth-child(10) { z-index: 10; }
+.spotify-card:nth-child(11) { z-index: 9; }
+.spotify-card:nth-child(12) { z-index: 8; }
+.spotify-card:nth-child(13) { z-index: 7; }
+.spotify-card:nth-child(14) { z-index: 6; }
+.spotify-card:nth-child(15) { z-index: 5; }
+.spotify-card:nth-child(16) { z-index: 4; }
+.spotify-card:nth-child(17) { z-index: 3; }
+.spotify-card:nth-child(18) { z-index: 2; }
+.spotify-card:nth-child(19) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -458,6 +459,78 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Just Dance - Lady Gaga">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2" alt="Just Dance">
+    <div class="t-name">Just Dance</div>
+    <div class="t-artist">Lady Gaga</div>
+    <a class="t-open" href="https://open.spotify.com/track/1dzQoRqT5ucxXVaAhTcT0J" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Because Of You - Ne-Yo">
+    <img src="https://i.scdn.co/image/ab67616d0000b273ec4f8c81eb9ddee00e01798d" alt="Because Of You">
+    <div class="t-name">Because Of You</div>
+    <div class="t-artist">Ne-Yo</div>
+    <a class="t-open" href="https://open.spotify.com/track/6CFPFnS9EcLs2I0nWqtWci" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Everybody (Backstreet&#x27;s Back) - Radio Edit - Backstreet Boys">
+    <img src="https://i.scdn.co/image/ab67616d0000b273530cec85d4543693bd726167" alt="Everybody (Backstreet&#x27;s Back) - Radio Edit">
+    <div class="t-name">Everybody (Backstreet&#x27;s Back) - Radio Edit</div>
+    <div class="t-artist">Backstreet Boys</div>
+    <a class="t-open" href="https://open.spotify.com/track/1di1BEgJYzPvXUuinsYJGP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Finesse - Remix; feat. Cardi B - Bruno Mars">
+    <img src="https://i.scdn.co/image/ab67616d0000b27347e522adf030a78615cdea06" alt="Finesse - Remix; feat. Cardi B">
+    <div class="t-name">Finesse - Remix; feat. Cardi B</div>
+    <div class="t-artist">Bruno Mars</div>
+    <a class="t-open" href="https://open.spotify.com/track/3Vo4wInECJQuz9BIBMOu8i" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Young, Wild &amp; Free (feat. Bruno Mars) - Snoop Dogg">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f8fa110661ccdfb74cbcb447" alt="Young, Wild &amp; Free (feat. Bruno Mars)">
+    <div class="t-name">Young, Wild &amp; Free (feat. Bruno Mars)</div>
+    <div class="t-artist">Snoop Dogg</div>
+    <a class="t-open" href="https://open.spotify.com/track/6YbhspuOar1D9WSSnfe7ds" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="24K Magic - Bruno Mars">
+    <img src="https://i.scdn.co/image/ab67616d0000b273232711f7d66a1e19e89e28c5" alt="24K Magic">
+    <div class="t-name">24K Magic</div>
+    <div class="t-artist">Bruno Mars</div>
+    <a class="t-open" href="https://open.spotify.com/track/6b8Be6ljOzmkOmFslEb23P" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Baby Don&#x27;t Cry - Lalah Hathaway">
+    <img src="https://i.scdn.co/image/ab67616d0000b2737490d41e91de1c15a949680c" alt="Baby Don&#x27;t Cry">
+    <div class="t-name">Baby Don&#x27;t Cry</div>
+    <div class="t-artist">Lalah Hathaway</div>
+    <a class="t-open" href="https://open.spotify.com/track/7bsdoELUKMk8A8S7Sf7Lij" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Is It Good To You - Teddy Riley">
+    <img src="https://i.scdn.co/image/ab67616d0000b2736949744ef106b15ca489da36" alt="Is It Good To You">
+    <div class="t-name">Is It Good To You</div>
+    <div class="t-artist">Teddy Riley</div>
+    <a class="t-open" href="https://open.spotify.com/track/6cOb0Ag4iI3YVwHvuxkErn" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="APT. - ROSÉ">
+    <img src="https://i.scdn.co/image/ab67616d0000b27346085aa1855bd888abc51a5a" alt="APT.">
+    <div class="t-name">APT.</div>
+    <div class="t-artist">ROSÉ</div>
+    <a class="t-open" href="https://open.spotify.com/track/5vNRhkKd0yEAg8suGBpjeY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="RASEN in OKINAWA - Awich">
+    <img src="https://i.scdn.co/image/ab67616d0000b2737eca0a952a35b51d100c081e" alt="RASEN in OKINAWA">
+    <div class="t-name">RASEN in OKINAWA</div>
+    <div class="t-artist">Awich</div>
+    <a class="t-open" href="https://open.spotify.com/track/7d5uA21GZEzdlnyP251Ou0" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="NO WAY - DONGURIZU">
+    <img src="https://i.scdn.co/image/ab67616d0000b27333428b64f27c48685c59de3b" alt="NO WAY">
+    <div class="t-name">NO WAY</div>
+    <div class="t-artist">DONGURIZU</div>
+    <a class="t-open" href="https://open.spotify.com/track/2vjH6qrmEcwrvEQ5WGipUM" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="You &amp; Me - MEUTE">
+    <img src="https://i.scdn.co/image/ab67616d0000b2731e4b57f1cfb61e9bfef1e8ca" alt="You &amp; Me">
+    <div class="t-name">You &amp; Me</div>
+    <div class="t-artist">MEUTE</div>
+    <a class="t-open" href="https://open.spotify.com/track/1MdbDBwEEecnlLiyWChJFh" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="All Time Low - Jon Bellion">
     <img src="https://i.scdn.co/image/ab67616d0000b273a01c1fddc334c0bd15e4452d" alt="All Time Low">
     <div class="t-name">All Time Low</div>
@@ -499,72 +572,6 @@ From TOKYO JAPAN
     <div class="t-name">TUI</div>
     <div class="t-artist">FKJ</div>
     <a class="t-open" href="https://open.spotify.com/track/0syxBXqvW4MhO3yYGcxkuw" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Green Greens (From &quot;Kirby&#x27;s Dream Land&quot;) - Qumu">
-    <img src="https://i.scdn.co/image/ab67616d0000b2731c6530d48f81e402e01d03c6" alt="Green Greens (From &quot;Kirby&#x27;s Dream Land&quot;)">
-    <div class="t-name">Green Greens (From &quot;Kirby&#x27;s Dream Land&quot;)</div>
-    <div class="t-artist">Qumu</div>
-    <a class="t-open" href="https://open.spotify.com/track/5uwPpii4ZJaoBYQT8N1XmP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Green Greens lofi (From &quot;Kirby&#x27;s Dream Land&quot;) - Cindery">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736b3d9d57f13f44e2395100e3" alt="Green Greens lofi (From &quot;Kirby&#x27;s Dream Land&quot;)">
-    <div class="t-name">Green Greens lofi (From &quot;Kirby&#x27;s Dream Land&quot;)</div>
-    <div class="t-artist">Cindery</div>
-    <a class="t-open" href="https://open.spotify.com/track/10xAs63PLXkJt0yKPChkwC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Bad Reputation - Avril Lavigne">
-    <img src="https://i.scdn.co/image/ab67616d0000b27372c9f7a7c75eba39726106a6" alt="Bad Reputation">
-    <div class="t-name">Bad Reputation</div>
-    <div class="t-artist">Avril Lavigne</div>
-    <a class="t-open" href="https://open.spotify.com/track/58ZYHG6xGz1Lx25FsvVH1A" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Enchanted Tale of Beauty and the Beast - Ride-Through Mix - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b273c1e3ac15d8441860be5306dc" alt="Enchanted Tale of Beauty and the Beast - Ride-Through Mix">
-    <div class="t-name">Enchanted Tale of Beauty and the Beast - Ride-Through Mix</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/557f6dpF16fKrcE3TptXTx" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="A New Angle - Without Dialogue - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="A New Angle - Without Dialogue">
-    <div class="t-name">A New Angle - Without Dialogue</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/6C9iv3VcEvpdRP1t40xv2A" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Happy Song - Without Dialogue - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="Happy Song - Without Dialogue">
-    <div class="t-name">Happy Song - Without Dialogue</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/6Sf0NyI3l4cO4tsaVrZSoM" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Ba La La La La La La La La - Without Dialogue - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="Ba La La La La La La La La - Without Dialogue">
-    <div class="t-name">Ba La La La La La La La La - Without Dialogue</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/724DQ9DZFiiy18JLv77WtQ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Koo Loo Lee - Without Dialogue - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="Koo Loo Lee - Without Dialogue">
-    <div class="t-name">Koo Loo Lee - Without Dialogue</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/3YCVMBnFsA9hTKjWziea07" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="B-A-Y-M-A-X - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b273045ffc089890c9c7993ace19" alt="B-A-Y-M-A-X">
-    <div class="t-name">B-A-Y-M-A-X</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/2UQDkNbv8wSQvvzyhAUSyC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Wife - METAFIVE">
-    <img src="https://i.scdn.co/image/ab67616d0000b2732cbbc1e43811c690c7de3ef3" alt="Wife">
-    <div class="t-name">Wife</div>
-    <div class="t-artist">METAFIVE</div>
-    <a class="t-open" href="https://open.spotify.com/track/33EK6j3B2DWkkIGOmc5ubx" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Believe - ARASHI">
-    <img src="https://i.scdn.co/image/ab67616d0000b273bafb5db86a45e011e1c144bf" alt="Believe">
-    <div class="t-name">Believe</div>
-    <div class="t-artist">ARASHI</div>
-    <a class="t-open" href="https://open.spotify.com/track/2vXuVpGXqIXF6KB2jeWhXI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
