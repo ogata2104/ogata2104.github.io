@@ -580,6 +580,30 @@ From TOKYO JAPAN
 
 ---
 
+<h3 class="tagline-type">🎬 Movie Ranking</h3>
+
+<style>
+.movie-ranking-link {
+  display: inline-block;
+  padding: 0.5rem 1.1rem;
+  border: 1px solid #159957;
+  border-radius: 999px;
+  color: #159957;
+  font-weight: bold;
+  text-decoration: none;
+}
+.movie-ranking-link:hover {
+  background: #159957;
+  color: #fff;
+  text-decoration: none;
+}
+</style>
+
+<p>年に一回つけている、個人的な映画ランキング（2012〜）</p>
+<p><a class="movie-ranking-link" href="https://ogata2104.github.io/cinema-ranking/">俺の映画ランキング ▶</a></p>
+
+---
+
 <h3 class="tagline-type">🌐 Social Links</h3>
 
 <div style="display: flex; gap: 15px; align-items: center;">
