@@ -459,6 +459,12 @@ From TOKYO JAPAN
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="とてと - パペットスンスン">
+    <img src="https://i.scdn.co/image/ab67616d0000b273bd34f4d030a98a06c642d648" alt="とてと">
+    <div class="t-name">とてと</div>
+    <div class="t-artist">パペットスンスン</div>
+    <a class="t-open" href="https://open.spotify.com/track/7fqcwlJrk5iGYhGDNJ48ac" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Beauty And A Beat - Justin Bieber">
     <img src="https://i.scdn.co/image/ab67616d0000b273f1d02a6cec967f8b6b78f76e" alt="Beauty And A Beat">
     <div class="t-name">Beauty And A Beat</div>
@@ -566,12 +572,6 @@ From TOKYO JAPAN
     <div class="t-name">Luv (sic.) pt3</div>
     <div class="t-artist">Nujabes</div>
     <a class="t-open" href="https://open.spotify.com/track/4uKHcHM23YxcZQcixLxjWZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Feather - Nujabes">
-    <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="Feather">
-    <div class="t-name">Feather</div>
-    <div class="t-artist">Nujabes</div>
-    <a class="t-open" href="https://open.spotify.com/track/0s1nGaLTeCvTl3if7sllIG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
