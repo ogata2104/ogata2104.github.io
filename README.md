@@ -592,16 +592,20 @@ From TOKYO JAPAN
 <style>
 .movie-ranking-link {
   display: inline-block;
-  padding: 0.5rem 1.1rem;
-  border: 1px solid #159957;
-  border-radius: 999px;
-  color: #159957;
+  padding: 0.6rem 1.3rem;
+  background: #fff;
+  border: 1px solid #dce3e0;
+  border-radius: 4px;
+  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
+  color: #24292e;
   font-weight: bold;
   text-decoration: none;
+  transition: box-shadow 0.15s, transform 0.15s;
 }
 .movie-ranking-link:hover {
-  background: #159957;
-  color: #fff;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.12);
+  transform: translateY(-1px);
+  color: #159957;
   text-decoration: none;
 }
 </style>
