@@ -165,6 +165,14 @@ From TOKYO JAPAN
 </style>
 <div class="threads-stack-wrapper">
   <div class="threads-stack">
+  <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
+    <div class="t-content">
+    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939725848_18662452783027991_8325113885475607786_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=epdoRULFp60Q7kNvwHpg_0B&amp;_nc_oc=AdoXU-oJQF6sNJTGGvXqyz2b1UcVQITrn48gEZ6N28FE9_zJN28x1MvKOmf49K9C2Sw&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQIFuKCloZw0sgPe_npLPpCiJr4DTNLOy6T_g7t3g1vsbL7wmzdGITk4i84h-4nSYc-Uc_5k1ixZIg&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVP-WTCqVH99bFRF94-XKTnQeprASE15CrohlkEqROgtQ&amp;oe=6B196760" alt="" class="t-thumb">
+      <div class="t-text">#まさゆめ</div>
+    </div>
+    <div class="t-date">2026-12-05 11:31</div>
+    <a class="t-open" href="https://www.threads.com/@ogata2104/post/DgjNkNCid4f" target="_blank" rel="noopener noreferrer">Threadsで表示 &#9654;</a>
+  </div>
   <div class="threads-card" style="background-color: #fdf2f2; border-color: #f5dede;">
     <div class="t-content">
       <div class="t-text t-text-long">『〜ドゥームズデイ』に向けての予習復習が全然間に合わない！</div>
@@ -174,7 +182,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/928332965_18659847517027991_6354731744409032337_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=E82i6TM_YZYQ7kNvwGx3D8X&amp;_nc_oc=AdpQVMRs0uxFBa4X1APq-Sp29I17m_WQd8uMm6efYd_tp-XyH5Io6xGUm14gJPVCasc&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQI3pGvHGMorn3yl2MXdbhbThrAnPIwmSx10mmbijdh0MBu8tHl_DQ4jbvTpUQsn3BwMxHcyOzvzvA&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQV_RxLkzLpY00UZkFa19irj7UcNutR2ectLZKTIJQAltg&amp;oe=6B1912E5" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/928332965_18659847517027991_6354731744409032337_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=E82i6TM_YZYQ7kNvwE7pPft&amp;_nc_oc=AdqO9HqUmwFry5MEkI5ySK8PUy0mCG8xAtC2nCetWxVXJoha0OVgFpdBybVpRd63IyQ&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQKycBJntEI7JwnEA4f-mvb7J3yhemMRNIZPrzMBfhU5O-LfGzBb0ZENDSwqFxTebnCu5cyTZutGjw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUrJEJ1TrNFOvbBZhwUl7VLOfCPrHlQJurJLuSNenuABA&amp;oe=6B194B25" alt="" class="t-thumb">
       <div class="t-text">蕎麦にラー油を入れて来た。<br>太麺蕎麦、美味でした。</div>
     </div>
     <div class="t-date">2026-11-25 23:08</div>
@@ -182,7 +190,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf2f2; border-color: #f5dede;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/930725029_18659712334027991_3881358735396705569_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=Pz06FCY__kUQ7kNvwFiM6TS&amp;_nc_oc=AdpCzhXX2Ey6-X8xPaM7yJnpCzw8zycxbUzcFO6oMhqRYyPZ8AQ1ObvWMsPcc5jH3k0&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQLFoC3JDMM8puISKi36-htjS_N6mN5CWCsKcT8r53uvYeCShc7m8QurTNwICtwMSSVURcsZesAQgA&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXSNIpzQYZ79J-xnIc2qJJFuRXdCBWQDXjb1RRTcS_1-w&amp;oe=6B18F831" alt="" class="t-thumb">
+    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/930725029_18659712334027991_3881358735396705569_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=Pz06FCY__kUQ7kNvwEXmA-9&amp;_nc_oc=Adq9uZ6O0BgfWhYcuMUkQ7izy8qbXXliJo8QNgAcSYeLE_NRH2AbBKLeM1fuulkrfiU&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQJL5wKSy-Y78EwTu06oTFfSP5aP8gV-V4eJ51e4PGCtkMiiBYU1lExjgzrCA1VKAH9GM6doa_qmWw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQWAgZuFAAZk-LAXeccy8U6IdnXEFnn6hu3bBPTTDwX2Gg&amp;oe=6B1968B1" alt="" class="t-thumb">
       <div class="t-text">つなぐ練習してます。<br>#reloop <br>#reloopmixtourpro</div>
     </div>
     <div class="t-date">2026-11-25 08:51</div>
@@ -190,7 +198,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/921302594_18659180587027991_9163568910566789203_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=sjA-oBiH41sQ7kNvwHztv7Y&amp;_nc_oc=AdpQ-ojR9ktwIfE0ZqfCAyDnpjW2JXgNz1ReAI7bV6q_IwoG1SPOrMwZOzTO3cdMPfQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQJj158Dadae_ZUBHLSK5rvxIR99DRKIt45kFQyrmpLc2DtmJlLldwJu4u2wrqFnXAptPi-aggqQDw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXj8V2744Q7jL73FVh1MLOvV3ajfGnyZbFixVy9BmkEIA&amp;oe=6B191F61" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/921302594_18659180587027991_9163568910566789203_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=sjA-oBiH41sQ7kNvwGJ1E66&amp;_nc_oc=AdpmFyS9bWYb0ymjD4uIxEA6wwbGMs_ctS5l2V3xFRmp7LViHVStFskrddV4s7dRBno&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQKFbtipoN1r5lLlrg1dd4e9gsxlCf_rYHYr96S7rFj7lxondvg_TwX9B-i7Nnp_dKNwHcy6b7pT0g&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVVfVF1vFTUgG6zKYnxVKR89J5J3AlChG8D0fu6X2NBgw&amp;oe=6B1957A1" alt="" class="t-thumb">
       <div class="t-text">池袋から散歩</div>
     </div>
     <div class="t-date">2026-11-23 17:16</div>
@@ -198,7 +206,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf1f6; border-color: #f5d9e6;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/921586103_18658804939027991_6808657905146015000_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=0ybQre_ZZuoQ7kNvwHBXKTp&amp;_nc_oc=Adoda1uc_VrYjlXVJEsbkXI33vsbg45FmttBU7Y4yI4cxuSr1SuBNqcvrIuSimo9MJM&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQJsTwJrqHu46beCqe0OOAOoq2S4HhAJYpz0rwhG5BE7QDSU88EVIFag5X63o9VakQdNgQG7FFYk9Q&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVZjQtWC2slmKjgzFndf-GvqGVoHl8DhT3cBR1cUeT39A&amp;oe=6B190D45" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/921586103_18658804939027991_6808657905146015000_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=0ybQre_ZZuoQ7kNvwEoMoX3&amp;_nc_oc=Adp3Hk1wpg1hLuXsPCuPB1s_xChTqbW9D4BRShXZ7AoyC22WFP2037kY02nAGXOzqks&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQLcJaq3-6VfBHKeZF8iG8uuGW4cYBFA44_D7NktF34G6xz9J5xqjqZ5yCUxfnJjOx6783YqqSYAFw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVs2VMT5X5oevmXEy-T4AA0ObANt2hQvzJe-p6hxIcAfg&amp;oe=6B197DC5" alt="" class="t-thumb">
       <div class="t-text">幻影とクリスタルを巡る冒険が終わったので、今度はハイラルでトライフォースを巡る冒…</div>
     </div>
     <div class="t-date">2026-11-22 13:02</div>
@@ -213,7 +221,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/904749021_18656931739027991_433454879039659302_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=G9qYOZhqJX4Q7kNvwGchpm8&amp;_nc_oc=Adr4iVYdGDaWO7EH_KWpwu-k3PLSDoCOdWufpqt5_trCXJ4CF7JpAwxgVaBSiIItXns&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQJQ8LexBra4WGdOPse9q0buMUdOCKiTDj3BQ6mpLJjE5McQs8ail8C0YX_kd8x5tK9IaMRiCUKg6A&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQX5nwnsCWa1LK2_fDF_9E2w5I9RKpSnd6kJ5glfBjFgRA&amp;oe=6B191EA5" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/904749021_18656931739027991_433454879039659302_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=G9qYOZhqJX4Q7kNvwEQfFrQ&amp;_nc_oc=AdpJKYYdeY1S3pCtfA8q7Z7xNLK5nd1Y2gRXGNhDVM8ar5wevr32dC0cAgJbbgERRmM&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQIV-5PvROm8MIGgmXxNfyEIO_d046kQ1ZPZG3EZJsaBtWH95w4z1Ju-ZtOFikYeduNFEVDzRtlEjQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXzfMWhqW8vkF162iYHHJrA0fnoKByCHzeoNV8HgBHRxA&amp;oe=6B1956E5" alt="" class="t-thumb">
       <div class="t-text">14日から始まってたガチャ。ダメ元で行ってみたら残り3個。どれが出てもいいやと思…</div>
     </div>
     <div class="t-date">2026-11-16 21:02</div>
@@ -221,7 +229,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #f2f6fd; border-color: #dde8f5;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/898101417_18654497953027991_6536157268058947321_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=UPZYSEwzAIoQ7kNvwHxRRLQ&amp;_nc_oc=AdqiR5B_cPZ7zfBPLrfz-LrFS2tsJ66pMDX814tcFrfYzfcnLMh72qr8zEAjXpBgaSQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQIMgqUVptrYItTRenR5YgZp0oQvnVEdRF_wicTDxUnCfqV9hE837tHWCepqwjCyOGZWO6JrYjNzzw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXogbWtZU6cE4hRuJcDTyfHhTPvg-3IuT7lv_a6AyUZPA&amp;oe=6B18F69D" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/898101417_18654497953027991_6536157268058947321_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=UPZYSEwzAIoQ7kNvwGOfQFo&amp;_nc_oc=AdqLnuRV6lpArP_mng_JCFKIhVlyPdxS2eXGpr_IfCOks2TKqJOcdd82x5p-f0cuDRc&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQJ2eqCze_7-392UGzS3Yg_DngSERDlcYYZf7dEyzxEfDbBtKYSukwS8kWMtnOPME78Nl7I6qwyC_Q&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQV23il50cyZijXTrdVEpEYnrlenVl0u67DTtPbueKhXFA&amp;oe=6B19671D" alt="" class="t-thumb">
       <div class="t-text">ここ最近、トイカメラに写っていたモノたち<br>#トイカメラ<br>#スリコトイカメラ <br>#…</div>
     </div>
     <div class="t-date">2026-11-10 00:51</div>
@@ -229,7 +237,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/893633443_18653981236027991_7236061296758598069_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=KjUSn8MuPAAQ7kNvwEwbT2F&amp;_nc_oc=AdoURFG2ypIf5aRhIEsrgUaTGQVDMI32_ambpLPyKpZpdRzbqDhKkwzVytEbKW-5yYM&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQLQFUUG5ggrmCiQTu7TEGcIZtbJ6TeW-cC7z4YpsvodPq6cdS9_X27hVp66vR_SUj3uqqvrUiBoFA&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUucYj0mgktXmFtDf-RW23O5R2qqp6OrxCUHvB4Asmpsw&amp;oe=6B19115E" alt="" class="t-thumb">
+    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/893633443_18653981236027991_7236061296758598069_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=KjUSn8MuPAAQ7kNvwGz4jRv&amp;_nc_oc=Adpn6gqmQzY1ORlo6qA-c29d0Zdw3HmfYvaN_fO1iGOH1OC3kRQh1j3Wd1dTMDcgaBw&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQLeOmye13flalsufmpCqRQ963SuKvlMNZin0alfjxmb_R2T9II-Sh_gUZmCNda7wTR8eGWe03gs2A&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUSan9ytIcuYWBFHHuAfZT7Eq1Xd7gWKHofnkI0w6dD6g&amp;oe=6B19499E" alt="" class="t-thumb">
       <div class="t-text">杉並麺博で荻窪の手もみラーメン十八番とラーメン久保田のコラボラーメン頂いてきまし…</div>
     </div>
     <div class="t-date">2026-11-08 13:49</div>
@@ -237,7 +245,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/893731854_18653757709027991_7505637550548605648_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=OoyaYLlbArcQ7kNvwF77pVi&amp;_nc_oc=AdpG7aZSXku4GU6abW2Q3V2H0LRn3kgJnRd3Pisf-3jb5NYKpvepnuxHgv9t_awQR6w&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQKzJP0npyBakwFAnslumMBW7bEvY6ZR15hC_rLQVPZy1IXYpayQ_goOHWhZvRGMdO1SYBy9iXLhYw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXNjdqvnsXrx3Dg-UDRo-cZ44XnQbs7uXrfWElOcw2Tcg&amp;oe=6B190FE5" alt="" class="t-thumb">
+    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/893731854_18653757709027991_7505637550548605648_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=OoyaYLlbArcQ7kNvwHs9hoQ&amp;_nc_oc=AdrZazMBdV8Bzy8qGyzMtZ4MalhgH3sI4hNoAyNohB8FDASRbH-izE4wlh0NTZQKrqw&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQKGQyV_aDQwkzyj3NNaTwveMXTE1iYVL54_P_5qwEEXOeh64X8QByNL0hHC1_VfcOF0Z426ZJbxtA&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQWogycSrBTDqi7hBta7n-9MQkeIvQUzZxYrEdqBM5ovGw&amp;oe=6B194825" alt="" class="t-thumb">
       <div class="t-text">「彼女じゃないですデートじゃないです」のフレーズが面白くて、最近よく動画を観てし…</div>
     </div>
     <div class="t-date">2026-11-07 23:05</div>
@@ -245,7 +253,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/867635185_18651044143027991_4608932839270804387_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=XnuavivupU4Q7kNvwH_4IPG&amp;_nc_oc=AdoiohkXp5W7Z5EgJXKhAC62h_ewIMyMpbseEBZx23Mg1gTlgmhUxnSzuw9k-rhvbeA&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQKkEk2dNgHGDEGi4sNzZB8-l55zzwhkKWDSAAUrItOYDsNeruVEBIB79IqRrjiEootqKZ8qqKKdcQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQV4Vk3Exd_EQXDuvwm5WSZ95Hm_pmBiFx6y0wlYZsF_cA&amp;oe=6B191159" alt="" class="t-thumb">
+    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/867635185_18651044143027991_4608932839270804387_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=XnuavivupU4Q7kNvwHoBMFB&amp;_nc_oc=AdrazcZO9kWpKx5tFWwdt0XyTGYMOIvZAcWBIJ785vtjdwFJT9mUD-nDTWwqPBm1ziI&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQLQg-_fBfAiDcZBwhBk-WyyJVHGRajYWczAp41fOJy7_n01mL7-Ys3rHf3Y9Yg6W0xj_GQX6Um2wg&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXs8cceX_XkmlIp2Bv6hwIDhS7SrMJoowOV9tBkyD5TdA&amp;oe=6B194999" alt="" class="t-thumb">
       <div class="t-text">吉祥寺のドムドムバーガー、やっと来られた。<br>開店したばかりなのでまあまあ混んでた…</div>
     </div>
     <div class="t-date">2026-10-31 19:27</div>
@@ -253,7 +261,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/866048677_18649167214027991_4009439321067173636_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rMrEtuqQjyMQ7kNvwGbQQx9&amp;_nc_oc=AdqU9ehYpJVVh8UOeWWBNZA6rEQ98TwTUG7H9jOXimrXwMOVx80XpvJsGJpkQp8LUy8&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQKb20Ccqd2uTS9Jb7wUcfYQilOgC_mawFtHaTONdkH_ffLxHcHXaULp8IdGR6nyqdMBvR1-z69C9A&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUYOZ4qkcicOTKNbN6kpmFqq9U0f7NK1QztoC1SHRHxrw&amp;oe=6B190E6E" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/866048677_18649167214027991_4009439321067173636_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=rMrEtuqQjyMQ7kNvwFMo56T&amp;_nc_oc=Adohr-Re-4tF9GJa2pUhsQ1-yoY6GCB2kdiawYo05oO818vHRp6BGU1f-5SHQtsw9Mk&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQLG1cYG3i5wIpXI8dtNT_HRn2DokaqXytZGxMYYaloOFDi5T--4UPyOGk3DGJGxpRmTCY2a8ZM5Fg&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUyCCAi2RkE8hU3oL0x5aPV7nv23-hJ77iEO3L9J2YKeg&amp;oe=6B197EEE" alt="" class="t-thumb">
       <div class="t-text">#わたしの知らない子どもたち 観てきました！<br>そして、何故この3人のトークイベン…</div>
     </div>
     <div class="t-date">2026-10-27 00:23</div>
@@ -268,7 +276,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #f2f6fd; border-color: #dde8f5;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/859770126_18647590798027991_1999259896194795594_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=SRX_M5wl2F8Q7kNvwFBmHUE&amp;_nc_oc=Adq0xeBxueXLQdi1KirgIsCSurd6KBi3A54cZWFh6vwS_TOac3Fp_iBkqG0E-6PIDnw&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQJptcTgR-qk4AzIg0TmFaaQu32NkPgVk75yUfBh0p_l4lF1qoO5mVeNMzVoeH_MVV-WFVII9pWOwQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQWoMnFomgZqjZfWojIcgLuiyxKnrrw487vaP-L4oPbYoA&amp;oe=6B1911DE" alt="" class="t-thumb">
+    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/859770126_18647590798027991_1999259896194795594_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=SRX_M5wl2F8Q7kNvwGPmvSi&amp;_nc_oc=Ado-GTgYZG_LTHkwYCQD1godT-7LV0KhwjO9WAI_b5FX7FOuqMqQErSoa0PwiO82yWc&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQLKJjJmLRrm5RG6KPOg4_Zgp_DZdyZ4C_h7ZdT7jmsWfMVtaRqMbUewGY4tDFoPAnxK0gHDJKpVjQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQXMx2MmCUsQ2r_4jwDN3ZwCsOuFW0_X7TZYRoXQwCneeg&amp;oe=6B194A1E" alt="" class="t-thumb">
       <div class="t-text">幻影（ビジョン）とクリスタルを巡る冒険に旅立ちます。<br>#ファイナルファンタジーレ…</div>
     </div>
     <div class="t-date">2026-10-22 20:24</div>
@@ -276,7 +284,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #f0fbfa; border-color: #d7efec;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/851718625_18646155523027991_6014022125073095588_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=NQKedz_zbH8Q7kNvwGpwebQ&amp;_nc_oc=Adrb9vbZo_GVqw15pPNIdSPu7UvKShym94XvPnkpnWP6m7VXxlOFtVAaUTKejBoXncY&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQKKxU0ho-m6--ieiw6SSLWtA4W5p1kzAj-ju0Tc4hprYLBQTxEiWzEs7GLfTSbko5HZANWu2uQxaw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQWNR5_FAYjgU-tcSSyPRBelLDiRnbpVgK1pi0tFnWxZ4w&amp;oe=6B1922B5" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/851718625_18646155523027991_6014022125073095588_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=NQKedz_zbH8Q7kNvwE85R8Z&amp;_nc_oc=AdojRR4kbhhBvdFxnrLyHttMozG_kH8hx6yG_Y0iQr0lSYfkDIg11lAEFU1lVHqkq98&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQLnzO8DCwdCsXtX2RcIDxSXwEA7lQzbVjfgPWmmozZrTJ489xuPpp8nneNROEQKq_rlQ8gGmRZoUQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQX34ydptt2eENM6RWAvfnfHegit9MdtP1IWlWb9ZIFkow&amp;oe=6B195AF5" alt="" class="t-thumb">
       <div class="t-text">ここ最近、トイカメラに写っていたモノたち<br>#トイカメラ<br>#スリコトイカメラ <br>#…</div>
     </div>
     <div class="t-date">2026-10-18 19:55</div>
@@ -284,7 +292,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdf1f6; border-color: #f5d9e6;">
     <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/851459123_18645378745027991_6053858774232142271_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=m4TxCX6qLrsQ7kNvwEm6OEr&amp;_nc_oc=Ado4C3CRss4wXqzTdH8LMdrm9yW69XDYui3M7VkeCfJLiiOoGwd9MTqY5d-kllye7po&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQIH4HRGHwY14e3ZvxKbgc8J9G0GrAlPqj7nv1ghrQlM-QiS7yTaixYGeMkJgceSf8_aDYMscU0c9g&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUDwbHDJERtRYqptjMM6Rc7GJg6yJEIR8raK71iKYIdcw&amp;oe=6B190E36" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/851459123_18645378745027991_6053858774232142271_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=m4TxCX6qLrsQ7kNvwHbqgHe&amp;_nc_oc=Adppmkr3wi5pZ_OruKLJIKVK60LESOAAuYzoMM12vAukWPvbP8xiKbceRNzQT6VfD3k&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQIvvnbWN6hPR_hCORdiYCurklP3_KPyWX0qdap1PCISbfpNcX3UI2RYPDWEjDl1djmSW8IopOAvmQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUuetiN0lt-4un119Kz0yFYF4NA7YBFTSfiHi8YEqY08A&amp;oe=6B197EB6" alt="" class="t-thumb">
       <div class="t-text">初めての #南町田グランベリーパーク 。<br>楽しいところですね！<br>そして、やはりサ…</div>
     </div>
     <div class="t-date">2026-10-16 22:55</div>
@@ -292,7 +300,7 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #fdfaf0; border-color: #f5ecd0;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/844890011_18645131539027991_5892416747751645589_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=3e3XWnzbUFwQ7kNvwHGTUH7&amp;_nc_oc=AdqFx_VMzkqnYSJp_9ffg6V4fZfTcXmsd5WRHjQ5FT-3isJbedmpo56w_36Hgf3J2U0&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQJHdCX_eYSBfesWVSLoxFOF5uZ8aYn9yQecPv18Y1o9zP9I3Ze7JSI5n3eeQM_9di25vABXrY0bFA&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVaghxLKy5SArvGvXA20PXZaD4IMS9Rj8p7Zv9uYsMaEA&amp;oe=6B191E66" alt="" class="t-thumb">
+    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/844890011_18645131539027991_5892416747751645589_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=3e3XWnzbUFwQ7kNvwGrQAWN&amp;_nc_oc=AdrHMJa3vHYwdjt63Yjir1D8foWauZ-PRFVTW-HtLyMXik5_et3i8DQhu0sxG2mbtcw&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQKBN-F48rdw4XgJ14_gm_S-J35mC5iHYTR2NIynUlez4ayB6fVfv-0Ansv7Qxtei4sXYQxP9doJaQ&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVPzyxHFkoYNf5FCcVQfS6lYuz7ixL5kjPB03doai_Crg&amp;oe=6B1956A6" alt="" class="t-thumb">
       <div class="t-text">噂に違わぬすごい映画でした。とにかく高密度で観終わった後、（いい意味で）どっと疲…</div>
     </div>
     <div class="t-date">2026-10-16 08:20</div>
@@ -307,19 +315,11 @@ From TOKYO JAPAN
   </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-sjc6-1.cdninstagram.com/v/t51.82787-15/837632219_18640785406027991_3004173811934432104_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=GyPi-AMPDJ4Q7kNvwE1iAer&amp;_nc_oc=AdqGHr0YhZmV5aN3VpxXkPzDs2mMPw7-i0WI9OwRtUk_5SLccTG6LceLvpxnL0l9XeQ&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQI3ZE8yAMO7LYH8e506YcjeH6q3Fkc82oDIK_KiyYgbU-SmFXYFSPfI5tfoQPXgnffBxJVnRsxIWA&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQUmMFcKocokF4eCxGcjac3CRuYxdJuAbatSLTrKPnfWLA&amp;oe=6B191181" alt="" class="t-thumb">
+    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/837632219_18640785406027991_3004173811934432104_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=GyPi-AMPDJ4Q7kNvwF8_M2m&amp;_nc_oc=Adok-ZkCxEQwhy-dTRoo1KCw1F85tfnZAWDwYjEugEasPJVqqcUsoTQDbCHJr_JAk5g&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=zwlyCsxyL64phRImTe6CMA&amp;_nc_tpa=Q5bMBQJkl5Z_S-pQMzzIvDS5VINKA2FoPN4hZwbVAOUdKuY_tc6IXzoPnnWjeIL8xsDhumI0bnkuvnPmWw&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQVG6OVe6WT_jL43s1NYnnh_kDkdPCv3kHSP4wiu-CCt5A&amp;oe=6B1949C1" alt="" class="t-thumb">
       <div class="t-text">監督スティーブン・スピルバーグ、音楽ジョン・ウィリアムズで◯◯◯モノって何故今w…</div>
     </div>
     <div class="t-date">2026-10-04 20:54</div>
     <a class="t-open" href="https://www.threads.com/@ogata2104/post/DeEkvVRgb9R" target="_blank" rel="noopener noreferrer">Threadsで表示 &#9654;</a>
-  </div>
-  <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
-    <div class="t-content">
-    <img src="https://scontent-sjc3-1.cdninstagram.com/v/t51.82787-15/835657708_18640424515027991_1173341551165914443_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=35BY_xnWtDoQ7kNvwGOZlvU&amp;_nc_oc=Adr0-a4_Q4gIVuBNzWBdNn8NKaHzxtlT6Je_hNET5HzMaFrJOiqfZnJt01OuJbVwM_Q&amp;_nc_zt=23&amp;_nc_ht=scontent-sjc3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=dElAzMn7cNwMXFlzhFrbfQ&amp;_nc_tpa=Q5bMBQLcacYLn6N8-_tLvyiVuVBQpT1EalTwiafg9QMBpfp5DHGmVVGoAYzqgM_UinYStF2WJnRtnp7G9g&amp;_nc_ct=FQQ1Ciw8FQoVAgAAAA&amp;oh=00_AQW4SIQ2lztfXK9vUZmZCFYO4tDw3JrDBEXFu2JguJtVPA&amp;oe=6B1911DF" alt="" class="t-thumb">
-      <div class="t-text">#ナイルレストランのムルギーランチ 頂いてきました。<br>チキンとポテトの甘みで程よ…</div>
-    </div>
-    <div class="t-date">2026-10-03 22:12</div>
-    <a class="t-open" href="https://www.threads.com/@ogata2104/post/DeCI6xfAYVT" target="_blank" rel="noopener noreferrer">Threadsで表示 &#9654;</a>
   </div>
   </div>
 </div>
