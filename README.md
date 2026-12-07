@@ -16,6 +16,7 @@ I just want to live a peaceful life.<br>
 </p>
 <p class="tagline-type">
 From TOKYO JAPAN<br>
+<br>
 <span class="tagline-type-jp">メッセージは<a href="#social-links">各種SNS</a>のDMより</span><br>
 For messages, please DM me on <a href="#social-links">social media</a>.
 </p>
