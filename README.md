@@ -463,6 +463,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Piece of My Heart - Big Brother &amp; The Holding Company">
+    <img src="https://i.scdn.co/image/ab67616d0000b273b6bd5786c0a512ec463f3cb7" alt="Piece of My Heart">
+    <div class="t-name">Piece of My Heart</div>
+    <div class="t-artist">Big Brother &amp; The Holding Company</div>
+    <a class="t-open" href="https://open.spotify.com/track/1xKQbqQtQWrtQS47fUJBtl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Me and Bobby McGee - Janis Joplin">
     <img src="https://i.scdn.co/image/ab67616d0000b273ecfff670e407b173c226b75c" alt="Me and Bobby McGee">
     <div class="t-name">Me and Bobby McGee</div>
@@ -576,12 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">とてと</div>
     <div class="t-artist">パペットスンスン</div>
     <a class="t-open" href="https://open.spotify.com/track/7fqcwlJrk5iGYhGDNJ48ac" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Green Greens - Coffee Date">
-    <img src="https://i.scdn.co/image/ab67616d0000b273629fdf416d8aaf66f125a268" alt="Green Greens">
-    <div class="t-name">Green Greens</div>
-    <div class="t-artist">Coffee Date</div>
-    <a class="t-open" href="https://open.spotify.com/track/089UG2BkmrVEeBMAYK5D2f" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
