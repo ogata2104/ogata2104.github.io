@@ -463,6 +463,60 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Mr. - KARA">
+    <img src="https://i.scdn.co/image/ab67616d0000b273d61f161cf91c518364bf615b" alt="Mr.">
+    <div class="t-name">Mr.</div>
+    <div class="t-artist">KARA</div>
+    <a class="t-open" href="https://open.spotify.com/track/0vL6l4IE1kcZgvNRhBnXkW" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="U Say (feat. Tyler, The Creator &amp; Jay Prince) - GoldLink">
+    <img src="https://i.scdn.co/image/ab67616d0000b273dd903a27cec0342b8bf6f602" alt="U Say (feat. Tyler, The Creator &amp; Jay Prince)">
+    <div class="t-name">U Say (feat. Tyler, The Creator &amp; Jay Prince)</div>
+    <div class="t-artist">GoldLink</div>
+    <a class="t-open" href="https://open.spotify.com/track/2p37Mfy2PWajgOS3i2aaep" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Man I Need - Olivia Dean">
+    <img src="https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417" alt="Man I Need">
+    <div class="t-name">Man I Need</div>
+    <div class="t-artist">Olivia Dean</div>
+    <a class="t-open" href="https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Golden - HUNTR/X">
+    <img src="https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4" alt="Golden">
+    <div class="t-name">Golden</div>
+    <div class="t-artist">HUNTR/X</div>
+    <a class="t-open" href="https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Can&#x27;t Do Without (My Baby) - Cosmo&#x27;s Midnight">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e3439c31982a8c4801044924" alt="Can&#x27;t Do Without (My Baby)">
+    <div class="t-name">Can&#x27;t Do Without (My Baby)</div>
+    <div class="t-artist">Cosmo&#x27;s Midnight</div>
+    <a class="t-open" href="https://open.spotify.com/track/4hG6H7xPvEleJD9QUEqaAS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="イケナイ太陽 - ORANGE RANGE">
+    <img src="https://i.scdn.co/image/ab67616d0000b273dce91774924868ea69bd4b87" alt="イケナイ太陽">
+    <div class="t-name">イケナイ太陽</div>
+    <div class="t-artist">ORANGE RANGE</div>
+    <a class="t-open" href="https://open.spotify.com/track/7emibp3qHeqNNYqZ2Y09xb" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="BANG BANG BANG - KR Ver. - BIGBANG">
+    <img src="https://i.scdn.co/image/ab67616d0000b2738c22c6d1dba584d35206a9f6" alt="BANG BANG BANG - KR Ver.">
+    <div class="t-name">BANG BANG BANG - KR Ver.</div>
+    <div class="t-artist">BIGBANG</div>
+    <a class="t-open" href="https://open.spotify.com/track/6iu311jZAJFLPgoIWgrA72" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="N.O. - Denki Groove">
+    <img src="https://i.scdn.co/image/ab67616d0000b273cd6dfed922f09a160a9cebbb" alt="N.O.">
+    <div class="t-name">N.O.</div>
+    <div class="t-artist">Denki Groove</div>
+    <a class="t-open" href="https://open.spotify.com/track/78mnqVs0eo5h3gR0E7pKwe" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="ダンスに間に合う - OYAT">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e649e23838e57a9cd990768a" alt="ダンスに間に合う">
+    <div class="t-name">ダンスに間に合う</div>
+    <div class="t-artist">OYAT</div>
+    <a class="t-open" href="https://open.spotify.com/track/2nCjPDbXo5yB4dq63ENPuF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="What Do You Mean? - Justin Bieber">
     <img src="https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de" alt="What Do You Mean?">
     <div class="t-name">What Do You Mean?</div>
@@ -528,60 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Levels - Original Version</div>
     <div class="t-artist">Avicii</div>
     <a class="t-open" href="https://open.spotify.com/track/6Xe9wT5xeZETPwtaP2ynUz" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Cosmic Girl - Remastered 2013 - Jamiroquai">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1" alt="Cosmic Girl - Remastered 2013">
-    <div class="t-name">Cosmic Girl - Remastered 2013</div>
-    <div class="t-artist">Jamiroquai</div>
-    <a class="t-open" href="https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Twinkle Snow Powdery Snow - Perfume">
-    <img src="https://i.scdn.co/image/ab67616d0000b27306ca33f0236a9b67e18e2a85" alt="Twinkle Snow Powdery Snow">
-    <div class="t-name">Twinkle Snow Powdery Snow</div>
-    <div class="t-artist">Perfume</div>
-    <a class="t-open" href="https://open.spotify.com/track/0fqpebgPghAzMlJU09D6ZH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="NOTHING ELSE 2 - TOWA TEI">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d348c6843f4ae660cdceb5bc" alt="NOTHING ELSE 2">
-    <div class="t-name">NOTHING ELSE 2</div>
-    <div class="t-artist">TOWA TEI</div>
-    <a class="t-open" href="https://open.spotify.com/track/1KoEpMzbhh083xCkySmJqN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="とてと - パペットスンスン">
-    <img src="https://i.scdn.co/image/ab67616d0000b273bd34f4d030a98a06c642d648" alt="とてと">
-    <div class="t-name">とてと</div>
-    <div class="t-artist">パペットスンスン</div>
-    <a class="t-open" href="https://open.spotify.com/track/7fqcwlJrk5iGYhGDNJ48ac" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="flowers - Nujabes">
-    <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="flowers">
-    <div class="t-name">flowers</div>
-    <div class="t-artist">Nujabes</div>
-    <a class="t-open" href="https://open.spotify.com/track/00P7qBMdsxcgS4EnnAhf43" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="NOT CUTE ANYMORE - Holiday Party ver. - ILLIT">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730ae37dded1fac2ac93610259" alt="NOT CUTE ANYMORE - Holiday Party ver.">
-    <div class="t-name">NOT CUTE ANYMORE - Holiday Party ver.</div>
-    <div class="t-artist">ILLIT</div>
-    <a class="t-open" href="https://open.spotify.com/track/34E2VK7s9Gs7k5ryMxOftR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Piece of My Heart - Big Brother &amp; The Holding Company">
-    <img src="https://i.scdn.co/image/ab67616d0000b273b6bd5786c0a512ec463f3cb7" alt="Piece of My Heart">
-    <div class="t-name">Piece of My Heart</div>
-    <div class="t-artist">Big Brother &amp; The Holding Company</div>
-    <a class="t-open" href="https://open.spotify.com/track/1xKQbqQtQWrtQS47fUJBtl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Me and Bobby McGee - Janis Joplin">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ecfff670e407b173c226b75c" alt="Me and Bobby McGee">
-    <div class="t-name">Me and Bobby McGee</div>
-    <div class="t-artist">Janis Joplin</div>
-    <a class="t-open" href="https://open.spotify.com/track/3X4IQODzJjZnWeWaqj269w" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="One Short Day - Cynthia Erivo">
-    <img src="https://i.scdn.co/image/ab67616d0000b27341ded89391c5350f6b8f991c" alt="One Short Day">
-    <div class="t-name">One Short Day</div>
-    <div class="t-artist">Cynthia Erivo</div>
-    <a class="t-open" href="https://open.spotify.com/track/4jNerIJa2IOeL5gVDvMNLW" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
