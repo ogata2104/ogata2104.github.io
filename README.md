@@ -462,6 +462,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="スパークル - movie ver. - RADWIMPS">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a0abdc8306966fee2e9076b2" alt="スパークル - movie ver.">
+    <div class="t-name">スパークル - movie ver.</div>
+    <div class="t-artist">RADWIMPS</div>
+    <a class="t-open" href="https://open.spotify.com/track/1TFv0KXyFvC7eCP2ury0KV" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Good Time - Owl City">
     <img src="https://i.scdn.co/image/ab67616d0000b27386a7e6f6153a762fc5c266c4" alt="Good Time">
     <div class="t-name">Good Time</div>
@@ -569,12 +575,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">TUI</div>
     <div class="t-artist">FKJ</div>
     <a class="t-open" href="https://open.spotify.com/track/0syxBXqvW4MhO3yYGcxkuw" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Self Control (方舟に曳かれて) - TM NETWORK">
-    <img src="https://i.scdn.co/image/ab67616d0000b27378dda3216b558e7017b6a822" alt="Self Control (方舟に曳かれて)">
-    <div class="t-name">Self Control (方舟に曳かれて)</div>
-    <div class="t-artist">TM NETWORK</div>
-    <a class="t-open" href="https://open.spotify.com/track/0XCbkMFU8U6dyhTAQvSm0s" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
