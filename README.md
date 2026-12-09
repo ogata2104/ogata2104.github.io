@@ -463,6 +463,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Dream Weaver - Gary Wright">
+    <img src="https://i.scdn.co/image/ab67616d0000b2730c51c850e900c074c093fce6" alt="Dream Weaver">
+    <div class="t-name">Dream Weaver</div>
+    <div class="t-artist">Gary Wright</div>
+    <a class="t-open" href="https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Mr. - KARA">
     <img src="https://i.scdn.co/image/ab67616d0000b273d61f161cf91c518364bf615b" alt="Mr.">
     <div class="t-name">Mr.</div>
@@ -576,12 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Time of Our Lives</div>
     <div class="t-artist">Pitbull</div>
     <a class="t-open" href="https://open.spotify.com/track/2bJvI42r8EF3wxjOuDav4r" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Levels - Original Version - Avicii">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ffb343926530168be4724dd4" alt="Levels - Original Version">
-    <div class="t-name">Levels - Original Version</div>
-    <div class="t-artist">Avicii</div>
-    <a class="t-open" href="https://open.spotify.com/track/6Xe9wT5xeZETPwtaP2ynUz" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
