@@ -463,6 +463,36 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="NOTHING ELSE 2 - TOWA TEI">
+    <img src="https://i.scdn.co/image/ab67616d0000b273d348c6843f4ae660cdceb5bc" alt="NOTHING ELSE 2">
+    <div class="t-name">NOTHING ELSE 2</div>
+    <div class="t-artist">TOWA TEI</div>
+    <a class="t-open" href="https://open.spotify.com/track/1KoEpMzbhh083xCkySmJqN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Stay With Me - Sam Smith">
+    <img src="https://i.scdn.co/image/ab67616d0000b273899983dd29114e8b29fb051b" alt="Stay With Me">
+    <div class="t-name">Stay With Me</div>
+    <div class="t-artist">Sam Smith</div>
+    <a class="t-open" href="https://open.spotify.com/track/7876ppTxozBmoZ2EZZqV1i" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Her Favorite Song - Mayer Hawthorne">
+    <img src="https://i.scdn.co/image/ab67616d0000b2733f8bb8f846f3eff23924768d" alt="Her Favorite Song">
+    <div class="t-name">Her Favorite Song</div>
+    <div class="t-artist">Mayer Hawthorne</div>
+    <a class="t-open" href="https://open.spotify.com/track/5p50Y4YcBSjQYd481iVrzv" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Relationships - HAIM">
+    <img src="https://i.scdn.co/image/ab67616d0000b273895e6b85c10904a27bfa97d3" alt="Relationships">
+    <div class="t-name">Relationships</div>
+    <div class="t-artist">HAIM</div>
+    <a class="t-open" href="https://open.spotify.com/track/3QBNfI9ZyLVSgWoF9xw413" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="蛍の光(AULD LANG SYNE) - Instrumental Cover Ver. - NIYARI計画">
+    <img src="https://i.scdn.co/image/ab67616d0000b273b153f03178f365d4be8838bf" alt="蛍の光(AULD LANG SYNE) - Instrumental Cover Ver.">
+    <div class="t-name">蛍の光(AULD LANG SYNE) - Instrumental Cover Ver.</div>
+    <div class="t-artist">NIYARI計画</div>
+    <a class="t-open" href="https://open.spotify.com/track/755a4tZiOWsiNmwQitSwPT" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Dream Weaver - Gary Wright">
     <img src="https://i.scdn.co/image/ab67616d0000b2730c51c850e900c074c093fce6" alt="Dream Weaver">
     <div class="t-name">Dream Weaver</div>
@@ -552,36 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Happy - From &quot;Despicable Me 2&quot;</div>
     <div class="t-artist">Pharrell Williams</div>
     <a class="t-open" href="https://open.spotify.com/track/60nZcImufyMA1MKQY3dcCH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Because Of You - Ne-Yo">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ec4f8c81eb9ddee00e01798d" alt="Because Of You">
-    <div class="t-name">Because Of You</div>
-    <div class="t-artist">Ne-Yo</div>
-    <a class="t-open" href="https://open.spotify.com/track/6CFPFnS9EcLs2I0nWqtWci" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="This Girl (Kungs Vs. Cookin&#x27; On 3 Burners) - Kungs">
-    <img src="https://i.scdn.co/image/ab67616d0000b273af72d0856c5527dc97f3ea08" alt="This Girl (Kungs Vs. Cookin&#x27; On 3 Burners)">
-    <div class="t-name">This Girl (Kungs Vs. Cookin&#x27; On 3 Burners)</div>
-    <div class="t-artist">Kungs</div>
-    <a class="t-open" href="https://open.spotify.com/track/1A8j067qyiNwQnZT0bzUpZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="NO WAY - DONGURIZU">
-    <img src="https://i.scdn.co/image/ab67616d0000b27333428b64f27c48685c59de3b" alt="NO WAY">
-    <div class="t-name">NO WAY</div>
-    <div class="t-artist">DONGURIZU</div>
-    <a class="t-open" href="https://open.spotify.com/track/2vjH6qrmEcwrvEQ5WGipUM" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Crazy Dream - Tom Misch">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d9caf4e20a518b17fc00957f" alt="Crazy Dream">
-    <div class="t-name">Crazy Dream</div>
-    <div class="t-artist">Tom Misch</div>
-    <a class="t-open" href="https://open.spotify.com/track/4x2PnUoTIoP8DeJwFlW1wv" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Time of Our Lives - Pitbull">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e6efeff81a318670a292090f" alt="Time of Our Lives">
-    <div class="t-name">Time of Our Lives</div>
-    <div class="t-artist">Pitbull</div>
-    <a class="t-open" href="https://open.spotify.com/track/2bJvI42r8EF3wxjOuDav4r" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
