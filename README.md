@@ -462,6 +462,18 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Celebration - Kool &amp; The Gang">
+    <img src="https://i.scdn.co/image/ab67616d0000b273887b7c596249f628db6c6473" alt="Celebration">
+    <div class="t-name">Celebration</div>
+    <div class="t-artist">Kool &amp; The Gang</div>
+    <a class="t-open" href="https://open.spotify.com/track/3K7Q9PHUWPTaknlbFPThn2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="On The Floor - Jennifer Lopez">
+    <img src="https://i.scdn.co/image/ab67616d0000b273d7b2aa3834b82b1cbe899a48" alt="On The Floor">
+    <div class="t-name">On The Floor</div>
+    <div class="t-artist">Jennifer Lopez</div>
+    <a class="t-open" href="https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Hole in My Heart (All The Way To China) - Cyndi Lauper">
     <img src="https://i.scdn.co/image/ab67616d0000b273d26847c68a0002d364b1ca3d" alt="Hole in My Heart (All The Way To China)">
     <div class="t-name">Hole in My Heart (All The Way To China)</div>
@@ -563,18 +575,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Can&#x27;t Do Without (My Baby)</div>
     <div class="t-artist">Cosmo&#x27;s Midnight</div>
     <a class="t-open" href="https://open.spotify.com/track/4hG6H7xPvEleJD9QUEqaAS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="イケナイ太陽 - ORANGE RANGE">
-    <img src="https://i.scdn.co/image/ab67616d0000b273dce91774924868ea69bd4b87" alt="イケナイ太陽">
-    <div class="t-name">イケナイ太陽</div>
-    <div class="t-artist">ORANGE RANGE</div>
-    <a class="t-open" href="https://open.spotify.com/track/7emibp3qHeqNNYqZ2Y09xb" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="BANG BANG BANG - KR Ver. - BIGBANG">
-    <img src="https://i.scdn.co/image/ab67616d0000b2738c22c6d1dba584d35206a9f6" alt="BANG BANG BANG - KR Ver.">
-    <div class="t-name">BANG BANG BANG - KR Ver.</div>
-    <div class="t-artist">BIGBANG</div>
-    <a class="t-open" href="https://open.spotify.com/track/6iu311jZAJFLPgoIWgrA72" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
