@@ -462,6 +462,30 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Hole in My Heart (All The Way To China) - Cyndi Lauper">
+    <img src="https://i.scdn.co/image/ab67616d0000b273d26847c68a0002d364b1ca3d" alt="Hole in My Heart (All The Way To China)">
+    <div class="t-name">Hole in My Heart (All The Way To China)</div>
+    <div class="t-artist">Cyndi Lauper</div>
+    <a class="t-open" href="https://open.spotify.com/track/5qRhDFx1Om4yu6UQv0WKLh" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Girlfriend - Avril Lavigne">
+    <img src="https://i.scdn.co/image/ab67616d0000b273476cdf5837ae39eee951cc15" alt="Girlfriend">
+    <div class="t-name">Girlfriend</div>
+    <div class="t-artist">Avril Lavigne</div>
+    <a class="t-open" href="https://open.spotify.com/track/45hOioMDJktr86iKDHC8gr" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Give Me Up - Michaël Fortunati">
+    <img src="https://i.scdn.co/image/ab67616d0000b2734187583923aa120b6299efa6" alt="Give Me Up">
+    <div class="t-name">Give Me Up</div>
+    <div class="t-artist">Michaël Fortunati</div>
+    <a class="t-open" href="https://open.spotify.com/track/3oDg58zzUvhX9YysQm31tN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Never Gonna Give You Up - 2022 Remaster - Rick Astley">
+    <img src="https://i.scdn.co/image/ab67616d0000b2733a67639779ccabd632e1a80e" alt="Never Gonna Give You Up - 2022 Remaster">
+    <div class="t-name">Never Gonna Give You Up - 2022 Remaster</div>
+    <div class="t-artist">Rick Astley</div>
+    <a class="t-open" href="https://open.spotify.com/track/0yNttAVwMr39qyODHNIkrY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="スパークル - movie ver. - RADWIMPS">
     <img src="https://i.scdn.co/image/ab67616d0000b273a0abdc8306966fee2e9076b2" alt="スパークル - movie ver.">
     <div class="t-name">スパークル - movie ver.</div>
@@ -551,30 +575,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">BANG BANG BANG - KR Ver.</div>
     <div class="t-artist">BIGBANG</div>
     <a class="t-open" href="https://open.spotify.com/track/6iu311jZAJFLPgoIWgrA72" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="N.O. - Denki Groove">
-    <img src="https://i.scdn.co/image/ab67616d0000b273cd6dfed922f09a160a9cebbb" alt="N.O.">
-    <div class="t-name">N.O.</div>
-    <div class="t-artist">Denki Groove</div>
-    <a class="t-open" href="https://open.spotify.com/track/78mnqVs0eo5h3gR0E7pKwe" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="ダンスに間に合う - OYAT">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e649e23838e57a9cd990768a" alt="ダンスに間に合う">
-    <div class="t-name">ダンスに間に合う</div>
-    <div class="t-artist">OYAT</div>
-    <a class="t-open" href="https://open.spotify.com/track/2nCjPDbXo5yB4dq63ENPuF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="What Do You Mean? - Justin Bieber">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f46b9d202509a8f7384b90de" alt="What Do You Mean?">
-    <div class="t-name">What Do You Mean?</div>
-    <div class="t-artist">Justin Bieber</div>
-    <a class="t-open" href="https://open.spotify.com/track/4B0JvthVoAAuygILe3n4Bs" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="TUI - FKJ">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730324f3751e44962fff83e72a" alt="TUI">
-    <div class="t-name">TUI</div>
-    <div class="t-artist">FKJ</div>
-    <a class="t-open" href="https://open.spotify.com/track/0syxBXqvW4MhO3yYGcxkuw" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
