@@ -461,6 +461,36 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Gee - Girls&#x27; Generation">
+    <img src="https://i.scdn.co/image/ab67616d0000b2739b57e9b31c831fb2137c38e2" alt="Gee">
+    <div class="t-name">Gee</div>
+    <div class="t-artist">Girls&#x27; Generation</div>
+    <a class="t-open" href="https://open.spotify.com/track/0t7kjpVLgOYITrSfFCoBEA" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Dancing Queen - ABBA">
+    <img src="https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0" alt="Dancing Queen">
+    <div class="t-name">Dancing Queen</div>
+    <div class="t-artist">ABBA</div>
+    <a class="t-open" href="https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Dream Weaver - Gary Wright">
+    <img src="https://i.scdn.co/image/ab67616d0000b2730c51c850e900c074c093fce6" alt="Dream Weaver">
+    <div class="t-name">Dream Weaver</div>
+    <div class="t-artist">Gary Wright</div>
+    <a class="t-open" href="https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Canned Heat - Jamiroquai">
+    <img src="https://i.scdn.co/image/ab67616d0000b2734ccb64f022a53d3e8ec84a20" alt="Canned Heat">
+    <div class="t-name">Canned Heat</div>
+    <div class="t-artist">Jamiroquai</div>
+    <a class="t-open" href="https://open.spotify.com/track/47oS7xB31QQUyPCgHpM3VZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version - Tokyo Disneyland">
+    <img src="https://i.scdn.co/image/ab67616d0000b27389bd1a76f23a4756fac48c3b" alt="Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version">
+    <div class="t-name">Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version</div>
+    <div class="t-artist">Tokyo Disneyland</div>
+    <a class="t-open" href="https://open.spotify.com/track/6321fE3kPrRZ79xbAekqOS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Good Time - Owl City">
     <img src="https://i.scdn.co/image/ab67616d0000b27386a7e6f6153a762fc5c266c4" alt="Good Time">
     <div class="t-name">Good Time</div>
@@ -538,36 +568,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Relationships</div>
     <div class="t-artist">HAIM</div>
     <a class="t-open" href="https://open.spotify.com/track/3QBNfI9ZyLVSgWoF9xw413" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Dream Weaver - Gary Wright">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730c51c850e900c074c093fce6" alt="Dream Weaver">
-    <div class="t-name">Dream Weaver</div>
-    <div class="t-artist">Gary Wright</div>
-    <a class="t-open" href="https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Mr. - KARA">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d61f161cf91c518364bf615b" alt="Mr.">
-    <div class="t-name">Mr.</div>
-    <div class="t-artist">KARA</div>
-    <a class="t-open" href="https://open.spotify.com/track/0vL6l4IE1kcZgvNRhBnXkW" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="U Say (feat. Tyler, The Creator &amp; Jay Prince) - GoldLink">
-    <img src="https://i.scdn.co/image/ab67616d0000b273dd903a27cec0342b8bf6f602" alt="U Say (feat. Tyler, The Creator &amp; Jay Prince)">
-    <div class="t-name">U Say (feat. Tyler, The Creator &amp; Jay Prince)</div>
-    <div class="t-artist">GoldLink</div>
-    <a class="t-open" href="https://open.spotify.com/track/2p37Mfy2PWajgOS3i2aaep" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Man I Need - Olivia Dean">
-    <img src="https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417" alt="Man I Need">
-    <div class="t-name">Man I Need</div>
-    <div class="t-artist">Olivia Dean</div>
-    <a class="t-open" href="https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Golden - HUNTR/X">
-    <img src="https://i.scdn.co/image/ab67616d0000b2734dcb6c5df15cf74596ab25a4" alt="Golden">
-    <div class="t-name">Golden</div>
-    <div class="t-artist">HUNTR/X</div>
-    <a class="t-open" href="https://open.spotify.com/track/1CPZ5BxNNd0n0nF4Orb9JS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
