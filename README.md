@@ -463,6 +463,30 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="180 - CreativeDrugStore">
+    <img src="https://i.scdn.co/image/ab67616d0000b273d1e955cfbd38052181734b0b" alt="180">
+    <div class="t-name">180</div>
+    <div class="t-artist">CreativeDrugStore</div>
+    <a class="t-open" href="https://open.spotify.com/track/1OllvQfAcBggVbAw5OU7yZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="ダンスに間に合う - OYAT">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e649e23838e57a9cd990768a" alt="ダンスに間に合う">
+    <div class="t-name">ダンスに間に合う</div>
+    <div class="t-artist">OYAT</div>
+    <a class="t-open" href="https://open.spotify.com/track/2nCjPDbXo5yB4dq63ENPuF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Wake Me Up - Avicii">
+    <img src="https://i.scdn.co/image/ab67616d0000b273162c5d6dbf1dc3965d1a391a" alt="Wake Me Up">
+    <div class="t-name">Wake Me Up</div>
+    <div class="t-artist">Avicii</div>
+    <a class="t-open" href="https://open.spotify.com/track/3B0irDyS69y5eAz15xV2Ee" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Wait for Me - Daryl Hall &amp; John Oates">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f1272bef5a8111251198085d" alt="Wait for Me">
+    <div class="t-name">Wait for Me</div>
+    <div class="t-artist">Daryl Hall &amp; John Oates</div>
+    <a class="t-open" href="https://open.spotify.com/track/3wiM6jj066wDeNaCnxKsRk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="flowers - Nujabes">
     <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="flowers">
     <div class="t-name">flowers</div>
@@ -558,30 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">NOT CUTE ANYMORE - Holiday Party ver.</div>
     <div class="t-artist">ILLIT</div>
     <a class="t-open" href="https://open.spotify.com/track/34E2VK7s9Gs7k5ryMxOftR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Let&#x27;s Groove - Earth, Wind &amp; Fire">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e691caf11b86a3729899a304" alt="Let&#x27;s Groove">
-    <div class="t-name">Let&#x27;s Groove</div>
-    <div class="t-artist">Earth, Wind &amp; Fire</div>
-    <a class="t-open" href="https://open.spotify.com/track/3koCCeSaVUyrRo3N2gHrd8" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="This Girl (Kungs Vs. Cookin&#x27; On 3 Burners) - Kungs">
-    <img src="https://i.scdn.co/image/ab67616d0000b273af72d0856c5527dc97f3ea08" alt="This Girl (Kungs Vs. Cookin&#x27; On 3 Burners)">
-    <div class="t-name">This Girl (Kungs Vs. Cookin&#x27; On 3 Burners)</div>
-    <div class="t-artist">Kungs</div>
-    <a class="t-open" href="https://open.spotify.com/track/1A8j067qyiNwQnZT0bzUpZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Emotional Intelligence - Chaos In The CBD">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730d8286776d39d70c27bea553" alt="Emotional Intelligence">
-    <div class="t-name">Emotional Intelligence</div>
-    <div class="t-artist">Chaos In The CBD</div>
-    <a class="t-open" href="https://open.spotify.com/track/3yMYs3jJdAPxMgqb0CYZUG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="P.Y.T. (Pretty Young Thing) - Michael Jackson">
-    <img src="https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5" alt="P.Y.T. (Pretty Young Thing)">
-    <div class="t-name">P.Y.T. (Pretty Young Thing)</div>
-    <div class="t-artist">Michael Jackson</div>
-    <a class="t-open" href="https://open.spotify.com/track/1CgmY8fVN7kstVDZmsdM5k" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
