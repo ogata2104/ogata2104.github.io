@@ -462,6 +462,48 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Presence I - STUTS">
+    <img src="https://i.scdn.co/image/ab67616d0000b2739d3c17cc3bdb8115f782f621" alt="Presence I">
+    <div class="t-name">Presence I</div>
+    <div class="t-artist">STUTS</div>
+    <a class="t-open" href="https://open.spotify.com/track/67ac4Gv6M977YUNSPY71LI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Grand Escape - From &quot;Weathering With You&quot; - Shayne Orok">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e7fdfe03b4082f64272d9337" alt="Grand Escape - From &quot;Weathering With You&quot;">
+    <div class="t-name">Grand Escape - From &quot;Weathering With You&quot;</div>
+    <div class="t-artist">Shayne Orok</div>
+    <a class="t-open" href="https://open.spotify.com/track/17f6fDJCHRQta3LbXFlsSl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="新宝島 - sakanaction">
+    <img src="https://i.scdn.co/image/ab67616d0000b2733bffc3038f2ace41272d9952" alt="新宝島">
+    <div class="t-name">新宝島</div>
+    <div class="t-artist">sakanaction</div>
+    <a class="t-open" href="https://open.spotify.com/track/4a48lWUd64bZgHUDx0GZlj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="とてと - PUPPET SUNSUN">
+    <img src="https://i.scdn.co/image/ab67616d0000b273bd34f4d030a98a06c642d648" alt="とてと">
+    <div class="t-name">とてと</div>
+    <div class="t-artist">PUPPET SUNSUN</div>
+    <a class="t-open" href="https://open.spotify.com/track/7fqcwlJrk5iGYhGDNJ48ac" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="traveling - Hikaru Utada">
+    <img src="https://i.scdn.co/image/ab67616d0000b27358aff8f2aee2be5726d0bf71" alt="traveling">
+    <div class="t-name">traveling</div>
+    <div class="t-artist">Hikaru Utada</div>
+    <a class="t-open" href="https://open.spotify.com/track/6OxxzC0HsX7zK3ZO3q79H6" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Celebration - Kool &amp; The Gang">
+    <img src="https://i.scdn.co/image/ab67616d0000b273887b7c596249f628db6c6473" alt="Celebration">
+    <div class="t-name">Celebration</div>
+    <div class="t-artist">Kool &amp; The Gang</div>
+    <a class="t-open" href="https://open.spotify.com/track/3K7Q9PHUWPTaknlbFPThn2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Magnetic - ILLIT">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f037c5fb9de6c78726cb8e2c" alt="Magnetic">
+    <div class="t-name">Magnetic</div>
+    <div class="t-artist">ILLIT</div>
+    <a class="t-open" href="https://open.spotify.com/track/1aKvZDoLGkNMxoRYgkckZG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="NOT CUTE ANYMORE - Holiday Party ver. - ILLIT">
     <img src="https://i.scdn.co/image/ab67616d0000b2730ae37dded1fac2ac93610259" alt="NOT CUTE ANYMORE - Holiday Party ver.">
     <div class="t-name">NOT CUTE ANYMORE - Holiday Party ver.</div>
@@ -533,48 +575,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Only You</div>
     <div class="t-artist">Ginger Root</div>
     <a class="t-open" href="https://open.spotify.com/track/0I50Bs22HqESirPg66IkE2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Girlfriend - Avril Lavigne">
-    <img src="https://i.scdn.co/image/ab67616d0000b273476cdf5837ae39eee951cc15" alt="Girlfriend">
-    <div class="t-name">Girlfriend</div>
-    <div class="t-artist">Avril Lavigne</div>
-    <a class="t-open" href="https://open.spotify.com/track/45hOioMDJktr86iKDHC8gr" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Never Gonna Give You Up - 2022 Remaster - Rick Astley">
-    <img src="https://i.scdn.co/image/ab67616d0000b2733a67639779ccabd632e1a80e" alt="Never Gonna Give You Up - 2022 Remaster">
-    <div class="t-name">Never Gonna Give You Up - 2022 Remaster</div>
-    <div class="t-artist">Rick Astley</div>
-    <a class="t-open" href="https://open.spotify.com/track/0yNttAVwMr39qyODHNIkrY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Gee - Girls&#x27; Generation">
-    <img src="https://i.scdn.co/image/ab67616d0000b2739b57e9b31c831fb2137c38e2" alt="Gee">
-    <div class="t-name">Gee</div>
-    <div class="t-artist">Girls&#x27; Generation</div>
-    <a class="t-open" href="https://open.spotify.com/track/0t7kjpVLgOYITrSfFCoBEA" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Dancing Queen - ABBA">
-    <img src="https://i.scdn.co/image/ab67616d0000b27370f7a1b35d5165c85b95a0e0" alt="Dancing Queen">
-    <div class="t-name">Dancing Queen</div>
-    <div class="t-artist">ABBA</div>
-    <a class="t-open" href="https://open.spotify.com/track/0GjEhVFGZW8afUYGChu3Rr" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Dream Weaver - Gary Wright">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730c51c850e900c074c093fce6" alt="Dream Weaver">
-    <div class="t-name">Dream Weaver</div>
-    <div class="t-artist">Gary Wright</div>
-    <a class="t-open" href="https://open.spotify.com/track/74DrA5fFoGSy4xgkZarZtP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Canned Heat - Jamiroquai">
-    <img src="https://i.scdn.co/image/ab67616d0000b2734ccb64f022a53d3e8ec84a20" alt="Canned Heat">
-    <div class="t-name">Canned Heat</div>
-    <div class="t-artist">Jamiroquai</div>
-    <a class="t-open" href="https://open.spotify.com/track/47oS7xB31QQUyPCgHpM3VZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version - Tokyo Disneyland">
-    <img src="https://i.scdn.co/image/ab67616d0000b27389bd1a76f23a4756fac48c3b" alt="Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version">
-    <div class="t-name">Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version</div>
-    <div class="t-artist">Tokyo Disneyland</div>
-    <a class="t-open" href="https://open.spotify.com/track/6321fE3kPrRZ79xbAekqOS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
