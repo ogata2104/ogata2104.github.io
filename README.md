@@ -371,25 +371,26 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 19; }
-.spotify-card:nth-child(2) { z-index: 18; }
-.spotify-card:nth-child(3) { z-index: 17; }
-.spotify-card:nth-child(4) { z-index: 16; }
-.spotify-card:nth-child(5) { z-index: 15; }
-.spotify-card:nth-child(6) { z-index: 14; }
-.spotify-card:nth-child(7) { z-index: 13; }
-.spotify-card:nth-child(8) { z-index: 12; }
-.spotify-card:nth-child(9) { z-index: 11; }
-.spotify-card:nth-child(10) { z-index: 10; }
-.spotify-card:nth-child(11) { z-index: 9; }
-.spotify-card:nth-child(12) { z-index: 8; }
-.spotify-card:nth-child(13) { z-index: 7; }
-.spotify-card:nth-child(14) { z-index: 6; }
-.spotify-card:nth-child(15) { z-index: 5; }
-.spotify-card:nth-child(16) { z-index: 4; }
-.spotify-card:nth-child(17) { z-index: 3; }
-.spotify-card:nth-child(18) { z-index: 2; }
-.spotify-card:nth-child(19) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 20; }
+.spotify-card:nth-child(2) { z-index: 19; }
+.spotify-card:nth-child(3) { z-index: 18; }
+.spotify-card:nth-child(4) { z-index: 17; }
+.spotify-card:nth-child(5) { z-index: 16; }
+.spotify-card:nth-child(6) { z-index: 15; }
+.spotify-card:nth-child(7) { z-index: 14; }
+.spotify-card:nth-child(8) { z-index: 13; }
+.spotify-card:nth-child(9) { z-index: 12; }
+.spotify-card:nth-child(10) { z-index: 11; }
+.spotify-card:nth-child(11) { z-index: 10; }
+.spotify-card:nth-child(12) { z-index: 9; }
+.spotify-card:nth-child(13) { z-index: 8; }
+.spotify-card:nth-child(14) { z-index: 7; }
+.spotify-card:nth-child(15) { z-index: 6; }
+.spotify-card:nth-child(16) { z-index: 5; }
+.spotify-card:nth-child(17) { z-index: 4; }
+.spotify-card:nth-child(18) { z-index: 3; }
+.spotify-card:nth-child(19) { z-index: 2; }
+.spotify-card:nth-child(20) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -462,6 +463,48 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="MR.TAXI - Girls&#x27; Generation">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e2c8d35f03582be107d926d9" alt="MR.TAXI">
+    <div class="t-name">MR.TAXI</div>
+    <div class="t-artist">Girls&#x27; Generation</div>
+    <a class="t-open" href="https://open.spotify.com/track/1c3oXbLjgbetYZdFBmWFNT" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="360 - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="360">
+    <div class="t-name">360</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/4w2GLmK2wnioVnb5CPQeex" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Can&#x27;t Do Without (My Baby) - Cosmo&#x27;s Midnight">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e3439c31982a8c4801044924" alt="Can&#x27;t Do Without (My Baby)">
+    <div class="t-name">Can&#x27;t Do Without (My Baby)</div>
+    <div class="t-artist">Cosmo&#x27;s Midnight</div>
+    <a class="t-open" href="https://open.spotify.com/track/4hG6H7xPvEleJD9QUEqaAS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="HOT - SEVENTEEN">
+    <img src="https://i.scdn.co/image/ab67616d0000b273decd839dd4fef3faf64c5fd5" alt="HOT">
+    <div class="t-name">HOT</div>
+    <div class="t-artist">SEVENTEEN</div>
+    <a class="t-open" href="https://open.spotify.com/track/6I2tqFhk8tq69iursYxuxd" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Golden - HUNTR/X">
+    <img src="https://i.scdn.co/image/ab67616d0000b273333392a83a4514ae635ed982" alt="Golden">
+    <div class="t-name">Golden</div>
+    <div class="t-artist">HUNTR/X</div>
+    <a class="t-open" href="https://open.spotify.com/track/5Cp75TUMrHF6c8xbhdligS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="BAD - ATEEZ">
+    <img src="https://i.scdn.co/image/ab67616d0000b2737590080ed9af4e12cc604c45" alt="BAD">
+    <div class="t-name">BAD</div>
+    <div class="t-artist">ATEEZ</div>
+    <a class="t-open" href="https://open.spotify.com/track/7xIX566RcjiBHRBrFzFEh3" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="ココロオドル -original version- - nobodyknows+">
+    <img src="https://i.scdn.co/image/ab67616d0000b2732814571b49ebfdf9935f6e55" alt="ココロオドル -original version-">
+    <div class="t-name">ココロオドル -original version-</div>
+    <div class="t-artist">nobodyknows+</div>
+    <a class="t-open" href="https://open.spotify.com/track/5tcnPaFhcpSLx7ihFwI9DM" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Presence I - STUTS">
     <img src="https://i.scdn.co/image/ab67616d0000b2739d3c17cc3bdb8115f782f621" alt="Presence I">
     <div class="t-name">Presence I</div>
@@ -539,42 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Just Dance</div>
     <div class="t-artist">Lady Gaga</div>
     <a class="t-open" href="https://open.spotify.com/track/1dzQoRqT5ucxXVaAhTcT0J" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Cosmic Girl - Remastered 2013 - Jamiroquai">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1" alt="Cosmic Girl - Remastered 2013">
-    <div class="t-name">Cosmic Girl - Remastered 2013</div>
-    <div class="t-artist">Jamiroquai</div>
-    <a class="t-open" href="https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="About Damn Time - Lizzo">
-    <img src="https://i.scdn.co/image/ab67616d0000b273719683dadb742c14a81be63d" alt="About Damn Time">
-    <div class="t-name">About Damn Time</div>
-    <div class="t-artist">Lizzo</div>
-    <a class="t-open" href="https://open.spotify.com/track/6HMtHNpW6YPi1hrw9tgF8P" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Man I Need - Olivia Dean">
-    <img src="https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417" alt="Man I Need">
-    <div class="t-name">Man I Need</div>
-    <div class="t-artist">Olivia Dean</div>
-    <a class="t-open" href="https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="After LIKE - IVE">
-    <img src="https://i.scdn.co/image/ab67616d0000b27387f53da5fb4ab1171766b2d5" alt="After LIKE">
-    <div class="t-name">After LIKE</div>
-    <div class="t-artist">IVE</div>
-    <a class="t-open" href="https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Green Greens - Coffee Date">
-    <img src="https://i.scdn.co/image/ab67616d0000b273629fdf416d8aaf66f125a268" alt="Green Greens">
-    <div class="t-name">Green Greens</div>
-    <div class="t-artist">Coffee Date</div>
-    <a class="t-open" href="https://open.spotify.com/track/089UG2BkmrVEeBMAYK5D2f" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Only You - Ginger Root">
-    <img src="https://i.scdn.co/image/ab67616d0000b273eb7e5ecc0e1513ee7a3313a5" alt="Only You">
-    <div class="t-name">Only You</div>
-    <div class="t-artist">Ginger Root</div>
-    <a class="t-open" href="https://open.spotify.com/track/0I50Bs22HqESirPg66IkE2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
