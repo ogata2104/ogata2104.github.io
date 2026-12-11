@@ -371,23 +371,25 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 17; }
-.spotify-card:nth-child(2) { z-index: 16; }
-.spotify-card:nth-child(3) { z-index: 15; }
-.spotify-card:nth-child(4) { z-index: 14; }
-.spotify-card:nth-child(5) { z-index: 13; }
-.spotify-card:nth-child(6) { z-index: 12; }
-.spotify-card:nth-child(7) { z-index: 11; }
-.spotify-card:nth-child(8) { z-index: 10; }
-.spotify-card:nth-child(9) { z-index: 9; }
-.spotify-card:nth-child(10) { z-index: 8; }
-.spotify-card:nth-child(11) { z-index: 7; }
-.spotify-card:nth-child(12) { z-index: 6; }
-.spotify-card:nth-child(13) { z-index: 5; }
-.spotify-card:nth-child(14) { z-index: 4; }
-.spotify-card:nth-child(15) { z-index: 3; }
-.spotify-card:nth-child(16) { z-index: 2; }
-.spotify-card:nth-child(17) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 19; }
+.spotify-card:nth-child(2) { z-index: 18; }
+.spotify-card:nth-child(3) { z-index: 17; }
+.spotify-card:nth-child(4) { z-index: 16; }
+.spotify-card:nth-child(5) { z-index: 15; }
+.spotify-card:nth-child(6) { z-index: 14; }
+.spotify-card:nth-child(7) { z-index: 13; }
+.spotify-card:nth-child(8) { z-index: 12; }
+.spotify-card:nth-child(9) { z-index: 11; }
+.spotify-card:nth-child(10) { z-index: 10; }
+.spotify-card:nth-child(11) { z-index: 9; }
+.spotify-card:nth-child(12) { z-index: 8; }
+.spotify-card:nth-child(13) { z-index: 7; }
+.spotify-card:nth-child(14) { z-index: 6; }
+.spotify-card:nth-child(15) { z-index: 5; }
+.spotify-card:nth-child(16) { z-index: 4; }
+.spotify-card:nth-child(17) { z-index: 3; }
+.spotify-card:nth-child(18) { z-index: 2; }
+.spotify-card:nth-child(19) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -460,6 +462,78 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="NOT CUTE ANYMORE - Holiday Party ver. - ILLIT">
+    <img src="https://i.scdn.co/image/ab67616d0000b2730ae37dded1fac2ac93610259" alt="NOT CUTE ANYMORE - Holiday Party ver.">
+    <div class="t-name">NOT CUTE ANYMORE - Holiday Party ver.</div>
+    <div class="t-artist">ILLIT</div>
+    <a class="t-open" href="https://open.spotify.com/track/34E2VK7s9Gs7k5ryMxOftR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Let&#x27;s Groove - Earth, Wind &amp; Fire">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e691caf11b86a3729899a304" alt="Let&#x27;s Groove">
+    <div class="t-name">Let&#x27;s Groove</div>
+    <div class="t-artist">Earth, Wind &amp; Fire</div>
+    <a class="t-open" href="https://open.spotify.com/track/3koCCeSaVUyrRo3N2gHrd8" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="This Girl (Kungs Vs. Cookin&#x27; On 3 Burners) - Kungs">
+    <img src="https://i.scdn.co/image/ab67616d0000b273af72d0856c5527dc97f3ea08" alt="This Girl (Kungs Vs. Cookin&#x27; On 3 Burners)">
+    <div class="t-name">This Girl (Kungs Vs. Cookin&#x27; On 3 Burners)</div>
+    <div class="t-artist">Kungs</div>
+    <a class="t-open" href="https://open.spotify.com/track/1A8j067qyiNwQnZT0bzUpZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Emotional Intelligence - Chaos In The CBD">
+    <img src="https://i.scdn.co/image/ab67616d0000b2730d8286776d39d70c27bea553" alt="Emotional Intelligence">
+    <div class="t-name">Emotional Intelligence</div>
+    <div class="t-artist">Chaos In The CBD</div>
+    <a class="t-open" href="https://open.spotify.com/track/3yMYs3jJdAPxMgqb0CYZUG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="P.Y.T. (Pretty Young Thing) - Michael Jackson">
+    <img src="https://i.scdn.co/image/ab67616d0000b27332a7d87248d1b75463483df5" alt="P.Y.T. (Pretty Young Thing)">
+    <div class="t-name">P.Y.T. (Pretty Young Thing)</div>
+    <div class="t-artist">Michael Jackson</div>
+    <a class="t-open" href="https://open.spotify.com/track/1CgmY8fVN7kstVDZmsdM5k" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Just Dance - Lady Gaga">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2" alt="Just Dance">
+    <div class="t-name">Just Dance</div>
+    <div class="t-artist">Lady Gaga</div>
+    <a class="t-open" href="https://open.spotify.com/track/1dzQoRqT5ucxXVaAhTcT0J" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Cosmic Girl - Remastered 2013 - Jamiroquai">
+    <img src="https://i.scdn.co/image/ab67616d0000b2736407aa9a5e5215cf554ad5d1" alt="Cosmic Girl - Remastered 2013">
+    <div class="t-name">Cosmic Girl - Remastered 2013</div>
+    <div class="t-artist">Jamiroquai</div>
+    <a class="t-open" href="https://open.spotify.com/track/6y0Etr2KJr0sdcEp7ajoUK" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="About Damn Time - Lizzo">
+    <img src="https://i.scdn.co/image/ab67616d0000b273719683dadb742c14a81be63d" alt="About Damn Time">
+    <div class="t-name">About Damn Time</div>
+    <div class="t-artist">Lizzo</div>
+    <a class="t-open" href="https://open.spotify.com/track/6HMtHNpW6YPi1hrw9tgF8P" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Man I Need - Olivia Dean">
+    <img src="https://i.scdn.co/image/ab67616d0000b2739a336bfb6d40bbd90a507417" alt="Man I Need">
+    <div class="t-name">Man I Need</div>
+    <div class="t-artist">Olivia Dean</div>
+    <a class="t-open" href="https://open.spotify.com/track/0mYXRQpTGjaLJt1l9MY4ps" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="After LIKE - IVE">
+    <img src="https://i.scdn.co/image/ab67616d0000b27387f53da5fb4ab1171766b2d5" alt="After LIKE">
+    <div class="t-name">After LIKE</div>
+    <div class="t-artist">IVE</div>
+    <a class="t-open" href="https://open.spotify.com/track/2gYj9lubBorOPIVWsTXugG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Green Greens - Coffee Date">
+    <img src="https://i.scdn.co/image/ab67616d0000b273629fdf416d8aaf66f125a268" alt="Green Greens">
+    <div class="t-name">Green Greens</div>
+    <div class="t-artist">Coffee Date</div>
+    <a class="t-open" href="https://open.spotify.com/track/089UG2BkmrVEeBMAYK5D2f" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Only You - Ginger Root">
+    <img src="https://i.scdn.co/image/ab67616d0000b273eb7e5ecc0e1513ee7a3313a5" alt="Only You">
+    <div class="t-name">Only You</div>
+    <div class="t-artist">Ginger Root</div>
+    <a class="t-open" href="https://open.spotify.com/track/0I50Bs22HqESirPg66IkE2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Girlfriend - Avril Lavigne">
     <img src="https://i.scdn.co/image/ab67616d0000b273476cdf5837ae39eee951cc15" alt="Girlfriend">
     <div class="t-name">Girlfriend</div>
@@ -501,66 +575,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Tokyo Disneyland Electrical Parade Dreamlights - 2015 Renewal Version</div>
     <div class="t-artist">Tokyo Disneyland</div>
     <a class="t-open" href="https://open.spotify.com/track/6321fE3kPrRZ79xbAekqOS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Good Time - Owl City">
-    <img src="https://i.scdn.co/image/ab67616d0000b27386a7e6f6153a762fc5c266c4" alt="Good Time">
-    <div class="t-name">Good Time</div>
-    <div class="t-artist">Owl City</div>
-    <a class="t-open" href="https://open.spotify.com/track/3Rotklcucm7BRIf5pKEVkd" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Celebration - Kool &amp; The Gang">
-    <img src="https://i.scdn.co/image/ab67616d0000b273887b7c596249f628db6c6473" alt="Celebration">
-    <div class="t-name">Celebration</div>
-    <div class="t-artist">Kool &amp; The Gang</div>
-    <a class="t-open" href="https://open.spotify.com/track/3K7Q9PHUWPTaknlbFPThn2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="On The Floor - Jennifer Lopez">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d7b2aa3834b82b1cbe899a48" alt="On The Floor">
-    <div class="t-name">On The Floor</div>
-    <div class="t-artist">Jennifer Lopez</div>
-    <a class="t-open" href="https://open.spotify.com/track/3C0nOe05EIt1390bVABLyN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Hole in My Heart (All The Way To China) - Cyndi Lauper">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d26847c68a0002d364b1ca3d" alt="Hole in My Heart (All The Way To China)">
-    <div class="t-name">Hole in My Heart (All The Way To China)</div>
-    <div class="t-artist">Cyndi Lauper</div>
-    <a class="t-open" href="https://open.spotify.com/track/5qRhDFx1Om4yu6UQv0WKLh" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Give Me Up - Michaël Fortunati">
-    <img src="https://i.scdn.co/image/ab67616d0000b2734187583923aa120b6299efa6" alt="Give Me Up">
-    <div class="t-name">Give Me Up</div>
-    <div class="t-artist">Michaël Fortunati</div>
-    <a class="t-open" href="https://open.spotify.com/track/3oDg58zzUvhX9YysQm31tN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="スパークル - movie ver. - RADWIMPS">
-    <img src="https://i.scdn.co/image/ab67616d0000b273a0abdc8306966fee2e9076b2" alt="スパークル - movie ver.">
-    <div class="t-name">スパークル - movie ver.</div>
-    <div class="t-artist">RADWIMPS</div>
-    <a class="t-open" href="https://open.spotify.com/track/1TFv0KXyFvC7eCP2ury0KV" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="蛍の光(AULD LANG SYNE) - Instrumental Cover Ver. - NIYARI計画">
-    <img src="https://i.scdn.co/image/ab67616d0000b273b153f03178f365d4be8838bf" alt="蛍の光(AULD LANG SYNE) - Instrumental Cover Ver.">
-    <div class="t-name">蛍の光(AULD LANG SYNE) - Instrumental Cover Ver.</div>
-    <div class="t-artist">NIYARI計画</div>
-    <a class="t-open" href="https://open.spotify.com/track/755a4tZiOWsiNmwQitSwPT" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="NOTHING ELSE 2 - TOWA TEI">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d348c6843f4ae660cdceb5bc" alt="NOTHING ELSE 2">
-    <div class="t-name">NOTHING ELSE 2</div>
-    <div class="t-artist">TOWA TEI</div>
-    <a class="t-open" href="https://open.spotify.com/track/1KoEpMzbhh083xCkySmJqN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Stay With Me - Sam Smith">
-    <img src="https://i.scdn.co/image/ab67616d0000b273899983dd29114e8b29fb051b" alt="Stay With Me">
-    <div class="t-name">Stay With Me</div>
-    <div class="t-artist">Sam Smith</div>
-    <a class="t-open" href="https://open.spotify.com/track/7876ppTxozBmoZ2EZZqV1i" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Her Favorite Song - Mayer Hawthorne">
-    <img src="https://i.scdn.co/image/ab67616d0000b2733f8bb8f846f3eff23924768d" alt="Her Favorite Song">
-    <div class="t-name">Her Favorite Song</div>
-    <div class="t-artist">Mayer Hawthorne</div>
-    <a class="t-open" href="https://open.spotify.com/track/5p50Y4YcBSjQYd481iVrzv" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
