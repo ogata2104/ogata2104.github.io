@@ -463,6 +463,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="flowers - Nujabes">
+    <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="flowers">
+    <div class="t-name">flowers</div>
+    <div class="t-artist">Nujabes</div>
+    <a class="t-open" href="https://open.spotify.com/track/00P7qBMdsxcgS4EnnAhf43" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="MR.TAXI - Girls&#x27; Generation">
     <img src="https://i.scdn.co/image/ab67616d0000b273e2c8d35f03582be107d926d9" alt="MR.TAXI">
     <div class="t-name">MR.TAXI</div>
@@ -576,12 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">P.Y.T. (Pretty Young Thing)</div>
     <div class="t-artist">Michael Jackson</div>
     <a class="t-open" href="https://open.spotify.com/track/1CgmY8fVN7kstVDZmsdM5k" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Just Dance - Lady Gaga">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e691217483df8798445c82e2" alt="Just Dance">
-    <div class="t-name">Just Dance</div>
-    <div class="t-artist">Lady Gaga</div>
-    <a class="t-open" href="https://open.spotify.com/track/1dzQoRqT5ucxXVaAhTcT0J" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
