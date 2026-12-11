@@ -461,6 +461,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Never Gonna Give You Up - 2022 Remaster - Rick Astley">
+    <img src="https://i.scdn.co/image/ab67616d0000b2733a67639779ccabd632e1a80e" alt="Never Gonna Give You Up - 2022 Remaster">
+    <div class="t-name">Never Gonna Give You Up - 2022 Remaster</div>
+    <div class="t-artist">Rick Astley</div>
+    <a class="t-open" href="https://open.spotify.com/track/0yNttAVwMr39qyODHNIkrY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Gee - Girls&#x27; Generation">
     <img src="https://i.scdn.co/image/ab67616d0000b2739b57e9b31c831fb2137c38e2" alt="Gee">
     <div class="t-name">Gee</div>
@@ -526,12 +532,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Give Me Up</div>
     <div class="t-artist">Michaël Fortunati</div>
     <a class="t-open" href="https://open.spotify.com/track/3oDg58zzUvhX9YysQm31tN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Never Gonna Give You Up - 2022 Remaster - Rick Astley">
-    <img src="https://i.scdn.co/image/ab67616d0000b2733a67639779ccabd632e1a80e" alt="Never Gonna Give You Up - 2022 Remaster">
-    <div class="t-name">Never Gonna Give You Up - 2022 Remaster</div>
-    <div class="t-artist">Rick Astley</div>
-    <a class="t-open" href="https://open.spotify.com/track/0yNttAVwMr39qyODHNIkrY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   <div class="spotify-card" title="スパークル - movie ver. - RADWIMPS">
     <img src="https://i.scdn.co/image/ab67616d0000b273a0abdc8306966fee2e9076b2" alt="スパークル - movie ver.">
