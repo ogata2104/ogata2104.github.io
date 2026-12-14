@@ -463,6 +463,42 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="gr8est journey (EUPHORIA Live ver.) - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e8a7264fd908d006d958ecf5" alt="gr8est journey (EUPHORIA Live ver.)">
+    <div class="t-name">gr8est journey (EUPHORIA Live ver.)</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/6TlNi7qHdua4DebHVmJY9M" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="8号車との歌 (EUPHORIA Live ver.) - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e8a7264fd908d006d958ecf5" alt="8号車との歌 (EUPHORIA Live ver.)">
+    <div class="t-name">8号車との歌 (EUPHORIA Live ver.)</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/6FZALqHoOxd0sFQ8uEqsWm" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="fanfare (超フェス 2020 Live ver.) - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273afc2af2db6b5f4f709584ca0" alt="fanfare (超フェス 2020 Live ver.)">
+    <div class="t-name">fanfare (超フェス 2020 Live ver.)</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/0cpQ40JHxhK5o4pazYzv2S" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="fanfare (Live ver.) - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273de25638391eeccbda6d1008f" alt="fanfare (Live ver.)">
+    <div class="t-name">fanfare (Live ver.)</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/1EpsXEt79XDVB4aJTr3Mg7" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="fanfare(New Mix) - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273b73d33358c20726834f5b605" alt="fanfare(New Mix)">
+    <div class="t-name">fanfare(New Mix)</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/2E97O0lPYgFz2RjAJj2vrb" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="fanfare - Re-ver. - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b27349761fbe14c8317849dcf8d3" alt="fanfare - Re-ver.">
+    <div class="t-name">fanfare - Re-ver.</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/3AtKrxKsnaog8HDBgnAcKj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="180 - CreativeDrugStore">
     <img src="https://i.scdn.co/image/ab67616d0000b273d1e955cfbd38052181734b0b" alt="180">
     <div class="t-name">180</div>
@@ -546,42 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Grand Escape - From &quot;Weathering With You&quot;</div>
     <div class="t-artist">Shayne Orok</div>
     <a class="t-open" href="https://open.spotify.com/track/17f6fDJCHRQta3LbXFlsSl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="新宝島 - sakanaction">
-    <img src="https://i.scdn.co/image/ab67616d0000b2733bffc3038f2ace41272d9952" alt="新宝島">
-    <div class="t-name">新宝島</div>
-    <div class="t-artist">sakanaction</div>
-    <a class="t-open" href="https://open.spotify.com/track/4a48lWUd64bZgHUDx0GZlj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="とてと - PUPPET SUNSUN">
-    <img src="https://i.scdn.co/image/ab67616d0000b273bd34f4d030a98a06c642d648" alt="とてと">
-    <div class="t-name">とてと</div>
-    <div class="t-artist">PUPPET SUNSUN</div>
-    <a class="t-open" href="https://open.spotify.com/track/7fqcwlJrk5iGYhGDNJ48ac" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="traveling - Hikaru Utada">
-    <img src="https://i.scdn.co/image/ab67616d0000b27358aff8f2aee2be5726d0bf71" alt="traveling">
-    <div class="t-name">traveling</div>
-    <div class="t-artist">Hikaru Utada</div>
-    <a class="t-open" href="https://open.spotify.com/track/6OxxzC0HsX7zK3ZO3q79H6" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Celebration - Kool &amp; The Gang">
-    <img src="https://i.scdn.co/image/ab67616d0000b273887b7c596249f628db6c6473" alt="Celebration">
-    <div class="t-name">Celebration</div>
-    <div class="t-artist">Kool &amp; The Gang</div>
-    <a class="t-open" href="https://open.spotify.com/track/3K7Q9PHUWPTaknlbFPThn2" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Magnetic - ILLIT">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f037c5fb9de6c78726cb8e2c" alt="Magnetic">
-    <div class="t-name">Magnetic</div>
-    <div class="t-artist">ILLIT</div>
-    <a class="t-open" href="https://open.spotify.com/track/1aKvZDoLGkNMxoRYgkckZG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="NOT CUTE ANYMORE - Holiday Party ver. - ILLIT">
-    <img src="https://i.scdn.co/image/ab67616d0000b2730ae37dded1fac2ac93610259" alt="NOT CUTE ANYMORE - Holiday Party ver.">
-    <div class="t-name">NOT CUTE ANYMORE - Holiday Party ver.</div>
-    <div class="t-artist">ILLIT</div>
-    <a class="t-open" href="https://open.spotify.com/track/34E2VK7s9Gs7k5ryMxOftR" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
