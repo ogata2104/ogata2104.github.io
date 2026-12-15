@@ -463,6 +463,30 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="365 - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="365">
+    <div class="t-name">365</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/5h68SoVFGleijCtjEja3xG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="I think about it all the time - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="I think about it all the time">
+    <div class="t-name">I think about it all the time</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/3OaFGqHUyxGVkOcSILw8Kx" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Mean girls - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Mean girls">
+    <div class="t-name">Mean girls</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/1qKCO2Tocwg8CbepJ9uDtd" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="B2b - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="B2b">
+    <div class="t-name">B2b</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/4wTvw1dBiPXNiHTh0zzpcI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Apple - Charli xcx">
     <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Apple">
     <div class="t-name">Apple</div>
@@ -558,30 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">fanfare (Live ver.)</div>
     <div class="t-artist">chotokkyu</div>
     <a class="t-open" href="https://open.spotify.com/track/1EpsXEt79XDVB4aJTr3Mg7" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="fanfare(New Mix) - chotokkyu">
-    <img src="https://i.scdn.co/image/ab67616d0000b273b73d33358c20726834f5b605" alt="fanfare(New Mix)">
-    <div class="t-name">fanfare(New Mix)</div>
-    <div class="t-artist">chotokkyu</div>
-    <a class="t-open" href="https://open.spotify.com/track/2E97O0lPYgFz2RjAJj2vrb" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="fanfare - Re-ver. - chotokkyu">
-    <img src="https://i.scdn.co/image/ab67616d0000b27349761fbe14c8317849dcf8d3" alt="fanfare - Re-ver.">
-    <div class="t-name">fanfare - Re-ver.</div>
-    <div class="t-artist">chotokkyu</div>
-    <a class="t-open" href="https://open.spotify.com/track/3AtKrxKsnaog8HDBgnAcKj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="180 - CreativeDrugStore">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d1e955cfbd38052181734b0b" alt="180">
-    <div class="t-name">180</div>
-    <div class="t-artist">CreativeDrugStore</div>
-    <a class="t-open" href="https://open.spotify.com/track/1OllvQfAcBggVbAw5OU7yZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="ダンスに間に合う - OYAT">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e649e23838e57a9cd990768a" alt="ダンスに間に合う">
-    <div class="t-name">ダンスに間に合う</div>
-    <div class="t-artist">OYAT</div>
-    <a class="t-open" href="https://open.spotify.com/track/2nCjPDbXo5yB4dq63ENPuF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
