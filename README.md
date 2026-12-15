@@ -463,6 +463,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Don&#x27;t Stand So Close To Me - The Police">
+    <img src="https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab" alt="Don&#x27;t Stand So Close To Me">
+    <div class="t-name">Don&#x27;t Stand So Close To Me</div>
+    <div class="t-artist">The Police</div>
+    <a class="t-open" href="https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Mad World - Tears For Fears">
     <img src="https://i.scdn.co/image/ab67616d0000b27345546ed4af1a0d4c58a8ff50" alt="Mad World">
     <div class="t-name">Mad World</div>
@@ -576,12 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">B2b</div>
     <div class="t-artist">Charli xcx</div>
     <a class="t-open" href="https://open.spotify.com/track/4wTvw1dBiPXNiHTh0zzpcI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Apple - Charli xcx">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Apple">
-    <div class="t-name">Apple</div>
-    <div class="t-artist">Charli xcx</div>
-    <a class="t-open" href="https://open.spotify.com/track/19RybK6XDbAVpcdxSbZL1o" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
