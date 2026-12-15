@@ -463,6 +463,78 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Apple - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Apple">
+    <div class="t-name">Apple</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/19RybK6XDbAVpcdxSbZL1o" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Girl, so confusing - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Girl, so confusing">
+    <div class="t-name">Girl, so confusing</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/41krZZovstMJKeJZJtbL78" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="So I - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="So I">
+    <div class="t-name">So I</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/0AkiAfilrTUXV49dleC5SB" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Rewind - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Rewind">
+    <div class="t-name">Rewind</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/50GxvQA2KEWNt31EdwIlzY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Everything is romantic - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Everything is romantic">
+    <div class="t-name">Everything is romantic</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/5sMEEjviCkH6Rp5X2ZvIIc" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Von dutch - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Von dutch">
+    <div class="t-name">Von dutch</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/3Y1EvIgEVw51XtgNEgpz5c" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Talk talk - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Talk talk">
+    <div class="t-name">Talk talk</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/62fqMvguJbsSs9HKhhRfuS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="I might say something stupid - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="I might say something stupid">
+    <div class="t-name">I might say something stupid</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/0PFZCt7UNmpas24HejQGu8" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Sympathy is a knife - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Sympathy is a knife">
+    <div class="t-name">Sympathy is a knife</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/5c9tBmJKbTdn1vhzXHeAwW" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Club classics - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Club classics">
+    <div class="t-name">Club classics</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/0CySZwyRJ0vyUqtSjM9i2k" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="360 - Charli xcx">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="360">
+    <div class="t-name">360</div>
+    <div class="t-artist">Charli xcx</div>
+    <a class="t-open" href="https://open.spotify.com/track/4w2GLmK2wnioVnb5CPQeex" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="走れ!!!!超特急 (EUPHORIA Live ver.) - chotokkyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e8a7264fd908d006d958ecf5" alt="走れ!!!!超特急 (EUPHORIA Live ver.)">
+    <div class="t-name">走れ!!!!超特急 (EUPHORIA Live ver.)</div>
+    <div class="t-artist">chotokkyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/22Uyfd2Z04qHvgxSPu5CNk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="gr8est journey (EUPHORIA Live ver.) - chotokkyu">
     <img src="https://i.scdn.co/image/ab67616d0000b273e8a7264fd908d006d958ecf5" alt="gr8est journey (EUPHORIA Live ver.)">
     <div class="t-name">gr8est journey (EUPHORIA Live ver.)</div>
@@ -510,78 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">ダンスに間に合う</div>
     <div class="t-artist">OYAT</div>
     <a class="t-open" href="https://open.spotify.com/track/2nCjPDbXo5yB4dq63ENPuF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Wake Me Up - Avicii">
-    <img src="https://i.scdn.co/image/ab67616d0000b273162c5d6dbf1dc3965d1a391a" alt="Wake Me Up">
-    <div class="t-name">Wake Me Up</div>
-    <div class="t-artist">Avicii</div>
-    <a class="t-open" href="https://open.spotify.com/track/3B0irDyS69y5eAz15xV2Ee" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Wait for Me - Daryl Hall &amp; John Oates">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f1272bef5a8111251198085d" alt="Wait for Me">
-    <div class="t-name">Wait for Me</div>
-    <div class="t-artist">Daryl Hall &amp; John Oates</div>
-    <a class="t-open" href="https://open.spotify.com/track/3wiM6jj066wDeNaCnxKsRk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="flowers - Nujabes">
-    <img src="https://i.scdn.co/image/ab67616d0000b27328e6909795cc2c798fc9e1da" alt="flowers">
-    <div class="t-name">flowers</div>
-    <div class="t-artist">Nujabes</div>
-    <a class="t-open" href="https://open.spotify.com/track/00P7qBMdsxcgS4EnnAhf43" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="MR.TAXI - Girls&#x27; Generation">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e2c8d35f03582be107d926d9" alt="MR.TAXI">
-    <div class="t-name">MR.TAXI</div>
-    <div class="t-artist">Girls&#x27; Generation</div>
-    <a class="t-open" href="https://open.spotify.com/track/1c3oXbLjgbetYZdFBmWFNT" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="360 - Charli xcx">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="360">
-    <div class="t-name">360</div>
-    <div class="t-artist">Charli xcx</div>
-    <a class="t-open" href="https://open.spotify.com/track/4w2GLmK2wnioVnb5CPQeex" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Can&#x27;t Do Without (My Baby) - Cosmo&#x27;s Midnight">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e3439c31982a8c4801044924" alt="Can&#x27;t Do Without (My Baby)">
-    <div class="t-name">Can&#x27;t Do Without (My Baby)</div>
-    <div class="t-artist">Cosmo&#x27;s Midnight</div>
-    <a class="t-open" href="https://open.spotify.com/track/4hG6H7xPvEleJD9QUEqaAS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="HOT - SEVENTEEN">
-    <img src="https://i.scdn.co/image/ab67616d0000b273decd839dd4fef3faf64c5fd5" alt="HOT">
-    <div class="t-name">HOT</div>
-    <div class="t-artist">SEVENTEEN</div>
-    <a class="t-open" href="https://open.spotify.com/track/6I2tqFhk8tq69iursYxuxd" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Golden - HUNTR/X">
-    <img src="https://i.scdn.co/image/ab67616d0000b273333392a83a4514ae635ed982" alt="Golden">
-    <div class="t-name">Golden</div>
-    <div class="t-artist">HUNTR/X</div>
-    <a class="t-open" href="https://open.spotify.com/track/5Cp75TUMrHF6c8xbhdligS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="BAD - ATEEZ">
-    <img src="https://i.scdn.co/image/ab67616d0000b2737590080ed9af4e12cc604c45" alt="BAD">
-    <div class="t-name">BAD</div>
-    <div class="t-artist">ATEEZ</div>
-    <a class="t-open" href="https://open.spotify.com/track/7xIX566RcjiBHRBrFzFEh3" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="ココロオドル -original version- - nobodyknows+">
-    <img src="https://i.scdn.co/image/ab67616d0000b2732814571b49ebfdf9935f6e55" alt="ココロオドル -original version-">
-    <div class="t-name">ココロオドル -original version-</div>
-    <div class="t-artist">nobodyknows+</div>
-    <a class="t-open" href="https://open.spotify.com/track/5tcnPaFhcpSLx7ihFwI9DM" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Presence I - STUTS">
-    <img src="https://i.scdn.co/image/ab67616d0000b2739d3c17cc3bdb8115f782f621" alt="Presence I">
-    <div class="t-name">Presence I</div>
-    <div class="t-artist">STUTS</div>
-    <a class="t-open" href="https://open.spotify.com/track/67ac4Gv6M977YUNSPY71LI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Grand Escape - From &quot;Weathering With You&quot; - Shayne Orok">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e7fdfe03b4082f64272d9337" alt="Grand Escape - From &quot;Weathering With You&quot;">
-    <div class="t-name">Grand Escape - From &quot;Weathering With You&quot;</div>
-    <div class="t-artist">Shayne Orok</div>
-    <a class="t-open" href="https://open.spotify.com/track/17f6fDJCHRQta3LbXFlsSl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
