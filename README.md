@@ -463,6 +463,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Valerie - Steve Winwood">
+    <img src="https://i.scdn.co/image/ab67616d0000b273475f52997f4a82ff0740bcc9" alt="Valerie">
+    <div class="t-name">Valerie</div>
+    <div class="t-artist">Steve Winwood</div>
+    <a class="t-open" href="https://open.spotify.com/track/3aAuIvgJGdp4wWd60riWfB" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Don&#x27;t Stand So Close To Me - The Police">
     <img src="https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab" alt="Don&#x27;t Stand So Close To Me">
     <div class="t-name">Don&#x27;t Stand So Close To Me</div>
@@ -576,12 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Mean girls</div>
     <div class="t-artist">Charli xcx</div>
     <a class="t-open" href="https://open.spotify.com/track/1qKCO2Tocwg8CbepJ9uDtd" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="B2b - Charli xcx">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="B2b">
-    <div class="t-name">B2b</div>
-    <div class="t-artist">Charli xcx</div>
-    <a class="t-open" href="https://open.spotify.com/track/4wTvw1dBiPXNiHTh0zzpcI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
