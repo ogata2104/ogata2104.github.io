@@ -463,6 +463,24 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Clappin&#x27; - NONA REEVES">
+    <img src="https://i.scdn.co/image/ab67616d0000b27376e820e6c588a6e20abd38b9" alt="Clappin&#x27;">
+    <div class="t-name">Clappin&#x27;</div>
+    <div class="t-artist">NONA REEVES</div>
+    <a class="t-open" href="https://open.spotify.com/track/7DWK4PdKotTW7Oy8KzlzuM" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="N.e.g.a.t.i.v.e.B.o.y - NONA REEVES">
+    <img src="https://i.scdn.co/image/ab67616d0000b27376e820e6c588a6e20abd38b9" alt="N.e.g.a.t.i.v.e.B.o.y">
+    <div class="t-name">N.e.g.a.t.i.v.e.B.o.y</div>
+    <div class="t-artist">NONA REEVES</div>
+    <a class="t-open" href="https://open.spotify.com/track/2FxwjMnj54SeE6mAYF1noa" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Hey､ Everybody! - NONA REEVES">
+    <img src="https://i.scdn.co/image/ab67616d0000b27376e820e6c588a6e20abd38b9" alt="Hey､ Everybody!">
+    <div class="t-name">Hey､ Everybody!</div>
+    <div class="t-artist">NONA REEVES</div>
+    <a class="t-open" href="https://open.spotify.com/track/5V6UVJPQAyKKeOhKdTSxLy" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Valerie - Steve Winwood">
     <img src="https://i.scdn.co/image/ab67616d0000b273475f52997f4a82ff0740bcc9" alt="Valerie">
     <div class="t-name">Valerie</div>
@@ -564,24 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Every Breath You Take</div>
     <div class="t-artist">The Police</div>
     <a class="t-open" href="https://open.spotify.com/track/1JSTJqkT5qHq8MDJnJbRE1" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="365 - Charli xcx">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="365">
-    <div class="t-name">365</div>
-    <div class="t-artist">Charli xcx</div>
-    <a class="t-open" href="https://open.spotify.com/track/5h68SoVFGleijCtjEja3xG" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="I think about it all the time - Charli xcx">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="I think about it all the time">
-    <div class="t-name">I think about it all the time</div>
-    <div class="t-artist">Charli xcx</div>
-    <a class="t-open" href="https://open.spotify.com/track/3OaFGqHUyxGVkOcSILw8Kx" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Mean girls - Charli xcx">
-    <img src="https://i.scdn.co/image/ab67616d0000b273f88b43d15fd14e9525338b59" alt="Mean girls">
-    <div class="t-name">Mean girls</div>
-    <div class="t-artist">Charli xcx</div>
-    <a class="t-open" href="https://open.spotify.com/track/1qKCO2Tocwg8CbepJ9uDtd" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
