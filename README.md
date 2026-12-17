@@ -463,6 +463,30 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Choosin&#x27; Texas - Ella Langley">
+    <img src="https://i.scdn.co/image/ab67616d0000b2738606848da949bbaddf447d87" alt="Choosin&#x27; Texas">
+    <div class="t-name">Choosin&#x27; Texas</div>
+    <div class="t-artist">Ella Langley</div>
+    <a class="t-open" href="https://open.spotify.com/track/7scFxt9VhL4FJwuPSfRlfN" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Let Your Love Flow - The Bellamy Brothers">
+    <img src="https://i.scdn.co/image/ab67616d0000b273dc0b5f94d9ee21d0eb209d81" alt="Let Your Love Flow">
+    <div class="t-name">Let Your Love Flow</div>
+    <div class="t-artist">The Bellamy Brothers</div>
+    <a class="t-open" href="https://open.spotify.com/track/064SVQsmWl5EF0zahmzkQk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Islands In the Stream - Dolly Parton">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f4b9ecd2ef53484ca3206f82" alt="Islands In the Stream">
+    <div class="t-name">Islands In the Stream</div>
+    <div class="t-artist">Dolly Parton</div>
+    <a class="t-open" href="https://open.spotify.com/track/6dnco8haegnJYtylV26cBq" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="ベステン ダンク - Hiroshi Takano">
+    <img src="https://i.scdn.co/image/ab67616d0000b2733e250ba589c59c9ffe1b8c7b" alt="ベステン ダンク">
+    <div class="t-name">ベステン ダンク</div>
+    <div class="t-artist">Hiroshi Takano</div>
+    <a class="t-open" href="https://open.spotify.com/track/5SmcegqB9az2Jqv6Kt8tui" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Shake Hip! - Kome Kome Club">
     <img src="https://i.scdn.co/image/ab67616d0000b27373963e04d1828ac296810cee" alt="Shake Hip!">
     <div class="t-name">Shake Hip!</div>
@@ -558,30 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">It&#x27;s a Sin - 2018 Remaster</div>
     <div class="t-artist">Pet Shop Boys</div>
     <a class="t-open" href="https://open.spotify.com/track/5fy4vfEtv6lzqLx2Mt7stF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Modern Love - 2018 Remaster - David Bowie">
-    <img src="https://i.scdn.co/image/ab67616d0000b273db0917ddd4139153bc1d1a1a" alt="Modern Love - 2018 Remaster">
-    <div class="t-name">Modern Love - 2018 Remaster</div>
-    <div class="t-artist">David Bowie</div>
-    <a class="t-open" href="https://open.spotify.com/track/3gxEZXUjrNbl3TlSrTGbR5" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Lovesong - Remastered - The Cure">
-    <img src="https://i.scdn.co/image/ab67616d0000b273c6e47e1240c011b60691559c" alt="Lovesong - Remastered">
-    <div class="t-name">Lovesong - Remastered</div>
-    <div class="t-artist">The Cure</div>
-    <a class="t-open" href="https://open.spotify.com/track/2mIrfke7vosXAEWfz6ucyo" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Let&#x27;s Dance - 2018 Remaster - David Bowie">
-    <img src="https://i.scdn.co/image/ab67616d0000b273db0917ddd4139153bc1d1a1a" alt="Let&#x27;s Dance - 2018 Remaster">
-    <div class="t-name">Let&#x27;s Dance - 2018 Remaster</div>
-    <div class="t-artist">David Bowie</div>
-    <a class="t-open" href="https://open.spotify.com/track/3ix6K4wZY29bCujrSznwFZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Just Like Heaven - The Cure">
-    <img src="https://i.scdn.co/image/ab67616d0000b2733805e2773ac94ed04642edc7" alt="Just Like Heaven">
-    <div class="t-name">Just Like Heaven</div>
-    <div class="t-artist">The Cure</div>
-    <a class="t-open" href="https://open.spotify.com/track/0lNudhCTfcGBQVvSO22g4r" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
