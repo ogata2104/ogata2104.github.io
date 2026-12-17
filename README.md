@@ -463,6 +463,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Love Is Alive - The Judds">
+    <img src="https://i.scdn.co/image/ab67616d0000b273501fb9db222be904c7c1188c" alt="Love Is Alive">
+    <div class="t-name">Love Is Alive</div>
+    <div class="t-artist">The Judds</div>
+    <a class="t-open" href="https://open.spotify.com/track/2cD3pqgT9Yn4GUcGflMYdk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Choosin&#x27; Texas - Ella Langley">
     <img src="https://i.scdn.co/image/ab67616d0000b2738606848da949bbaddf447d87" alt="Choosin&#x27; Texas">
     <div class="t-name">Choosin&#x27; Texas</div>
@@ -576,12 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Mad World</div>
     <div class="t-artist">Tears For Fears</div>
     <a class="t-open" href="https://open.spotify.com/track/0Qv7xi6uPSqH2k82tOkGSt" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="It&#x27;s a Sin - 2018 Remaster - Pet Shop Boys">
-    <img src="https://i.scdn.co/image/ab67616d0000b27331f17f2b636f0f1c8d83dc42" alt="It&#x27;s a Sin - 2018 Remaster">
-    <div class="t-name">It&#x27;s a Sin - 2018 Remaster</div>
-    <div class="t-artist">Pet Shop Boys</div>
-    <a class="t-open" href="https://open.spotify.com/track/5fy4vfEtv6lzqLx2Mt7stF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
