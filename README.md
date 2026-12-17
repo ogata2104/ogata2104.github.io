@@ -463,6 +463,18 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="The Way It Is - Bruce Hornsby and the Range">
+    <img src="https://i.scdn.co/image/ab67616d0000b2736cfad72543b5cf95b5864146" alt="The Way It Is">
+    <div class="t-name">The Way It Is</div>
+    <div class="t-artist">Bruce Hornsby and the Range</div>
+    <a class="t-open" href="https://open.spotify.com/track/6V50MyHPGhEmwYu0Wdyf0t" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Easy Lover - Philip Bailey">
+    <img src="https://i.scdn.co/image/ab67616d0000b273d05d00a34eee4d09ec104298" alt="Easy Lover">
+    <div class="t-name">Easy Lover</div>
+    <div class="t-artist">Philip Bailey</div>
+    <a class="t-open" href="https://open.spotify.com/track/7INi4pMPG4IE0Smx5y4KVf" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Love Is Alive - The Judds">
     <img src="https://i.scdn.co/image/ab67616d0000b273501fb9db222be904c7c1188c" alt="Love Is Alive">
     <div class="t-name">Love Is Alive</div>
@@ -570,18 +582,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Valerie</div>
     <div class="t-artist">Steve Winwood</div>
     <a class="t-open" href="https://open.spotify.com/track/3aAuIvgJGdp4wWd60riWfB" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Don&#x27;t Stand So Close To Me - The Police">
-    <img src="https://i.scdn.co/image/ab67616d0000b273fb1bc65edf4717e75fbc70ab" alt="Don&#x27;t Stand So Close To Me">
-    <div class="t-name">Don&#x27;t Stand So Close To Me</div>
-    <div class="t-artist">The Police</div>
-    <a class="t-open" href="https://open.spotify.com/track/5veJDT0MLsLbhYsx42GXUD" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Mad World - Tears For Fears">
-    <img src="https://i.scdn.co/image/ab67616d0000b27345546ed4af1a0d4c58a8ff50" alt="Mad World">
-    <div class="t-name">Mad World</div>
-    <div class="t-artist">Tears For Fears</div>
-    <a class="t-open" href="https://open.spotify.com/track/0Qv7xi6uPSqH2k82tOkGSt" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
