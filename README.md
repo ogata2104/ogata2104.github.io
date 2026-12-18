@@ -23,6 +23,13 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 
 ---
 
+<h3 class="tagline-type">🎬 Movie Ranking</h3>
+
+<p>年に一回つけている、個人的な映画ランキング（2012〜）</p>
+<p><a href="https://ogata2104.github.io/cinema-ranking/">俺の映画ランキング ▶</a></p>
+
+---
+
 <!-- THREADS_START -->
 <h3 class="tagline-type">🧵 Latest Threads Posts</h3>
 
@@ -573,34 +580,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </div>
 
 <!-- SPOTIFY_END -->
-
----
-
-<h3 class="tagline-type">🎬 Movie Ranking</h3>
-
-<style>
-.movie-ranking-link {
-  display: inline-block;
-  padding: 0.6rem 1.3rem;
-  background: #fff;
-  border: 1px solid #dce3e0;
-  border-radius: 4px;
-  box-shadow: 0 1px 3px rgb(0 0 0 / 0.08);
-  color: #24292e;
-  font-weight: bold;
-  text-decoration: none;
-  transition: box-shadow 0.15s, transform 0.15s;
-}
-.movie-ranking-link:hover {
-  box-shadow: 0 4px 12px rgb(0 0 0 / 0.12);
-  transform: translateY(-1px);
-  color: #159957;
-  text-decoration: none;
-}
-</style>
-
-<p>年に一回つけている、個人的な映画ランキング（2012〜）</p>
-<p><a class="movie-ranking-link" href="https://ogata2104.github.io/cinema-ranking/">俺の映画ランキング ▶</a></p>
 
 ---
 
