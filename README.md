@@ -175,9 +175,16 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="threads-stack-wrapper">
   <div class="threads-stack">
+  <div class="threads-card" style="background-color: #f0fbfa; border-color: #d7efec;">
+    <div class="t-content">
+      <div class="t-text t-text-long">また千里さん祭りが始まった？<br>クリスマスですしね。</div>
+    </div>
+    <div class="t-date">2026-12-23 00:08</div>
+    <a class="t-open" href="https://www.threads.com/@ogata2104/post/DhQVvyYnwbH" target="_blank" rel="noopener noreferrer">Threadsで表示 &#9654;</a>
+  </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/966320267_18669090559027991_5739700160355534465_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=OVfyN_We1H0Q7kNvwEFZZqS&amp;_nc_oc=Adp7O5c1_VPFG8rWzJSNE4kQwTYC_SkscP-b32VatcHVnP-JgiFQHv9f_L5O0GkEmFU&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQJOcqrmZUXWNTPII7uuIZ1HAjAUUWqWtaUZYsHliNGp68w_vmUklxBgioe1geKdo9VDPuBvdHTHew&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQXjoknbUxnAbWCfrmLCasw-nrtjm7MFO1FXMBk5Yl9gFg&amp;oe=6B30462F" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/966320267_18669090559027991_5739700160355534465_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=OVfyN_We1H0Q7kNvwFQa96C&amp;_nc_oc=AdraRg6GOUyYTkBpdJmTpi-_3sCBsz8lXNkLe8yLC-opdbhD81bf0P8D-vmJzFniJNc&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQLenwfVyWV5_jiNS220m6JRpl4-7dSXpeFhvMR87iKHTvfEgSuy_nOdu8qspzGLzowuu3gWcOIiug&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQUojmKpKaLkjKCU99LkC4RR5Z2NhgqhnM7KKy6ioyY1Og&amp;oe=6B30B6AF" alt="" class="t-thumb">
       <div class="t-text">ここ1〜2週間、出来る限りの復習をして、ドクタードゥームに挑みました。<br>#ave…</div>
     </div>
     <div class="t-date">2026-12-19 20:16</div>
@@ -185,7 +192,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf1f6; border-color: #f5d9e6;">
     <div class="t-content">
-    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/958682622_18666748912027991_2596347489042097465_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=OyGKrQMzWgYQ7kNvwGOCK76&amp;_nc_oc=AdppsxQb8r2bT5npExvwbrTRBmPSQutKu2ph6HeRZWzMb-umiP-E2vns81XqYwxF_KU&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQLPfx8SW4P9MY9sDNH6-prKWSx78isL5FQXqm19rpk9Xf-x-BTNgBI8Uj1yfWjzh3CQM6_C9E9urw&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQXbTiK82OaraAFOi8fzVkkEqhimPcHV7G7kjfF3xkg_eg&amp;oe=6B302C8A" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/958682622_18666748912027991_2596347489042097465_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=107&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=OyGKrQMzWgYQ7kNvwHp1qwE&amp;_nc_oc=AdoAMwD6vD9aravaXaxfyu7SFMmg6YKYe0GvMU2H8kIyL8Jcu39cSZc0Ua_MIjNS_Q0&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQKVze3q5yNWkQUm90sx6qFLlL-5aAHpjzgVEefodDTK4XuWVddYYFJZKLhXC5PEZJthu0V1b8c1Og&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQV2rIfNpnTpgz5qqlpBHgaXxteuESK3s-IhC45qP1KmGA&amp;oe=6B309D0A" alt="" class="t-thumb">
       <div class="t-text">久々にラーメンインスタ。<br>がっつりスタミナラーメン頂きました。</div>
     </div>
     <div class="t-date">2026-12-16 00:58</div>
@@ -193,7 +200,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #f0fbfa; border-color: #d7efec;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/950555960_18665262307027991_3812821116869021879_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=enm3VoF9COkQ7kNvwFiY4ie&amp;_nc_oc=AdoAKinSv6lpr6hfYp0EfXQjD30hGBBjcyi_12yiokKO_-uVlnLr4YuWopFOTBE9sNc&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQKu9GbIEPXLCDippJSEsf7pWAmxLwKsfSftmGtYXquYgxZHihaJLZyw-URQ_SM55n6X0ghx1aTpRQ&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQUiyuIoo9xTY6fMyqZe2WW94nvAWKpQqFkT7k4qNgts6A&amp;oe=6B3048A9" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/950555960_18665262307027991_3812821116869021879_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=102&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=enm3VoF9COkQ7kNvwGVywFO&amp;_nc_oc=Adp4ZQ9KpKqrqK-7sfqXmdJnu-TD2Q0GozCn3Nj3QNHftIGu_cGD6cdOxNsRGMeHIIw&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQK_TkQ4TZUkQajZjZO9eCW-awK5piQoAXNVTxStdlHq1sEDnQUNHf5_TVaQZSHvjWs_moirggVGVg&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQWU3qMfIYieqKYqLGRGfYPVllXh8Yq9-21gK-QE8mVuog&amp;oe=6B30B929" alt="" class="t-thumb">
       <div class="t-text">ハイラルからスチームバイソンへ、冒険はつづく<br>#レイトン教授と蒸気の新世界 <br>#…</div>
     </div>
     <div class="t-date">2026-12-12 22:39</div>
@@ -208,7 +215,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/939725848_18662452783027991_8325113885475607786_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=N-5yikwcMasQ7kNvwEZljXS&amp;_nc_oc=AdpZDunpV-LGOTFiO8pMkV7gBO2TqBt71SIvKv0xFVDLt0WlzKrkUIjVnumkep8ZKXg&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQIxjeX9etBXD2tbPOukhXgEieyMsehPu_3yXFB89H_mv7nIIwNdDrl9qNv_KXAvfnhIZqZykg1lIg&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQWiWgPKGILUWPhC9gZiKs1e8bZg6OYKLyoPq0J6cmUnVQ&amp;oe=6B304160" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/939725848_18662452783027991_8325113885475607786_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=N-5yikwcMasQ7kNvwEI3Ejs&amp;_nc_oc=AdoirRmUaHeHIeiN7rpaieu8Y6BIIFzz8ymrKqHNKrt6-lkhUMWvmyav8pfRRHPJUts&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQIjZC1H5RMGM5KJrdgShyDER0ee5f_VZ35b7jm8slEe4XgioJ1lpd0kugdxQb2hjsEUvnuC8vXAhA&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQU-T-2o_XjXrHaoveIPYLa72qszOE31gW-5ksrsl56_sA&amp;oe=6B30B1E0" alt="" class="t-thumb">
       <div class="t-text">#まさゆめ</div>
     </div>
     <div class="t-date">2026-12-05 11:31</div>
@@ -223,7 +230,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/928332965_18659847517027991_6354731744409032337_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=MuOQCAicvccQ7kNvwE2K-H4&amp;_nc_oc=AdpYQTFbRJMsxyynCTGC98gJKMLOS58LJj5STwkzmjvMEMkOjKb0dM6KuIV6F4aL4f4&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQIZzMTkxN03vRt0CY_kq6wBu_h9vHFpsUg0HOSvqq7NdEuZHdcqIxPD2Ncq89Xdi4QmEnQMEsQ-hA&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQVLDe97aF49AeKrOQ-pTcKfTrrGf_YZyhQnEQBHO5nDjA&amp;oe=6B302525" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/928332965_18659847517027991_6354731744409032337_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=MuOQCAicvccQ7kNvwGxckaN&amp;_nc_oc=AdoseIAB9ahtcwaKFytIOGQlrS3IWxtPzPFUM6-WB10EckNkhVfGmpUW3WSm3RRvIKA&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQJyZMRaWbN3poZcoaUlGBOCg3fL6gJP24gOq8Best4pPYYyXLNbxiNju5cUe6BqJaneQ5fKNSCPww&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQWQSUyMjyYwvSB201QGx-COtv9HAfAHQ9EIIH8dpLkCmw&amp;oe=6B3095A5" alt="" class="t-thumb">
       <div class="t-text">蕎麦にラー油を入れて来た。<br>太麺蕎麦、美味でした。</div>
     </div>
     <div class="t-date">2026-11-25 23:08</div>
@@ -231,7 +238,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf2f2; border-color: #f5dede;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/930725029_18659712334027991_3881358735396705569_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=-LI4cF30zIQQ7kNvwE1-wQx&amp;_nc_oc=AdpLYq-Fdjp401vigg2AX-mYQAVnGqfpC26nNkQ28FQz5l-dkzPGAtfX8vamKJTCA88&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQJSj0PcDCX1jloh8eBvo28p9vsYV5oEQx0rwyrmMf3VZn73GmjC6WcKo7169q2Zaq1GnvAgQ4zFzg&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQV0QKtjzClYK0Yg7f6yqjQl7c-tUNiuKao0G5ByAlihTg&amp;oe=6B3042B1" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/930725029_18659712334027991_3881358735396705569_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=105&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=-LI4cF30zIQQ7kNvwFIpVv7&amp;_nc_oc=AdrN3kY67ZiFCfWOpMc6wREUAlRJ1D5BcGWX_GhsNVMrn62iFJ9Bynro39QOVnw8zMg&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQItw0qbRl3P32TFpfbgb4TZHLK-RC_bZN0ImbIBXFB9qsIcdDmUTtgFszWRNhwpKdLSM93snKgdPQ&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQUVDXACnCEUDr1IgkJ3jDnBTh0eHTIIL6ud1-t1Gy5BZA&amp;oe=6B30B331" alt="" class="t-thumb">
       <div class="t-text">つなぐ練習してます。<br>#reloop <br>#reloopmixtourpro</div>
     </div>
     <div class="t-date">2026-11-25 08:51</div>
@@ -239,7 +246,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/921302594_18659180587027991_9163568910566789203_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=Gy99J9KUBnkQ7kNvwEkSYrW&amp;_nc_oc=AdpWo-B3DRynEVKecLC_9l0RhM1_8pmEvlQkXtFLnbiPIi2uplyTlvD-7JUocS1kn_o&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQL74ivRLbpaMi_-VzoWnTwG9lrp_YNTRcr_pm9n3sSL9y7aCLBquvxvPrKMUnW2jmcsd0eor1dE0A&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQURUD3i1uIuWLUwP5G4rFWyiPKp9KcdZe0ncMcdQyFbEg&amp;oe=6B3031A1" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/921302594_18659180587027991_9163568910566789203_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=Gy99J9KUBnkQ7kNvwFdrf31&amp;_nc_oc=AdrxQrSHCDhopL23fJs3NRHcovLmOS5hsIP7U1oQOEyrUWH-BL2HqtMe-5IQK_yOkyQ&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQKxEGpHUVvjxUSGimz9HjTFk2K7uGZVNb0fCQfFH-kZMn7Lj_PJ7xcoTh8iGEys__QJl6YUOCM2Nw&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQUILy_B47GPmw37hpDw_uLrYIgoThCOiy59460P00baqg&amp;oe=6B30A221" alt="" class="t-thumb">
       <div class="t-text">池袋から散歩</div>
     </div>
     <div class="t-date">2026-11-23 17:16</div>
@@ -247,7 +254,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf1f6; border-color: #f5d9e6;">
     <div class="t-content">
-    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/921586103_18658804939027991_6808657905146015000_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=q-_tWy1igNQQ7kNvwHHQtCJ&amp;_nc_oc=AdowDlXIi70jhfnOVjhYisa6Ej_wWUDCo1BSavsRTEn9CbXtkMxz5JWjuA_jOv6ainQ&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQKfYK2DtBBr--v_GT99269GQC60-BuDjTRQv4nL3wd2wnI5sedipRuX-PSaX2Lvx-4sBYvsy7LbcQ&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQWd3RGWlnh2ftSu6BCueHMxgb0srBCztJkKCVEv0mJwiw&amp;oe=6B301F85" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/921586103_18658804939027991_6808657905146015000_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=q-_tWy1igNQQ7kNvwEWkDP3&amp;_nc_oc=AdqbgrkPqFAALZG6NIKJfx402-mDlBPSTDE7x_f3wQzHhAntsYJx2ewJrb9VExB1Ynk&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQKnmPh6-Z2DYFbc6Nc1ifHsXCgyFgxQhGuvkTGBN-gGb89FsrNNXxRNvLd28TW0G1qdOn1pTuHqgA&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQVTla_Y9or7-hHc2NZ177-M3pzLFDfrVU6nT9EbUtUHaw&amp;oe=6B309005" alt="" class="t-thumb">
       <div class="t-text">幻影とクリスタルを巡る冒険が終わったので、今度はハイラルでトライフォースを巡る冒…</div>
     </div>
     <div class="t-date">2026-11-22 13:02</div>
@@ -262,7 +269,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/904749021_18656931739027991_433454879039659302_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=bzTMRiXGpiQQ7kNvwG2Y9XX&amp;_nc_oc=AdrLHF3_21hG6cNhuGLaiXd7StyUe30iyPxc7L7deSan1DLjmxUT1sfsuFdlcTlKd7w&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQIVHMZ_tEyl2hep0xTjXI2tIn2deVxPjZRDP5yF2SgTG4Ib0752I7bU_-JecCxHpmmtvq8CjCdcBA&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQUwk7rtQ-_bNh-WQIb43rTI5I3Z2M8gHHXj4FetfGhYSA&amp;oe=6B3030E5" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/904749021_18656931739027991_433454879039659302_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=bzTMRiXGpiQQ7kNvwHexACO&amp;_nc_oc=Ado2b2ptCiQpNzFVajXDp2Hg3m2OMDNHxnbffq4Im_snv7qzID6UJYPA4bglTtzKa2Q&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQJH4nkLu3i12TjxQpI1VzCT7Y9ad3obIl4slv4bP3ajyHwBzh9uMq5CtHfYE-lsJXOafiMtzeAt9A&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQUUI1Vc5rT2dMFAGtkXOlUdYKLPcMwcrgOwoqnXX0IA_Q&amp;oe=6B30A165" alt="" class="t-thumb">
       <div class="t-text">14日から始まってたガチャ。ダメ元で行ってみたら残り3個。どれが出てもいいやと思…</div>
     </div>
     <div class="t-date">2026-11-16 21:02</div>
@@ -270,7 +277,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #f2f6fd; border-color: #dde8f5;">
     <div class="t-content">
-    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/898101417_18654497953027991_6536157268058947321_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=svnvm7BYmEwQ7kNvwGUfMvR&amp;_nc_oc=Adot8YLQ_qKYwZYWX3TT7J3_kAZHljruogZ9dVVZiN3HG9TBkvNOhGkM0jmc9AvK0eI&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQKKuivxLiijE3JAG-e6wkV7o-2CTvo06IGXwoZwzL7ZBhYr4sVoqkURvnVnEpM193L_-Lzb9mfZDA&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQXVChN01xY58PptKxHrM22FyWYOvEHCle5_9W9MGhBj_Q&amp;oe=6B30411D" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/898101417_18654497953027991_6536157268058947321_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=svnvm7BYmEwQ7kNvwH-j918&amp;_nc_oc=AdqyvIwH0PvY8-cG9ofhTqK5A0eGNnLV4TCDUZMdwg3RnzCnI10RF0FJE-N3w5e9_Rs&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQK-Fq_t9OsbEp8QLhbS3m9fOnPw6kdP8zQ7jlOqMjo9qQQt2q08Hm2mxHchmiEzxBkMQo3XRIX5Qg&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQXWkXRdnoLNKvkj_MmU-8oxVpPp15fALsG2mRaHox4JgA&amp;oe=6B30B19D" alt="" class="t-thumb">
       <div class="t-text">ここ最近、トイカメラに写っていたモノたち<br>#トイカメラ<br>#スリコトイカメラ <br>#…</div>
     </div>
     <div class="t-date">2026-11-10 00:51</div>
@@ -278,7 +285,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/893633443_18653981236027991_7236061296758598069_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=UBQ9mbazkTwQ7kNvwEnEuP0&amp;_nc_oc=AdprZ_IWEisHuFHHd_QnJfA1-oisq-SWOpWqhHedLyMa7pKV6LFmLcHCk7cVkqXJqG4&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQIWUFHpYqgXYrUSoH2wLk1rBSPzDH-Ny1aRdHWV2bWWHEQClgvqcsAbdW5VRcPAe1Y74FNkaf7BkQ&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQVfnEWXWZ1ZkvT2ss_BdeDR977vHkzXoOK4n-TdQZCUuA&amp;oe=6B30239E" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/893633443_18653981236027991_7236061296758598069_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=104&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=YXOokjFpgb0Q7kNvwE0inpi&amp;_nc_oc=Adqlka7MJDbhY4tVKNJyuTcy-Tph_aNAigVRO6YMh0E4mro6vms1XeL6MHN8GIeVnpk&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQKXgjsR3wjuT250u3-FWsq5Mmyp98R_Xc_ebZ340oTvL_S0gU6aSwNefaJHPTtXsibRkku61w7Nrw&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQUp6tzAga1K19Q9Y044CciqleyNSnqp1r7ulJJs4iMO9A&amp;oe=6B30941E" alt="" class="t-thumb">
       <div class="t-text">杉並麺博で荻窪の手もみラーメン十八番とラーメン久保田のコラボラーメン頂いてきまし…</div>
     </div>
     <div class="t-date">2026-11-08 13:49</div>
@@ -286,7 +293,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/893731854_18653757709027991_7505637550548605648_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=1sHMaTOhhroQ7kNvwHW3wGy&amp;_nc_oc=AdrcXbYGqFZ0f7f6NUf2qMMrwfbkosji_q7QYu6qYWwjL3hI7ZdvuVx7Kbzg57RrlHM&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQLzh674JaEvFCseMVmIj6pKCQBCY7sWE-KtvNHyRqTFNfr2wYwaylE3tdp5TWSPWrqp6qRhxBXPSQ&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQWlUT4Z7eD2qAIQ3HTJzKMqTWAfvXqoQb5YmaNwUmIDtQ&amp;oe=6B302225" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/893731854_18653757709027991_7505637550548605648_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=101&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=1sHMaTOhhroQ7kNvwEzY30r&amp;_nc_oc=Ado8NUuNL-gYP1cePfvn8BVIaF_hX19w49D7T9Bzgzb4tA4QCuLP3HW3-TE3yNq8ZME&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQIj3DHaRj2SA-zASm6IWtY14feNo68qeG1HgLV40dO8HOk_KLYaDP6tzzMgp7DW2ZHiiopaHIlRRg&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQXAQv_E1V9tMvJYSsqWRmsvC2-8GgIdoeHvk5UoNyCHbA&amp;oe=6B3092A5" alt="" class="t-thumb">
       <div class="t-text">「彼女じゃないですデートじゃないです」のフレーズが面白くて、最近よく動画を観てし…</div>
     </div>
     <div class="t-date">2026-11-07 23:05</div>
@@ -294,7 +301,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #fdf5ef; border-color: #f5e0cf;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/867635185_18651044143027991_4608932839270804387_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=tGSPo0kUCOYQ7kNvwFTzT-0&amp;_nc_oc=AdraOcwMvmBsYNJ_ED1o2lJpwxaQtRH4uZoozN3Vp5PCHvwcVrs0_g6Of_S1TUILHjQ&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQJqsO14QYoeuRziEg4x5JQ95ABHBBdDzyKUbE-qoAhI_6WvjGeTJmBgC1KGXCT1AthvdWm3kXeYOA&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQW8HlaBhSAGaQqCBwfEJGC3koBSVKukkhj5CfqWoF0tWg&amp;oe=6B302399" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-1.cdninstagram.com/v/t51.82787-15/867635185_18651044143027991_4608932839270804387_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=103&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=tGSPo0kUCOYQ7kNvwE1odrY&amp;_nc_oc=AdpKGK4wMCM4U1LsN1RwzlYask913VKReW3-nXcdaIqfNoVhHEE6tlSiohPaQVKsmVg&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQJZe_J22sJfuyAwzDwpVOCPue0Pe4ywlA2fXNspwKOx4tInQOqDPpBVIzbKBj9VZ7HR3_clRQz6Fw&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQXWQFKCk9BXzNbGNPHxcUs2UlkxPGvlAI6wTs99oCzUtw&amp;oe=6B309419" alt="" class="t-thumb">
       <div class="t-text">吉祥寺のドムドムバーガー、やっと来られた。<br>開店したばかりなのでまあまあ混んでた…</div>
     </div>
     <div class="t-date">2026-10-31 19:27</div>
@@ -302,7 +309,7 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #f3fbf3; border-color: #ddefdd;">
     <div class="t-content">
-    <img src="https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/866048677_18649167214027991_4009439321067173636_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=LcXIJbvxbpcQ7kNvwHPAR7l&amp;_nc_oc=AdpZz-upx01H_MM0sLDTSGanvMxK1nxL79s7CMLJIp-dBH2XRJIUjyKF8aZsp5tItbg&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQKWpMHeF_c5JHC06j6y7nDn88kzMDw3lCu_YnBIKMACIQr12Gu9xgZYuVAhU7mBtWcj13fEJVNy9g&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQXYZKEQIfTZa7tPGT8T-q4WvZ05rVFs3AahHn3840DghA&amp;oe=6B3020AE" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/866048677_18649167214027991_4009439321067173636_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=106&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=LcXIJbvxbpcQ7kNvwGBGWve&amp;_nc_oc=AdphKJ7EqxhgEgxKGA5_p_aX3OK6X750-jW-FeQSJMEXOzSE6pmrAlszMbRJj1LDBAg&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQJFxs5iqopTNJIUQEzqmpx8nPVe8ubIiDEne66_nx1zWE3DJWApnYKU7LvlhN-KA25q6hb_KmVurQ&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQW81912CTui9IbDJ9V5KGppaY7s-U7iJJGV1J6qccp1Nw&amp;oe=6B30912E" alt="" class="t-thumb">
       <div class="t-text">#わたしの知らない子どもたち 観てきました！<br>そして、何故この3人のトークイベン…</div>
     </div>
     <div class="t-date">2026-10-27 00:23</div>
@@ -317,19 +324,11 @@ For messages, please DM me on <a href="#social-links">social media</a>.
   </div>
   <div class="threads-card" style="background-color: #f2f6fd; border-color: #dde8f5;">
     <div class="t-content">
-    <img src="https://scontent-iad6-1.cdninstagram.com/v/t51.82787-15/859770126_18647590798027991_1999259896194795594_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=E3B960n3rPcQ7kNvwH_QJ6-&amp;_nc_oc=AdqgcTetvTvutfVG4ZWF8xulEuinBHArPsn5r5YzeJO0E_Y4VTNDg7_Pc3_IoOEeyJ8&amp;_nc_zt=23&amp;_nc_ht=scontent-iad6-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQJMTmdMOMpiTKA-hKm-MRthYFoqmlMuJbEYsbJHiPyX2l71TWT9jsvqv7Mfs5Rfyq9yCYHlaQ-sxQ&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQVoYlbMkIk63WnbljN_VDZO9cRZPLFYLoAvGU5Vxl8_4w&amp;oe=6B30241E" alt="" class="t-thumb">
+    <img src="https://scontent-ord5-2.cdninstagram.com/v/t51.82787-15/859770126_18647590798027991_1999259896194795594_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=100&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=E3B960n3rPcQ7kNvwEtpFaH&amp;_nc_oc=Adqy_J3yFrxkolrer--U6o0P9Ad9kyhuUDGxPh8CG6mBu46ulXCu9Y5SqY6saQSBxMY&amp;_nc_zt=23&amp;_nc_ht=scontent-ord5-2.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=036lH_eRkUyJp1VxecwdPQ&amp;_nc_tpa=Q5bMBQIyPSQTMCvraEi_WqQFD959mKyB8KNv1QmmEUljuMYSW2H8WGBnksKD_SyzTjI1Aiz4ljF8nP_dNw&amp;_nc_ct=FQQlAhUKLDwVChUCAAAA&amp;oh=00_AQUswZgFzt2Z04DVhuniCIwMitv1BMKm-qs7gZWZ3Y9qhQ&amp;oe=6B30949E" alt="" class="t-thumb">
       <div class="t-text">幻影（ビジョン）とクリスタルを巡る冒険に旅立ちます。<br>#ファイナルファンタジーレ…</div>
     </div>
     <div class="t-date">2026-10-22 20:24</div>
     <a class="t-open" href="https://www.threads.com/@ogata2104/post/Dey3o6VgY_A" target="_blank" rel="noopener noreferrer">Threadsで表示 &#9654;</a>
-  </div>
-  <div class="threads-card" style="background-color: #f0fbfa; border-color: #d7efec;">
-    <div class="t-content">
-    <img src="https://scontent-iad3-1.cdninstagram.com/v/t51.82787-15/851718625_18646155523027991_6014022125073095588_n.jpg?stp=dst-jpg_e35_tt6&amp;_nc_cat=110&amp;_nc_map=urlgen_bucketless&amp;ccb=7-5&amp;_nc_sid=18de74&amp;efg=eyJlZmdfdGFnIjoiQ0FST1VTRUxfSVRFTS5iZXN0X2ltYWdlX3VybGdlbi5DMyJ9&amp;_nc_ohc=dtYaCp9tEncQ7kNvwFW9kej&amp;_nc_oc=AdoKYbrPaekv1vH3KG0w_7oZKjvJPzctMGhEU6upP_NG0ZzcsBI0eUb9iHn9tLpGKc4&amp;_nc_zt=23&amp;_nc_ht=scontent-iad3-1.cdninstagram.com&amp;edm=AIMHve8EAAAA&amp;_nc_gid=n7fbhEKPIZvjT6OpcZfUzQ&amp;_nc_tpa=Q5bMBQKOa4smWTc_Jz8PvoFhbDv2-MPTD7o2KYWjG4Gvev0him1uhvVA_b1kEkKOr_4rqjfgzu3A-LD_Ng&amp;_nc_ct=FQQlFBUKLDwVChUCAAAA&amp;oh=00_AQVmHON3DC0z7C2Z7U5mlMgwsYSdgztpD1UH5oNLL2hoJg&amp;oe=6B3034F5" alt="" class="t-thumb">
-      <div class="t-text">ここ最近、トイカメラに写っていたモノたち<br>#トイカメラ<br>#スリコトイカメラ <br>#…</div>
-    </div>
-    <div class="t-date">2026-10-18 19:55</div>
-    <a class="t-open" href="https://www.threads.com/@ogata2104/post/DeohGsYFYtf" target="_blank" rel="noopener noreferrer">Threadsで表示 &#9654;</a>
   </div>
   </div>
 </div>
