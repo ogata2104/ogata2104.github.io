@@ -468,6 +468,18 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Tubthumping - Chumbawamba">
+    <img src="https://i.scdn.co/image/ab67616d0000b2736cfc470251e23a7bb6a38d66" alt="Tubthumping">
+    <div class="t-name">Tubthumping</div>
+    <div class="t-artist">Chumbawamba</div>
+    <a class="t-open" href="https://open.spotify.com/track/22HYEJveCvykVDHDiEEmjZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Bad Girls - Party Pupils">
+    <img src="https://i.scdn.co/image/ab67616d0000b273783a6604f068993341959c5f" alt="Bad Girls">
+    <div class="t-name">Bad Girls</div>
+    <div class="t-artist">Party Pupils</div>
+    <a class="t-open" href="https://open.spotify.com/track/40Fa5OVNE01fPE6Lb2U74Y" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Star Guitar - The Chemical Brothers">
     <img src="https://i.scdn.co/image/ab67616d0000b273a84e1d8c3a99de8e2e1e6c1a" alt="Star Guitar">
     <div class="t-name">Star Guitar</div>
@@ -563,18 +575,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Shake Hip!</div>
     <div class="t-artist">Kome Kome Club</div>
     <a class="t-open" href="https://open.spotify.com/track/5BwMJMrRRKNpve3huEHTic" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="B・BLUE - BOØWY">
-    <img src="https://i.scdn.co/image/ab67616d0000b273039bea39433265a9ba2fe4da" alt="B・BLUE">
-    <div class="t-name">B・BLUE</div>
-    <div class="t-artist">BOØWY</div>
-    <a class="t-open" href="https://open.spotify.com/track/2jTBjozRvi81DWyJ3B2adJ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="今夜はブギー・バック - nice vocal / 2024 Remaster - Ozawa Kenji">
-    <img src="https://i.scdn.co/image/ab67616d0000b273fbe9e127e627af9a396a96f7" alt="今夜はブギー・バック - nice vocal / 2024 Remaster">
-    <div class="t-name">今夜はブギー・バック - nice vocal / 2024 Remaster</div>
-    <div class="t-artist">Ozawa Kenji</div>
-    <a class="t-open" href="https://open.spotify.com/track/0dGITRCJNdU9t7IrAipbtC" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
