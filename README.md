@@ -377,23 +377,25 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 17; }
-.spotify-card:nth-child(2) { z-index: 16; }
-.spotify-card:nth-child(3) { z-index: 15; }
-.spotify-card:nth-child(4) { z-index: 14; }
-.spotify-card:nth-child(5) { z-index: 13; }
-.spotify-card:nth-child(6) { z-index: 12; }
-.spotify-card:nth-child(7) { z-index: 11; }
-.spotify-card:nth-child(8) { z-index: 10; }
-.spotify-card:nth-child(9) { z-index: 9; }
-.spotify-card:nth-child(10) { z-index: 8; }
-.spotify-card:nth-child(11) { z-index: 7; }
-.spotify-card:nth-child(12) { z-index: 6; }
-.spotify-card:nth-child(13) { z-index: 5; }
-.spotify-card:nth-child(14) { z-index: 4; }
-.spotify-card:nth-child(15) { z-index: 3; }
-.spotify-card:nth-child(16) { z-index: 2; }
-.spotify-card:nth-child(17) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 19; }
+.spotify-card:nth-child(2) { z-index: 18; }
+.spotify-card:nth-child(3) { z-index: 17; }
+.spotify-card:nth-child(4) { z-index: 16; }
+.spotify-card:nth-child(5) { z-index: 15; }
+.spotify-card:nth-child(6) { z-index: 14; }
+.spotify-card:nth-child(7) { z-index: 13; }
+.spotify-card:nth-child(8) { z-index: 12; }
+.spotify-card:nth-child(9) { z-index: 11; }
+.spotify-card:nth-child(10) { z-index: 10; }
+.spotify-card:nth-child(11) { z-index: 9; }
+.spotify-card:nth-child(12) { z-index: 8; }
+.spotify-card:nth-child(13) { z-index: 7; }
+.spotify-card:nth-child(14) { z-index: 6; }
+.spotify-card:nth-child(15) { z-index: 5; }
+.spotify-card:nth-child(16) { z-index: 4; }
+.spotify-card:nth-child(17) { z-index: 3; }
+.spotify-card:nth-child(18) { z-index: 2; }
+.spotify-card:nth-child(19) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -466,6 +468,30 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Boyhood (A Note, Not Now) - Senri Oe">
+    <img src="https://i.scdn.co/image/ab67616d0000b273ccef34203ff73e1d81e52252" alt="Boyhood (A Note, Not Now)">
+    <div class="t-name">Boyhood (A Note, Not Now)</div>
+    <div class="t-artist">Senri Oe</div>
+    <a class="t-open" href="https://open.spotify.com/track/60MfgYDp8cdoVfDiapYHcP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="REAL - Senri Oe">
+    <img src="https://i.scdn.co/image/ab67616d0000b2731daa9b33308e483fa793b2c0" alt="REAL">
+    <div class="t-name">REAL</div>
+    <div class="t-artist">Senri Oe</div>
+    <a class="t-open" href="https://open.spotify.com/track/1SLJ9JenulrvLrifJ36ASt" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="エールをおくろう - Senri Oe">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e178721996a8add476afd81e" alt="エールをおくろう">
+    <div class="t-name">エールをおくろう</div>
+    <div class="t-artist">Senri Oe</div>
+    <a class="t-open" href="https://open.spotify.com/track/5L4ny3a746EMd6588Yd2Ze" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="GLORY DAYS - Senri Oe">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="GLORY DAYS">
+    <div class="t-name">GLORY DAYS</div>
+    <div class="t-artist">Senri Oe</div>
+    <a class="t-open" href="https://open.spotify.com/track/1PzO6AStrYz0tDsYqKqWuk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="dear - Senri Oe">
     <img src="https://i.scdn.co/image/ab67616d0000b2736b05826a005e684dd58bc7e3" alt="dear">
     <div class="t-name">dear</div>
@@ -555,18 +581,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Just The Way You Are</div>
     <div class="t-artist">Milky</div>
     <a class="t-open" href="https://open.spotify.com/track/7K3Lc3TfSR14aTOjIH7TUj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="The Way It Is - Bruce Hornsby and the Range">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736cfad72543b5cf95b5864146" alt="The Way It Is">
-    <div class="t-name">The Way It Is</div>
-    <div class="t-artist">Bruce Hornsby and the Range</div>
-    <a class="t-open" href="https://open.spotify.com/track/6V50MyHPGhEmwYu0Wdyf0t" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Easy Lover - Philip Bailey">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d05d00a34eee4d09ec104298" alt="Easy Lover">
-    <div class="t-name">Easy Lover</div>
-    <div class="t-artist">Philip Bailey</div>
-    <a class="t-open" href="https://open.spotify.com/track/7INi4pMPG4IE0Smx5y4KVf" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
