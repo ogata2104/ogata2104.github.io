@@ -469,6 +469,42 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="shock - eyed">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a802fc4ea45df4d139fff178" alt="shock">
+    <div class="t-name">shock</div>
+    <div class="t-artist">eyed</div>
+    <a class="t-open" href="https://open.spotify.com/track/3MMBj4Ya1mMl0rzjE0sGRI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Change My World - Going Mad Mix 2023 Remaster - サクマヒトミ">
+    <img src="https://i.scdn.co/image/ab67616d0000b273b2edbec1e189c5647a0bf9cb" alt="Change My World - Going Mad Mix 2023 Remaster">
+    <div class="t-name">Change My World - Going Mad Mix 2023 Remaster</div>
+    <div class="t-artist">サクマヒトミ</div>
+    <a class="t-open" href="https://open.spotify.com/track/36dkNielINlX71hzNTmdPy" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Cocoa Mousse - Ken Ishii">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a253af3ac35a68ad2cf3542f" alt="Cocoa Mousse">
+    <div class="t-name">Cocoa Mousse</div>
+    <div class="t-artist">Ken Ishii</div>
+    <a class="t-open" href="https://open.spotify.com/track/2oMCvMG9aKe5xs6obfj6Ev" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Tokyo Swindlers Main Theme - Takkyu Ishino">
+    <img src="https://i.scdn.co/image/ab67616d0000b273016e6dc65337b409f4553908" alt="Tokyo Swindlers Main Theme">
+    <div class="t-name">Tokyo Swindlers Main Theme</div>
+    <div class="t-artist">Takkyu Ishino</div>
+    <a class="t-open" href="https://open.spotify.com/track/09qwKDU6TwQoQC84UiQGaf" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="ポケット　カウボーイ - Denki Groove">
+    <img src="https://i.scdn.co/image/ab67616d0000b27314035aa27eb585393bf7199e" alt="ポケット　カウボーイ">
+    <div class="t-name">ポケット　カウボーイ</div>
+    <div class="t-artist">Denki Groove</div>
+    <a class="t-open" href="https://open.spotify.com/track/5WVsh0WuDUxighaCw0ax9Q" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="美術館で会った人だろ -ART MANIA - 2020 Remaster - P-MODEL">
+    <img src="https://i.scdn.co/image/ab67616d0000b2738f08525d0ab6d7df40c0a201" alt="美術館で会った人だろ -ART MANIA - 2020 Remaster">
+    <div class="t-name">美術館で会った人だろ -ART MANIA - 2020 Remaster</div>
+    <div class="t-artist">P-MODEL</div>
+    <a class="t-open" href="https://open.spotify.com/track/3lay7mJA8q99mOxH089lFf" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Pang Pang Pang - Kyary Pamyu Pamyu">
     <img src="https://i.scdn.co/image/ab67616d0000b273aa1deb696339be05ffa6ffa8" alt="Pang Pang Pang">
     <div class="t-name">Pang Pang Pang</div>
@@ -552,42 +588,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Boyhood (A Note, Not Now)</div>
     <div class="t-artist">Senri Oe</div>
     <a class="t-open" href="https://open.spotify.com/track/60MfgYDp8cdoVfDiapYHcP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="REAL - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b2731daa9b33308e483fa793b2c0" alt="REAL">
-    <div class="t-name">REAL</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/1SLJ9JenulrvLrifJ36ASt" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="エールをおくろう - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e178721996a8add476afd81e" alt="エールをおくろう">
-    <div class="t-name">エールをおくろう</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/5L4ny3a746EMd6588Yd2Ze" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="GLORY DAYS - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="GLORY DAYS">
-    <div class="t-name">GLORY DAYS</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/1PzO6AStrYz0tDsYqKqWuk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="dear - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736b05826a005e684dd58bc7e3" alt="dear">
-    <div class="t-name">dear</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/6LAt1oMQbE7EPZLoepwoFH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="十人十色 - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b2731daa9b33308e483fa793b2c0" alt="十人十色">
-    <div class="t-name">十人十色</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/4uuUWdx4H6sHA08X016Dpj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Stormy Day - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ccef34203ff73e1d81e52252" alt="Stormy Day">
-    <div class="t-name">Stormy Day</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/4i8sDFkHDQKAVUsumVYWRp" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
