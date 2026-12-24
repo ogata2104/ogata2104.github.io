@@ -469,6 +469,30 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Tubthumping - Chumbawamba">
+    <img src="https://i.scdn.co/image/ab67616d0000b2736cfc470251e23a7bb6a38d66" alt="Tubthumping">
+    <div class="t-name">Tubthumping</div>
+    <div class="t-artist">Chumbawamba</div>
+    <a class="t-open" href="https://open.spotify.com/track/22HYEJveCvykVDHDiEEmjZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="B・BLUE - BOØWY">
+    <img src="https://i.scdn.co/image/ab67616d0000b273039bea39433265a9ba2fe4da" alt="B・BLUE">
+    <div class="t-name">B・BLUE</div>
+    <div class="t-artist">BOØWY</div>
+    <a class="t-open" href="https://open.spotify.com/track/2jTBjozRvi81DWyJ3B2adJ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Believe - ARASHI">
+    <img src="https://i.scdn.co/image/ab67616d0000b273bafb5db86a45e011e1c144bf" alt="Believe">
+    <div class="t-name">Believe</div>
+    <div class="t-artist">ARASHI</div>
+    <a class="t-open" href="https://open.spotify.com/track/2vXuVpGXqIXF6KB2jeWhXI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Rain - Senri Oe">
+    <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="Rain">
+    <div class="t-name">Rain</div>
+    <div class="t-artist">Senri Oe</div>
+    <a class="t-open" href="https://open.spotify.com/track/5RIuuHwig896xkswsMXggP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="shock - eyed">
     <img src="https://i.scdn.co/image/ab67616d0000b273a802fc4ea45df4d139fff178" alt="shock">
     <div class="t-name">shock</div>
@@ -564,30 +588,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">浴室 ～la salle de bain～ - Takkyu Ishino Remix</div>
     <div class="t-artist">Sheena Ringo</div>
     <a class="t-open" href="https://open.spotify.com/track/1luDX923VB2t1nIhasi9ln" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Work It - Avantgardey">
-    <img src="https://i.scdn.co/image/ab67616d0000b2731d5fa64dc2808ae6a05d7b07" alt="Work It">
-    <div class="t-name">Work It</div>
-    <div class="t-artist">Avantgardey</div>
-    <a class="t-open" href="https://open.spotify.com/track/15YQqPnztkySRR6c3eBnRl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Block Rockin&#x27; Beats - The Chemical Brothers">
-    <img src="https://i.scdn.co/image/ab67616d0000b273df9f87a1ff07a1bb500ad75f" alt="Block Rockin&#x27; Beats">
-    <div class="t-name">Block Rockin&#x27; Beats</div>
-    <div class="t-artist">The Chemical Brothers</div>
-    <a class="t-open" href="https://open.spotify.com/track/1FNvrp5K02oThumS6gllzp" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="サヴォタージュ - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="サヴォタージュ">
-    <div class="t-name">サヴォタージュ</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/0XGybcHdOgD2xJB2gynBJc" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Boyhood (A Note, Not Now) - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273ccef34203ff73e1d81e52252" alt="Boyhood (A Note, Not Now)">
-    <div class="t-name">Boyhood (A Note, Not Now)</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/60MfgYDp8cdoVfDiapYHcP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
