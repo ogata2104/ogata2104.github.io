@@ -469,6 +469,78 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Pang Pang Pang - Kyary Pamyu Pamyu">
+    <img src="https://i.scdn.co/image/ab67616d0000b273aa1deb696339be05ffa6ffa8" alt="Pang Pang Pang">
+    <div class="t-name">Pang Pang Pang</div>
+    <div class="t-artist">Kyary Pamyu Pamyu</div>
+    <a class="t-open" href="https://open.spotify.com/track/1njJw3twrPomWneiFRQ3FP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="SABAKU - Yogev">
+    <img src="https://i.scdn.co/image/ab67616d0000b2737f7d961ea1f5285892a9c272" alt="SABAKU">
+    <div class="t-name">SABAKU</div>
+    <div class="t-artist">Yogev</div>
+    <a class="t-open" href="https://open.spotify.com/track/17iomSmEtyriu7x2xWpkJP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="techwav_1 - Yu Seki">
+    <img src="https://i.scdn.co/image/ab67616d0000b273ba712432466314e611fd1f1d" alt="techwav_1">
+    <div class="t-name">techwav_1</div>
+    <div class="t-artist">Yu Seki</div>
+    <a class="t-open" href="https://open.spotify.com/track/4Hz35kw6JW0X1CgRekqZya" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Sogno - Tamburi Neri">
+    <img src="https://i.scdn.co/image/ab67616d0000b2738bef7560acbd7b2e7f5cf088" alt="Sogno">
+    <div class="t-name">Sogno</div>
+    <div class="t-artist">Tamburi Neri</div>
+    <a class="t-open" href="https://open.spotify.com/track/1fAvLyNOmV4kUKgRf0Vhui" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="HOMEBASE - Denki Groove">
+    <img src="https://i.scdn.co/image/ab67616d0000b273047245e720d2171a5a8649f8" alt="HOMEBASE">
+    <div class="t-name">HOMEBASE</div>
+    <div class="t-artist">Denki Groove</div>
+    <a class="t-open" href="https://open.spotify.com/track/2kq6M5rfhpN3eWHroVtpv8" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Hey Boy Hey Girl - The Chemical Brothers">
+    <img src="https://i.scdn.co/image/ab67616d0000b27329dc59785f4c767fcbfc9e38" alt="Hey Boy Hey Girl">
+    <div class="t-name">Hey Boy Hey Girl</div>
+    <div class="t-artist">The Chemical Brothers</div>
+    <a class="t-open" href="https://open.spotify.com/track/7kXmJwrZGIhDaLT9sNo3ut" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="moon - sakanaction">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a2271150cd470df12df838fb" alt="moon">
+    <div class="t-name">moon</div>
+    <div class="t-artist">sakanaction</div>
+    <a class="t-open" href="https://open.spotify.com/track/1oYWZaD6JUcHqU4iPbG1qg" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="HIGH RAVE - Shinichi Osawa">
+    <img src="https://i.scdn.co/image/ab67616d0000b273aff3e1762ce71f9c7abcac7b" alt="HIGH RAVE">
+    <div class="t-name">HIGH RAVE</div>
+    <div class="t-artist">Shinichi Osawa</div>
+    <a class="t-open" href="https://open.spotify.com/track/7dffIDvVmKzRTaixapQ8oz" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="tenk(e)i - パソコン音楽クラブ">
+    <img src="https://i.scdn.co/image/ab67616d0000b27372f6be18c371567108e7510b" alt="tenk(e)i">
+    <div class="t-name">tenk(e)i</div>
+    <div class="t-artist">パソコン音楽クラブ</div>
+    <a class="t-open" href="https://open.spotify.com/track/4ZxjpVTJfPfPr40IqbCOPj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="浴室 ～la salle de bain～ - Takkyu Ishino Remix - Sheena Ringo">
+    <img src="https://i.scdn.co/image/ab67616d0000b273add923e0f387d2479380306c" alt="浴室 ～la salle de bain～ - Takkyu Ishino Remix">
+    <div class="t-name">浴室 ～la salle de bain～ - Takkyu Ishino Remix</div>
+    <div class="t-artist">Sheena Ringo</div>
+    <a class="t-open" href="https://open.spotify.com/track/1luDX923VB2t1nIhasi9ln" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Work It - Avantgardey">
+    <img src="https://i.scdn.co/image/ab67616d0000b2731d5fa64dc2808ae6a05d7b07" alt="Work It">
+    <div class="t-name">Work It</div>
+    <div class="t-artist">Avantgardey</div>
+    <a class="t-open" href="https://open.spotify.com/track/15YQqPnztkySRR6c3eBnRl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Block Rockin&#x27; Beats - The Chemical Brothers">
+    <img src="https://i.scdn.co/image/ab67616d0000b273df9f87a1ff07a1bb500ad75f" alt="Block Rockin&#x27; Beats">
+    <div class="t-name">Block Rockin&#x27; Beats</div>
+    <div class="t-artist">The Chemical Brothers</div>
+    <a class="t-open" href="https://open.spotify.com/track/1FNvrp5K02oThumS6gllzp" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="サヴォタージュ - Senri Oe">
     <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="サヴォタージュ">
     <div class="t-name">サヴォタージュ</div>
@@ -516,78 +588,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Stormy Day</div>
     <div class="t-artist">Senri Oe</div>
     <a class="t-open" href="https://open.spotify.com/track/4i8sDFkHDQKAVUsumVYWRp" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Rain - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="Rain">
-    <div class="t-name">Rain</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/5RIuuHwig896xkswsMXggP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Dynamite - BTS">
-    <img src="https://i.scdn.co/image/ab67616d0000b273668914e625d75e5fe3f1da51" alt="Dynamite">
-    <div class="t-name">Dynamite</div>
-    <div class="t-artist">BTS</div>
-    <a class="t-open" href="https://open.spotify.com/track/72IwoG8tqvIWV10IHjpNNA" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="STRANGER THAN HEAVEN - Snoop Dogg">
-    <img src="https://i.scdn.co/image/ab67616d0000b2731c6a79bcd5b3b4550726462d" alt="STRANGER THAN HEAVEN">
-    <div class="t-name">STRANGER THAN HEAVEN</div>
-    <div class="t-artist">Snoop Dogg</div>
-    <a class="t-open" href="https://open.spotify.com/track/0qNIgz7eXvu5kKBDxjBqFw" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Tubthumping - Chumbawamba">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736cfc470251e23a7bb6a38d66" alt="Tubthumping">
-    <div class="t-name">Tubthumping</div>
-    <div class="t-artist">Chumbawamba</div>
-    <a class="t-open" href="https://open.spotify.com/track/22HYEJveCvykVDHDiEEmjZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Bad Girls - Party Pupils">
-    <img src="https://i.scdn.co/image/ab67616d0000b273783a6604f068993341959c5f" alt="Bad Girls">
-    <div class="t-name">Bad Girls</div>
-    <div class="t-artist">Party Pupils</div>
-    <a class="t-open" href="https://open.spotify.com/track/40Fa5OVNE01fPE6Lb2U74Y" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Star Guitar - The Chemical Brothers">
-    <img src="https://i.scdn.co/image/ab67616d0000b273a84e1d8c3a99de8e2e1e6c1a" alt="Star Guitar">
-    <div class="t-name">Star Guitar</div>
-    <div class="t-artist">The Chemical Brothers</div>
-    <a class="t-open" href="https://open.spotify.com/track/19mC6xktT1JyyycK6cQaXA" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="TOUCH - TOWA TEI">
-    <img src="https://i.scdn.co/image/ab67616d0000b273d348c6843f4ae660cdceb5bc" alt="TOUCH">
-    <div class="t-name">TOUCH</div>
-    <div class="t-artist">TOWA TEI</div>
-    <a class="t-open" href="https://open.spotify.com/track/7nz1Skh9UvcfcG1vvoAwyY" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Ride Like The Wind - Yacht House Mix - Christopher Cross">
-    <img src="https://i.scdn.co/image/ab67616d0000b273691d50b75992ecc0371ae480" alt="Ride Like The Wind - Yacht House Mix">
-    <div class="t-name">Ride Like The Wind - Yacht House Mix</div>
-    <div class="t-artist">Christopher Cross</div>
-    <a class="t-open" href="https://open.spotify.com/track/51DODhWus3Fepp3vjV8JXF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Patagonia - Patawawa">
-    <img src="https://i.scdn.co/image/ab67616d0000b2734c638098530fb9582f13bda1" alt="Patagonia">
-    <div class="t-name">Patagonia</div>
-    <div class="t-artist">Patawawa</div>
-    <a class="t-open" href="https://open.spotify.com/track/1e46ZC7vtQcyGEOFbyv1df" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="SHUT UP AND EXPLODE - BOOM BOOM SATELLITES">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736efc076b0f1f602a8c82e56e" alt="SHUT UP AND EXPLODE">
-    <div class="t-name">SHUT UP AND EXPLODE</div>
-    <div class="t-artist">BOOM BOOM SATELLITES</div>
-    <a class="t-open" href="https://open.spotify.com/track/3fD5HVFpDIAQ0tsPTFPDPl" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Worth It. - RAYE">
-    <img src="https://i.scdn.co/image/ab67616d0000b27394e5237ce925531dbb38e75f" alt="Worth It.">
-    <div class="t-name">Worth It.</div>
-    <div class="t-artist">RAYE</div>
-    <a class="t-open" href="https://open.spotify.com/track/7JgNAnCjJvL8hBR1kmCOFF" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Just The Way You Are - Milky">
-    <img src="https://i.scdn.co/image/ab67616d0000b2735054a99f9ce5b356db8d5852" alt="Just The Way You Are">
-    <div class="t-name">Just The Way You Are</div>
-    <div class="t-artist">Milky</div>
-    <a class="t-open" href="https://open.spotify.com/track/7K3Lc3TfSR14aTOjIH7TUj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
