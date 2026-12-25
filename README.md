@@ -469,6 +469,18 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Here Comes The Hammer - MC Hammer">
+    <img src="https://i.scdn.co/image/ab67616d0000b273f5e5babccf665ef8c912b190" alt="Here Comes The Hammer">
+    <div class="t-name">Here Comes The Hammer</div>
+    <div class="t-artist">MC Hammer</div>
+    <a class="t-open" href="https://open.spotify.com/track/4yjM4lHNqVOaLwuD2TAThH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="PUMP! feat.chelmico - パソコン音楽クラブ">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a195cc917921a333600991e0" alt="PUMP! feat.chelmico">
+    <div class="t-name">PUMP! feat.chelmico</div>
+    <div class="t-artist">パソコン音楽クラブ</div>
+    <a class="t-open" href="https://open.spotify.com/track/0eckW6Ko6LzYNQmGzfRBOB" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Tubthumping - Chumbawamba">
     <img src="https://i.scdn.co/image/ab67616d0000b2736cfc470251e23a7bb6a38d66" alt="Tubthumping">
     <div class="t-name">Tubthumping</div>
@@ -576,18 +588,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">HIGH RAVE</div>
     <div class="t-artist">Shinichi Osawa</div>
     <a class="t-open" href="https://open.spotify.com/track/7dffIDvVmKzRTaixapQ8oz" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="tenk(e)i - パソコン音楽クラブ">
-    <img src="https://i.scdn.co/image/ab67616d0000b27372f6be18c371567108e7510b" alt="tenk(e)i">
-    <div class="t-name">tenk(e)i</div>
-    <div class="t-artist">パソコン音楽クラブ</div>
-    <a class="t-open" href="https://open.spotify.com/track/4ZxjpVTJfPfPr40IqbCOPj" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="浴室 ～la salle de bain～ - Takkyu Ishino Remix - Sheena Ringo">
-    <img src="https://i.scdn.co/image/ab67616d0000b273add923e0f387d2479380306c" alt="浴室 ～la salle de bain～ - Takkyu Ishino Remix">
-    <div class="t-name">浴室 ～la salle de bain～ - Takkyu Ishino Remix</div>
-    <div class="t-artist">Sheena Ringo</div>
-    <a class="t-open" href="https://open.spotify.com/track/1luDX923VB2t1nIhasi9ln" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
