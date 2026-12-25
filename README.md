@@ -469,6 +469,18 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Stop Loving You - TOTO">
+    <img src="https://i.scdn.co/image/ab67616d0000b273fc14cd7b4f461e14e57e281c" alt="Stop Loving You">
+    <div class="t-name">Stop Loving You</div>
+    <div class="t-artist">TOTO</div>
+    <a class="t-open" href="https://open.spotify.com/track/73bzcsDjx9FqzqKWcPLMiH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  <div class="spotify-card" title="Ride Like the Wind - Christopher Cross">
+    <img src="https://i.scdn.co/image/ab67616d0000b27330b2be1b59f27ee3527fe643" alt="Ride Like the Wind">
+    <div class="t-name">Ride Like the Wind</div>
+    <div class="t-artist">Christopher Cross</div>
+    <a class="t-open" href="https://open.spotify.com/track/7gUMShP1l20tC0xf17Zplk" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="Here Comes The Hammer - MC Hammer">
     <img src="https://i.scdn.co/image/ab67616d0000b273f5e5babccf665ef8c912b190" alt="Here Comes The Hammer">
     <div class="t-name">Here Comes The Hammer</div>
@@ -576,18 +588,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Hey Boy Hey Girl</div>
     <div class="t-artist">The Chemical Brothers</div>
     <a class="t-open" href="https://open.spotify.com/track/7kXmJwrZGIhDaLT9sNo3ut" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="moon - sakanaction">
-    <img src="https://i.scdn.co/image/ab67616d0000b273a2271150cd470df12df838fb" alt="moon">
-    <div class="t-name">moon</div>
-    <div class="t-artist">sakanaction</div>
-    <a class="t-open" href="https://open.spotify.com/track/1oYWZaD6JUcHqU4iPbG1qg" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="HIGH RAVE - Shinichi Osawa">
-    <img src="https://i.scdn.co/image/ab67616d0000b273aff3e1762ce71f9c7abcac7b" alt="HIGH RAVE">
-    <div class="t-name">HIGH RAVE</div>
-    <div class="t-artist">Shinichi Osawa</div>
-    <a class="t-open" href="https://open.spotify.com/track/7dffIDvVmKzRTaixapQ8oz" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
