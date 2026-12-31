@@ -378,14 +378,10 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 8; }
-.spotify-card:nth-child(2) { z-index: 7; }
-.spotify-card:nth-child(3) { z-index: 6; }
-.spotify-card:nth-child(4) { z-index: 5; }
-.spotify-card:nth-child(5) { z-index: 4; }
-.spotify-card:nth-child(6) { z-index: 3; }
-.spotify-card:nth-child(7) { z-index: 2; }
-.spotify-card:nth-child(8) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 4; }
+.spotify-card:nth-child(2) { z-index: 3; }
+.spotify-card:nth-child(3) { z-index: 2; }
+.spotify-card:nth-child(4) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -481,30 +477,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">PUMP! feat.chelmico</div>
     <div class="t-artist">パソコン音楽クラブ</div>
     <a class="t-open" href="https://open.spotify.com/track/0eckW6Ko6LzYNQmGzfRBOB" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Tubthumping - Chumbawamba">
-    <img src="https://i.scdn.co/image/ab67616d0000b2736cfc470251e23a7bb6a38d66" alt="Tubthumping">
-    <div class="t-name">Tubthumping</div>
-    <div class="t-artist">Chumbawamba</div>
-    <a class="t-open" href="https://open.spotify.com/track/22HYEJveCvykVDHDiEEmjZ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="B・BLUE - BOØWY">
-    <img src="https://i.scdn.co/image/ab67616d0000b273039bea39433265a9ba2fe4da" alt="B・BLUE">
-    <div class="t-name">B・BLUE</div>
-    <div class="t-artist">BOØWY</div>
-    <a class="t-open" href="https://open.spotify.com/track/2jTBjozRvi81DWyJ3B2adJ" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Believe - ARASHI">
-    <img src="https://i.scdn.co/image/ab67616d0000b273bafb5db86a45e011e1c144bf" alt="Believe">
-    <div class="t-name">Believe</div>
-    <div class="t-artist">ARASHI</div>
-    <a class="t-open" href="https://open.spotify.com/track/2vXuVpGXqIXF6KB2jeWhXI" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="Rain - Senri Oe">
-    <img src="https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95" alt="Rain">
-    <div class="t-name">Rain</div>
-    <div class="t-artist">Senri Oe</div>
-    <a class="t-open" href="https://open.spotify.com/track/5RIuuHwig896xkswsMXggP" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
