@@ -377,10 +377,9 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 4; }
-.spotify-card:nth-child(2) { z-index: 3; }
-.spotify-card:nth-child(3) { z-index: 2; }
-.spotify-card:nth-child(4) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 3; }
+.spotify-card:nth-child(2) { z-index: 2; }
+.spotify-card:nth-child(3) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -470,12 +469,6 @@ For messages, please DM me on <a href="#social-links">social media</a>.
     <div class="t-name">Here Comes The Hammer</div>
     <div class="t-artist">MC Hammer</div>
     <a class="t-open" href="https://open.spotify.com/track/4yjM4lHNqVOaLwuD2TAThH" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
-  </div>
-  <div class="spotify-card" title="PUMP! feat.chelmico - パソコン音楽クラブ">
-    <img src="https://i.scdn.co/image/ab67616d0000b273a195cc917921a333600991e0" alt="PUMP! feat.chelmico">
-    <div class="t-name">PUMP! feat.chelmico</div>
-    <div class="t-artist">パソコン音楽クラブ</div>
-    <a class="t-open" href="https://open.spotify.com/track/0eckW6Ko6LzYNQmGzfRBOB" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
   </div>
   </div>
 </div>
