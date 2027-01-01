@@ -340,7 +340,125 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 <!-- SPOTIFY_START -->
 <h3 class="tagline-type">🎧 Recently Played by Spotify</h3>
 
-No recent tracks found.
+<style>
+.spotify-stack-wrapper {
+  position: relative;
+}
+.spotify-stack {
+  display: flex;
+  align-items: center;
+  height: 325px;
+  margin: 24px 0 12px;
+  overflow-x: auto;
+  overflow-y: visible;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  padding-inline: calc(50% - 80px);
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+}
+.spotify-stack::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+.spotify-card {
+  box-sizing: border-box;
+  position: relative;
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+  width: 160px;
+  border: 1px solid #e1e4e8;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #f6f8fa;
+  box-shadow: 0 2px 6px rgba(27,31,35,0.12);
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s;
+}
+/* Cover Flow風に横のカードを深めに(=幅の約6割)重ねるよう、先頭以外は左に寄せる */
+.spotify-card:not(:first-child) {
+  margin-left: -100px;
+}
+.spotify-card:nth-child(1) { z-index: 1; }
+.spotify-card:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 28px rgba(27,31,35,0.35);
+  z-index: 999;
+}
+/* Cover Flow風エフェクト。CSSのscroll-driven animationはtransition/:hoverより優先度が高いため、
+   対応ブラウザではこれがhoverの代わりとして効く。
+   - spotify-coverflow: 中央の前後1枚分(±60px)の範囲だけで正面⇔斜めを切り替え、それより外側は
+     fill-mode bothで斜め向きのまま固定する(画面幅に依存せず、隣のカードは常に最大角度になる)
+   - spotify-coverflow-z: 画面全体(cover 0%〜100%)で中央に近いカードほどz-indexを高くし、
+     左右どちらの側でも中央寄りのカードが手前に重なるようにする
+   view(inline)の進行度は 0%=右端 → 50%=中央 → 100%=左端 */
+@supports (animation-timeline: view()) {
+  .spotify-card {
+    animation: spotify-coverflow linear both, spotify-coverflow-z linear both;
+    animation-timeline: view(inline), view(inline);
+    animation-range: cover calc(50% - 60px) cover calc(50% + 60px), cover 0% cover 100%;
+  }
+}
+@keyframes spotify-coverflow {
+  0% { transform: perspective(600px) translateX(30px) translateZ(-90px) rotateY(-55deg); box-shadow: 0 2px 6px rgba(27,31,35,0.12); }
+  50% { transform: perspective(600px) translateX(0) translateZ(0) rotateY(0) scale(1.08); box-shadow: 0 12px 28px rgba(27,31,35,0.35); }
+  100% { transform: perspective(600px) translateX(-30px) translateZ(-90px) rotateY(55deg); box-shadow: 0 2px 6px rgba(27,31,35,0.12); }
+}
+@keyframes spotify-coverflow-z {
+  0%, 100% { z-index: 1; }
+  50% { z-index: 999; }
+}
+.spotify-card img {
+  position: relative;
+  width: 100%;
+  border-radius: 6px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  margin-bottom: 6px;
+  pointer-events: none;
+}
+.spotify-card .t-name {
+  position: relative;
+  font-size: 12px;
+  font-weight: bold;
+  color: #24292e;
+  line-height: 1.3;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.spotify-card .t-artist {
+  position: relative;
+  font-size: 10px;
+  color: #586069;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 6px;
+}
+.spotify-card .t-open {
+  position: relative;
+  z-index: 2;
+  display: inline-block;
+  font-size: 10px;
+  font-weight: bold;
+  color: #1db954;
+  text-decoration: none;
+}
+.spotify-card .t-open:hover {
+  text-decoration: underline;
+}
+</style>
+<div class="spotify-stack-wrapper">
+  <div class="spotify-stack">
+  <div class="spotify-card" title="恋のDing Dong - 2024Ver. - EBiDAN (恵比寿学園男子部)">
+    <img src="https://i.scdn.co/image/ab67616d0000b273a09212dd72a1ca9a5a65efd0" alt="恋のDing Dong - 2024Ver.">
+    <div class="t-name">恋のDing Dong - 2024Ver.</div>
+    <div class="t-artist">EBiDAN (恵比寿学園男子部)</div>
+    <a class="t-open" href="https://open.spotify.com/track/4hNogollPuXnPO4nnTMInX" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
+  </div>
+</div>
+
 <!-- SPOTIFY_END -->
 
 ---
