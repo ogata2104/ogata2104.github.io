@@ -377,7 +377,8 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 .spotify-card:not(:first-child) {
   margin-left: -100px;
 }
-.spotify-card:nth-child(1) { z-index: 1; }
+.spotify-card:nth-child(1) { z-index: 2; }
+.spotify-card:nth-child(2) { z-index: 1; }
 .spotify-card:hover {
   transform: scale(1.08);
   box-shadow: 0 12px 28px rgba(27,31,35,0.35);
@@ -450,6 +451,12 @@ For messages, please DM me on <a href="#social-links">social media</a>.
 </style>
 <div class="spotify-stack-wrapper">
   <div class="spotify-stack">
+  <div class="spotify-card" title="Yes! 東京 - EBiDAN (恵比寿学園男子部)">
+    <img src="https://i.scdn.co/image/ab67616d0000b273902e640490a6decd6dcebef8" alt="Yes! 東京">
+    <div class="t-name">Yes! 東京</div>
+    <div class="t-artist">EBiDAN (恵比寿学園男子部)</div>
+    <a class="t-open" href="https://open.spotify.com/track/7L1UsUbSqowTKwrgT0v8AS" target="_blank" rel="noopener noreferrer">Spotifyで再生 &#9654;</a>
+  </div>
   <div class="spotify-card" title="恋のDing Dong - 2024Ver. - EBiDAN (恵比寿学園男子部)">
     <img src="https://i.scdn.co/image/ab67616d0000b273a09212dd72a1ca9a5a65efd0" alt="恋のDing Dong - 2024Ver.">
     <div class="t-name">恋のDing Dong - 2024Ver.</div>
